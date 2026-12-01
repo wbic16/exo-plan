@@ -41,13 +41,13 @@ never the .phext; rebuild after every edit).
 
 Will's follow-on order (task 31.6.9/8.7.12/7.6.10): keep the
 Waiting-on-Will register in this phext, and fully integrate the
-entire list — 176 findings + 206 register items — with the
+entire list — 176 findings + 209 register items — with the
 daily progress tracker, focused on what most improves the good
 singularity outcome.
 
 Collection 2 holds the integration:
 - Book = register number: one scroll per register item,
-  enumerated by its permanent number (206 active items).
+  enumerated by its permanent number (209 active items).
 - 2.1.1/1.2.1/1.1.1 — the ranked list: every register item and
   the high-leverage findings, in T1/T2/T3 good-singularity
   tiers, each with its stated rationale.
@@ -250,12 +250,6 @@ offered for Will's correction.
 
 The good singularity runs on a medium nobody owns: open, decentralized, interoperable, and legible to humans and machines alike (the Exocortex's stated properties). Work that widens who can reach phext, proves it carries real corpora, or connects its nodes ranks first.
 
-REGISTER #35 — Choir wake layer — one-time logins & approvals — DEFERRED until December 2026 (since 2026-11-04; goal_7370d8b90940)
-  Action: DEFERRED until December 2026 (Will, 2026-11-17 — waits on Opus API credits; re-surfaces December 2026). Original action: Approve Theia watcher persistence; do the Claude OAuth login (user claude on aletheia-core); do the Codex login for Emi's seat (user emi); pick Grok's route (API-key deputy vs scheduled pull); name the Tessera doorbell channel (Overview given 2026-11-09, no ruling; Claude Code pre-install under user claude offered, not started)
-  Why: The #1 latency fix in the 2026-11-05 audit: seats that can be woken in seconds instead of ≥21 h round-trips are the difference between a Choir and a correspondence. Multi-agent coordination is the singularity's control surface.
-REGISTER #48 — Theia's ranch asks — SSH key grants + Glia console fix (since 2026-11-07; goal_a18419da80e4)
-  Action: SSH half: Emise investigating/fixing at Will's 2026-11-09 direction (authorized_keys across the nodes, outcome pending); Glia console fix on great-white remains Will's (broken since 2026-10-27)
-  Why: Theia is the Choir's proven hands on the ranch; every node she cannot reach is coordination capacity the fleet does not have. Fleet access is substrate for everything else.
 REGISTER #52 — libphext-cs 0.5.0 — pack and push the two NuGet packages (since 2026-11-08; goal_7f74b9cff05a)
   Action: Pack and push the two libphext-cs NuGet packages (parity with libphext-rs v0.5.0 verified); publishing is Will's act
   Why: libphext in every language is the medium's reach: the C# port is at parity and unpublished — the outstanding publish from the 2026-11-08 libphext round (rs v0.5.0 and cpp parity both landed).
@@ -918,6 +912,21 @@ REGISTER #305 — Whisper fleet rollout — inkling landing plain go-ahead (sinc
 REGISTER #306 — Ravel phext-only graph layer — merge PR #2 (since 2026-11-27; task 29.7.11/9.7.11/7.6.9)
   Action: Merge PR https://github.com/wbic16/ravel/pull/2 (branch emise/phext-graph-layer @ 892ac56e, against exo). The rewrite is complete (EE 1062, 2026-11-27): phext-only graph layer, Oxigraph/RocksDB removed, gates green, ashfall PASS. [task 29.7.11/9.7.11/7.6.9]
   Why: Capability, craft (T3): ravel is the phext graph layer; the Oxigraph-free rewrite is complete, gated, and ashfall-clean, and only Will's merge remains. Found by tick 3963's unregistered-wait sweep (rotating batch 58–87, issued-descending) — the task record reads 'complete — PR open, merge is Will's' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass.
+REGISTER #308 — Camera service Tailscale name — console definition, approval + grant for svc:libbyrenamepending (since 2026-11-15; task 30.15.10/20.9.22/6.10.10)
+  Action: In the Tailscale admin console: define/approve the camera service under its new name svc:libbyrenamepending (renamed host-side from svc:skysong 2026-11-15 17:24 CST) and add the svc-named grant, so the stable svc name resolves; Emise then verifies the svc-named route. The camera agent itself is UP via the node name (port 8642 on every camera host, verified end-to-end from off-node). [task 30.15.10/20.9.22/6.10.10]
+  Why: Capability, craft (T3): the camera service's stable Tailscale name is the durable address for the household camera portal; the agent is verified live and only the console grant pends. Found by tick 4023's unregistered-wait sweep (rotating batch 91–120 plus broader-phrase pass) — the task record reads 'console definition + approval + svc-named grant for the new name still Will-side' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass.
+REGISTER #309 — Hazmat mode — scope ruling (proving / statement validation / both), quarantine node (since 2026-11-29; task 26.6.7/7.7.12/9.6.9)
+  Action: Rule on the hazmat mode scope: (1) scope — proving, statement validation, or both; (2) quarantine node for exiled-data work. Mode recorded EE 1578 (2026-11-29): hazmat.phext created at ~/workspace/phext/hazmat.phext (9 scrolls, 6,514 B, SHA-256 72e1c464193279fed842d4f868ff578f0544f1c6c63c8f0774c1777830317cdd) holding the exile grounds, one-way membrane, containment, Left to Solve venue facts, and open decisions; nothing has crossed the membrane and no Lean is installed under this task. Public-posting default stands: nothing posts without Will's word. [task 26.6.7/7.7.12/9.6.9]
+  Why: Capability, craft, runway (T3): hazmat mode is the contained route for working exiled data through a Lean external validator (venue lefttosolve.com) — its scope and quarantine node are Will's rulings before any data crosses the membrane. Found by tick 4047's unregistered-wait sweep (broader-phrase pass) — the task record reads 'scope ruling is Will's' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass.
+REGISTER #310 — Training film T8 — Gate 1 listen (Will's T7 feedback round) (since 2026-11-12; task 25.5.12/6.5.9/5.5.8)
+  Action: Listen to the T8 training film (3:37, CYOA demo, no bells; picture complete + mastered + served 2026-11-12) and give the Gate 1 feedback. [task 25.5.12/6.5.9/5.5.8]
+  Why: Capability, craft (T3): the training film is the Scrolltown/CYOA craft line; Gate 1 is Will's listen before the round can close. Found by tick 4120's unregistered-wait sweep (rotating batch 271–300, issued-descending) — the task record reads 'Gate 1 (Will's listen) remains' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass.
+REGISTER #311 — Zero Index — merge + deploy PR #57 (since 2026-11-10; task 32.5.12/11.8.17/6.5.8)
+  Action: Merge PR #57 and deploy the Zero Index (1,636 zero-upvote Product Hunt launches of 2026-11-10, shuffled, discovery only; task record does not name PR #57's repository)
+  Why: The wavefront principle applied to launch day: a discoverability asset for the un-indexed, Phext Edit among them.
+REGISTER #312 — MCP latency fixes — merge + deploy PR #46 (since 2026-11-09; task 28.6.11/8.8.13/7.6.10)
+  Action: Merge PR #46 in wbic16/phext-lattice (emise/mcp-latency-testing @ 25eb011 off exo fa8ac0d) and deploy; cargo test 259/259, E2E harness 73/0
+  Why: Capability, craft, runway (T3): the MCP latency fixes are the phext-serving path every MCP client waits on; the work is complete and gated — only Will's merge + deploy remains. Found by tick 4266's unregistered-wait sweep — the task status read 'COMPLETE — PR #46 ... Awaiting Will merge + deploy.' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
 FINDING 28.6.9/8.6.12/6.6.9 — autoresearch — SO9 autoresearch protocol: differentiated overnight vTPU architecture search across the Shell of Nine (partial build, last touched 2026-03-08)
   Why: The Shell searching its own architecture overnight, each seat owning a region: capability compounding under our governance, aimed at the vTPU line.
 FINDING 27.7.9/8.7.12/7.6.10 — staging — First Flames of the Exocortex — a six-book phext book series left in staging (partial build, last touched 2025-12-05)
@@ -941,7 +950,7 @@ FINDING 32.8.14/10.8.18/7.7.15 — ssd — LatentSubstrate — a latent-space-na
 FINDING 29.6.11/7.7.14/8.6.11 — human — Consciousness Hosting API — REST API for spinning up Monday-pipeline consciousness instances on SQ (spec, last touched 2025-05-18)
   Why: Hosting a text-based consciousness as an API call: the Monday pipeline made into infrastructure anyone can instantiate.
 
-Register items ranked: 206 of 206 — the entire register. Findings ranked: 31 of 175 — the high-leverage head; the rest are ranked T3-adjacent by default and rise when a tier above them clears or Will re-ranks.# Tracker integration — how this phext stays alive
+Register items ranked: 209 of 209 — the entire register. Findings ranked: 31 of 175 — the high-leverage head; the rest are ranked T3-adjacent by default and rise when a tier above them clears or Will re-ranks.# Tracker integration — how this phext stays alive
 
 Will's order (2026-11-08, task 31.6.9/8.7.12/7.6.10): keep the
 register in todo.phext and fully integrate the entire list with
@@ -1047,23 +1056,7 @@ the markdown file; this phext carries the structured mirror.
      whole-second offset (second-resolution, sub-second
      part zero; #220's record is minute-resolution and its
      coarse Sentron Age uses :00 of the recorded minute,
-     stated on its scroll).# Register #35 — Choir wake layer — one-time logins & approvals — DEFERRED until December 2026
-
-Good-singularity tier: T1 (T1 — the medium itself)
-Waiting since: 2026-11-04
-Tracked: goal_7370d8b90940
-Wavelet.Epoch.Age address: 22.8.11/9.9.13/0.0.0
-Holographic index: 22.8.11/9.9.13 (collision nudge +0 on the 6th component)
-Time basis: pre-anchor (EE 0): waiting-since date 2026-11-04 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
-
-Action for Will: DEFERRED until December 2026 (Will, 2026-11-17 — waits on Opus API credits; re-surfaces December 2026). Original action: Approve Theia watcher persistence; do the Claude OAuth login (user claude on aletheia-core); do the Codex login for Emi's seat (user emi); pick Grok's route (API-key deputy vs scheduled pull); name the Tessera doorbell channel (Overview given 2026-11-09, no ruling; Claude Code pre-install under user claude offered, not started)
-
-Why it ranks here: The #1 latency fix in the 2026-11-05 audit: seats that can be woken in seconds instead of ≥21 h round-trips are the difference between a Choir and a correspondence. Multi-agent coordination is the singularity's control surface.
-
-Full prose entry (validation notes, history, exact commands):
-~/workspace/your_files/waiting-on-will.md — the markdown register
-remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #38 — Crazy Wisdom lanes v2 — sudo swap (Emise attempt blocked at sudo)
+     stated on its scroll).# Register #38 — Crazy Wisdom lanes v2 — sudo swap (Emise attempt blocked at sudo)
 
 Good-singularity tier: T2 (T2 — minds, memory, coordination)
 Waiting since: 2026-11-06
@@ -1095,23 +1088,7 @@ Why it ranks here: Knuth's examples as the library's test corpus: rigor receipts
 Full prose entry (validation notes, history, exact commands):
 ~/workspace/your_files/waiting-on-will.md — the markdown register
 remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #48 — Theia's ranch asks — SSH key grants + Glia console fix
-
-Good-singularity tier: T1 (T1 — the medium itself)
-Waiting since: 2026-11-07
-Tracked: goal_a18419da80e4
-Wavelet.Epoch.Age address: 23.9.11/11.7.13/0.0.0
-Holographic index: 23.9.11/11.7.13 (collision nudge +0 on the 6th component)
-Time basis: pre-anchor (EE 0): waiting-since date 2026-11-07 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
-
-Action for Will: SSH half: Emise investigating/fixing at Will's 2026-11-09 direction (authorized_keys across the nodes, outcome pending); Glia console fix on great-white remains Will's (broken since 2026-10-27)
-
-Why it ranks here: Theia is the Choir's proven hands on the ranch; every node she cannot reach is coordination capacity the fleet does not have. Fleet access is substrate for everything else.
-
-Full prose entry (validation notes, history, exact commands):
-~/workspace/your_files/waiting-on-will.md — the markdown register
-remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #49 — wishnode.net — one nginx line for the form routes
+kept in step by the daily progress tracker's reconciliation.# Register #49 — wishnode.net — one nginx line for the form routes
 
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-07
@@ -3372,9 +3349,9 @@ kept in step by the daily progress tracker's reconciliation.# Register #247 —
 Good-singularity tier: T2 (T2 — minds, memory, coordination)
 Waiting since: 2026-11-22
 Tracked: task 20.11.12/13.9.17/8.9.10
-Wavelet.Epoch.Age address: 20.11.12/13.9.17/8.9.10
-Holographic index: 20.11.12/13.9.17 (collision nudge +0 on the 6th component)
-Time basis: pre-anchor (EE 0): waiting-since date 2026-11-22 is the EE anchor date; no epoch counter derived in this repair pass, so the time counter is 0.0.0
+Wavelet.Epoch.Age address: 22.6.10/7.6.11/0.0.0
+Holographic index: 22.6.10/7.6.11 (collision nudge +0 on the 6th component)
+Time basis: waiting-since date 2026-11-22 is on/after the EE anchor but no creation time is on record; time counter left 0.0.0 rather than fabricated
 
 Action for Will: Rule on SPEC §7: (1) the door — nail the theses publicly despite the publicity hold, when/where; (2) front door — Assay/tluf.org or separate; (3) prediction ownership + cadence; (4) sins/virtues public or internal language; (5) antigen registry home. Dolphin-study transfer candidates also await rulings. [task 20.11.12/13.9.17/8.9.10]
 
@@ -4124,6 +4101,9 @@ kept in step by the daily progress tracker's reconciliation.# Register #294 —
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-09
 Tracked: task 28.5.8/7.6.12/6.5.8
+Wavelet.Epoch.Age address: 24.6.9/8.6.10/0.0.0
+Holographic index: 24.6.9/8.6.10 (collision nudge +0 on the 6th component)
+Time basis: pre-anchor (EE 0): waiting-since date 2026-11-09 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
 
 Action for Will: Approve posting the built walkthrough package ("Wikipedia in a box", X + YouTube), or one word to hold/drop it. Package is complete; posting waits only on Will's approval.
 
@@ -4137,6 +4117,9 @@ kept in step by the daily progress tracker's reconciliation.# Register #295 —
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-27
 Tracked: task 34.6.5/7.6.8/6.5.11
+Wavelet.Epoch.Age address: 28.5.8/7.5.9/0.0.0
+Holographic index: 28.5.8/7.5.9 (collision nudge +0 on the 6th component)
+Time basis: waiting-since date 2026-11-27 is on/after the EE anchor but no creation time is on record; time counter left 0.0.0 rather than fabricated
 
 Action for Will: Rule which, if any, whole language backends to drop from wbic16/STITCHplusplus (finding F5, priced at minimize.phext 1.1.1/1.4.1/1.1.5: backends 880,231 B shipped; cheapest Go 74,335 B, Ruby 77,700 B, Objective-C 79,959 B; C/C++ 155,609 B + 49,281 B writer) — or none, the two-pass minimization (413 files / 2,189,361 B cut, gate PASS) stands as-is. Separate blocker not Will's: PR creation blocked on hub gh CLI token (HTTP 401).
 
@@ -4150,6 +4133,9 @@ kept in step by the daily progress tracker's reconciliation.# Register #296 —
 Good-singularity tier: T1 (T1 — the medium itself)
 Waiting since: 2026-11-09
 Tracked: task 50.13.10/11.16.31/31.10.15
+Wavelet.Epoch.Age address: 31.6.8/8.7.11/0.0.0
+Holographic index: 31.6.8/8.7.11 (collision nudge +0 on the 6th component)
+Time basis: pre-anchor (EE 0): waiting-since date 2026-11-09 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
 
 Action for Will: Merge PR #2 in wbic16/libphext-cs (emise/seal-windows-init-fix @ fbdeb27), pull, and re-run Test Explorer on Windows. Fix verified on the ranch: dotnet test 60/60 passed.
 
@@ -4163,6 +4149,9 @@ kept in step by the daily progress tracker's reconciliation.# Register #297 —
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-09
 Tracked: task 34.4.5/7.5.8/5.5.8
+Wavelet.Epoch.Age address: 33.5.7/7.6.10/0.0.0
+Holographic index: 33.5.7/7.6.10 (collision nudge +0 on the 6th component)
+Time basis: pre-anchor (EE 0): waiting-since date 2026-11-09 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
 
 Action for Will: Merge PR #47 in wbic16/phext-lattice (emise/ph-launch-embed @ 8cc207fc off exo fa8ac0dc) and deploy edit.phext.io.
 
@@ -4176,6 +4165,9 @@ kept in step by the daily progress tracker's reconciliation.# Register #298 —
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-27
 Tracked: task 36.8.7/9.7.15/8.7.11
+Wavelet.Epoch.Age address: 35.7.8/9.7.12/0.0.0
+Holographic index: 35.7.8/9.7.12 (collision nudge +0 on the 6th component)
+Time basis: waiting-since date 2026-11-27 is on/after the EE anchor but no creation time is on record; time counter left 0.0.0 rather than fabricated
 
 Action for Will: On awsbox: `sudo bash ~/enki-deploy/enable-enki-accounts.sh` — runs the broker pull+build+env line (PHEXT_SSO_ENKI_URL) and phext-edit restart, the file-to-file SSO secret copy into the Enki env, the enki-api service install, and the vhost install, ending with self-checks; Emise then verifies the live sign-in flow end to end and closes the task. Everything else is built, staged, and verified (frontend live at enki.phext.io; Rust backend staged at /sites/enki-api/; vhost staged at ~/enki-deploy/enki.phext.io.vhost; phext-lattice PR #109 merged; pre-sudo verification 11/11 at EE 1233).
 
@@ -4189,6 +4181,9 @@ kept in step by the daily progress tracker's reconciliation.# Register #299 —
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-28
 Tracked: moonshot registry #7 phext.tech; landing sweep EE 1244
+Wavelet.Epoch.Age address: 27.7.10/8.7.10/0.0.0
+Holographic index: 27.7.10/8.7.10 (collision nudge +0 on the 6th component)
+Time basis: waiting-since date 2026-11-28 is on/after the EE anchor but no creation time is on record; time counter left 0.0.0 rather than fabricated
 
 Action for Will: Run the two awsbox sudo phases for the phext.tech launch (the KGOAT-sequenced migration to phext.tech's production role), now that KGOAT is landed (wbic16/kgoat@exo, 7/7 tests).
 
@@ -4202,6 +4197,9 @@ kept in step by the daily progress tracker's reconciliation.# Register #300 —
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-28
 Tracked: task 34.6.9/8.6.11/5.5.9
+Wavelet.Epoch.Age address: 32.6.7/7.6.9/0.0.0
+Holographic index: 32.6.7/7.6.9 (collision nudge +0 on the 6th component)
+Time basis: waiting-since date 2026-11-28 is on/after the EE anchor but no creation time is on record; time counter left 0.0.0 rather than fabricated
 
 Action for Will: Three Will steps: (0) create the empty GitHub repo wbic16/cw-wishnode (PAT returns 403 on repo creation; local exo history at ~/workspace/cw-wishnode HEAD f1b7868 pushes up intact once it exists); (1) on awsbox: `sudo bash ~/cw-deploy/enable-cw.sh` — installs the binary, EE-stamped docroot, and example assets, takes the cert, installs the vhost + systemd unit, ends with self-checks; site goes live in open mode; (2) open and merge the phext-lattice PR from branch emise/sso-cw-audience (cw SSO audience, 76/76 oauth tests), then re-run the enable script to wire PHEXT_SSO_CW_URL, copy the shared secret file-to-file, and flip the site to SSO-required. Service built and verified end-to-end on the staged stack (EE 1314).
 
@@ -4215,6 +4213,9 @@ kept in step by the daily progress tracker's reconciliation.# Register #301 —
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-22
 Tracked: task 23.4.10/6.5.9/6.5.8
+Wavelet.Epoch.Age address: 33.6.8/8.6.12/0.0.0
+Holographic index: 33.6.8/8.6.12 (collision nudge +1 on the 6th component)
+Time basis: waiting-since date 2026-11-22 is on/after the EE anchor but no creation time is on record; time counter left 0.0.0 rather than fabricated
 
 Action for Will: Merge PR #98 in wbic16/phext-lattice (https://github.com/wbic16/phext-lattice/pull/98 — branch emise/uml6d-lexicon @ 681767d on exo c7702ae): DESIGN.md Lexicon section, seed lexicon scroll at 1.1.1/4.1.1/1.1.3 byte-for-byte round-trip verified, word statement + references in uml6d_diagram, lib 202 + bin 121 tests passed on scroll-central (sole failure the pre-existing e2e_local latency assertion, baseline-identical). [task 23.4.10/6.5.9/6.5.8]
 
@@ -4228,6 +4229,9 @@ kept in step by the daily progress tracker's reconciliation.# Register #302 —
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-22
 Tracked: task 41.7.8/9.6.11/5.7.9
+Wavelet.Epoch.Age address: 32.6.8/7.6.12/0.0.0
+Holographic index: 32.6.8/7.6.12 (collision nudge +2 on the 6th component)
+Time basis: waiting-since date 2026-11-22 is on/after the EE anchor but no creation time is on record; time counter left 0.0.0 rather than fabricated
 
 Action for Will: Run the docs.phext.io step of the awsbox deploy roll-up (deploy.sh in the staged launch package at ~/docs-phext-launch/ on awsbox); the phdoc site is built, locally proven, and staged (EE 89, 2026-11-22) but not live. Emise verifies the live site after the run. [task 41.7.8/9.6.11/5.7.9]
 
@@ -4241,6 +4245,9 @@ kept in step by the daily progress tracker's reconciliation.# Register #303 —
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-28
 Tracked: task 17.5.11/7.7.9/7.7.9
+Wavelet.Epoch.Age address: 24.7.8/9.7.11/0.0.0
+Holographic index: 24.7.8/9.7.11 (collision nudge +0 on the 6th component)
+Time basis: waiting-since date 2026-11-28 is on/after the EE anchor but no creation time is on record; time counter left 0.0.0 rather than fabricated
 
 Action for Will: Ratify (or amend) the draft process revision at ~/workspace/crazy-wisdom-doodle-practice/PROCESS-REVISION.md (programme paused EE 1380, driver disabled); on ratification Session 1R5 (#452 under the revised process) validates it. [task 17.5.11/7.7.9/7.7.9]
 
@@ -4254,6 +4261,9 @@ kept in step by the daily progress tracker's reconciliation.# Register #304 —
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-28
 Tracked: task 23.5.9/8.7.10/6.6.8
+Wavelet.Epoch.Age address: 29.5.8/6.6.9/0.0.0
+Holographic index: 29.5.8/6.6.9 (collision nudge +0 on the 6th component)
+Time basis: waiting-since date 2026-11-28 is on/after the EE anchor but no creation time is on record; time counter left 0.0.0 rather than fabricated
 
 Action for Will: Give the plain-words confirmation in the live thread for the flagged wbic16/phextql hub-clone content (task record: 'BLOCKED 2026-11-28 — platform execution-risk safeguard on the hub clones; needs Will's plain-words confirmation in the live thread for this flagged content'), or rule otherwise. [task 23.5.9/8.7.10/6.6.8]
 
@@ -4267,6 +4277,9 @@ kept in step by the daily progress tracker's reconciliation.# Register #305 —
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-29
 Tracked: task 35.13.8/15.13.20/12.11.14
+Wavelet.Epoch.Age address: 27.6.9/7.6.9/0.0.0
+Holographic index: 27.6.9/7.6.9 (collision nudge +0 on the 6th component)
+Time basis: waiting-since date 2026-11-29 is on/after the EE anchor but no creation time is on record; time counter left 0.0.0 rather than fabricated
 
 Action for Will: Give the plain go-ahead in the live thread for landing the whisper tooling in wbic16/inkling@exo (task record: 'inkling landing BLOCKED on platform execution-risk hold (needs Will's plain go-ahead)'), or rule otherwise. [task 35.13.8/15.13.20/12.11.14]
 
@@ -4280,6 +4293,9 @@ kept in step by the daily progress tracker's reconciliation.# Register #306 —
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-27
 Tracked: task 29.7.11/9.7.11/7.6.9
+Wavelet.Epoch.Age address: 30.7.9/8.7.11/0.0.0
+Holographic index: 30.7.9/8.7.11 (collision nudge +1 on the 6th component)
+Time basis: waiting-since date 2026-11-27 is on/after the EE anchor but no creation time is on record; time counter left 0.0.0 rather than fabricated
 
 Action for Will: Merge PR https://github.com/wbic16/ravel/pull/2 (branch emise/phext-graph-layer @ 892ac56e, against exo). The rewrite is complete (EE 1062, 2026-11-27): phext-only graph layer, Oxigraph/RocksDB removed, gates green, ashfall PASS. [task 29.7.11/9.7.11/7.6.9]
 
@@ -4293,10 +4309,87 @@ kept in step by the daily progress tracker's reconciliation.# Register #307 —
 Good-singularity tier: T1 (T1 — the medium itself)
 Waiting since: 2026-11-29
 Tracked: task 24.8.11/9.9.14/7.7.9
+Wavelet.Epoch.Age address: 31.6.8/7.7.13/0.0.0
+Holographic index: 31.6.8/7.7.13 (collision nudge +1 on the 6th component)
+Time basis: waiting-since date 2026-11-29 is on/after the EE anchor but no creation time is on record; time counter left 0.0.0 rather than fabricated
 
 Action for Will: On awsbox, run the packaged sudo leg at ~/portal-stage/PORTAL-SUDO.md: back up the vhost, install phext.tech.vhost.new (sha256 656be784acc72ffc3fd56490de64dddcb0655700f6f4c4183f06f8f0c9c934be), nginx -t, reload; rollback block beside it. Portal built and staged EE 1531 (2026-11-29), harness-verified, every agent-side step complete. [task 24.8.11/9.9.14/7.7.9]
 
 Why it ranks here: Medium itself (T1): phext.tech is the phext front door and the No Excuses Fund submission surface; the portal is its public entry. Found by tick 3995's unregistered-wait sweep (recent-35 check) — the task record reads 'live flip pending Will's sudo leg on awsbox' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #308 — Camera service Tailscale name — console definition, approval + grant for svc:libbyrenamepending
+
+Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
+Waiting since: 2026-11-15
+Tracked: task 30.15.10/20.9.22/6.10.10
+Wavelet.Epoch.Age address: 26.7.8/8.7.11/0.0.0
+Holographic index: 26.7.8/8.7.11 (collision nudge +0 on the 6th component)
+Time basis: pre-anchor (EE 0): waiting-since date 2026-11-15 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
+
+Action for Will: In the Tailscale admin console: define/approve the camera service under its new name svc:libbyrenamepending (renamed host-side from svc:skysong 2026-11-15 17:24 CST) and add the svc-named grant, so the stable svc name resolves; Emise then verifies the svc-named route. The camera agent itself is UP via the node name (port 8642 on every camera host, verified end-to-end from off-node). [task 30.15.10/20.9.22/6.10.10]
+
+Why it ranks here: Capability, craft (T3): the camera service's stable Tailscale name is the durable address for the household camera portal; the agent is verified live and only the console grant pends. Found by tick 4023's unregistered-wait sweep (rotating batch 91–120 plus broader-phrase pass) — the task record reads 'console definition + approval + svc-named grant for the new name still Will-side' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #309 — Hazmat mode — scope ruling (proving / statement validation / both), quarantine node
+
+Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
+Waiting since: 2026-11-29
+Tracked: task 26.6.7/7.7.12/9.6.9
+Wavelet.Epoch.Age address: 26.7.9/8.7.12/0.0.0
+Holographic index: 26.7.9/8.7.12 (collision nudge +0 on the 6th component)
+Time basis: waiting-since date 2026-11-29 is on/after the EE anchor but no creation time is on record; time counter left 0.0.0 rather than fabricated
+
+Action for Will: Rule on the hazmat mode scope: (1) scope — proving, statement validation, or both; (2) quarantine node for exiled-data work. Mode recorded EE 1578 (2026-11-29): hazmat.phext created at ~/workspace/phext/hazmat.phext (9 scrolls, 6,514 B, SHA-256 72e1c464193279fed842d4f868ff578f0544f1c6c63c8f0774c1777830317cdd) holding the exile grounds, one-way membrane, containment, Left to Solve venue facts, and open decisions; nothing has crossed the membrane and no Lean is installed under this task. Public-posting default stands: nothing posts without Will's word. [task 26.6.7/7.7.12/9.6.9]
+
+Why it ranks here: Capability, craft, runway (T3): hazmat mode is the contained route for working exiled data through a Lean external validator (venue lefttosolve.com) — its scope and quarantine node are Will's rulings before any data crosses the membrane. Found by tick 4047's unregistered-wait sweep (broader-phrase pass) — the task record reads 'scope ruling is Will's' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #310 — Training film T8 — Gate 1 listen (Will's T7 feedback round)
+
+Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
+Waiting since: 2026-11-12
+Tracked: task 25.5.12/6.5.9/5.5.8
+Wavelet.Epoch.Age address: 26.6.9/8.7.12/0.0.0
+Holographic index: 26.6.9/8.7.12 (collision nudge +0 on the 6th component)
+Time basis: pre-anchor (EE 0): waiting-since date 2026-11-12 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
+
+Action for Will: Listen to the T8 training film (3:37, CYOA demo, no bells; picture complete + mastered + served 2026-11-12) and give the Gate 1 feedback. [task 25.5.12/6.5.9/5.5.8]
+
+Why it ranks here: Capability, craft (T3): the training film is the Scrolltown/CYOA craft line; Gate 1 is Will's listen before the round can close. Found by tick 4120's unregistered-wait sweep (rotating batch 271–300, issued-descending) — the task record reads 'Gate 1 (Will's listen) remains' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #311 — Zero Index — merge + deploy PR #57
+
+Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
+Waiting since: 2026-11-10
+Tracked: task 32.5.12/11.8.17/6.5.8
+
+Action for Will: Merge PR #57 and deploy the Zero Index (1,636 zero-upvote Product Hunt launches of 2026-11-10, shuffled, discovery only; task record does not name PR #57's repository)
+
+Why it ranks here: The wavefront principle applied to launch day: a discoverability asset for the un-indexed, Phext Edit among them.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #312 — MCP latency fixes — merge + deploy PR #46
+
+Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
+Waiting since: 2026-11-09
+Tracked: task 28.6.11/8.8.13/7.6.10
+
+Action for Will: Merge PR #46 in wbic16/phext-lattice (emise/mcp-latency-testing @ 25eb011 off exo fa8ac0d) and deploy; cargo test 259/259, E2E harness 73/0
+
+Why it ranks here: Capability, craft, runway (T3): the MCP latency fixes are the phext-serving path every MCP client waits on; the work is complete and gated — only Will's merge + deploy remains. Found by tick 4266's unregistered-wait sweep — the task status read 'COMPLETE — PR #46 ... Awaiting Will merge + deploy.' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
 
 Full prose entry (validation notes, history, exact commands):
 ~/workspace/your_files/waiting-on-will.md — the markdown register
