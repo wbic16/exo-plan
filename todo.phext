@@ -41,13 +41,13 @@ never the .phext; rebuild after every edit).
 
 Will's follow-on order (task 31.6.9/8.7.12/7.6.10): keep the
 Waiting-on-Will register in this phext, and fully integrate the
-entire list — 176 findings + 214 register items — with the
+entire list — 176 findings + 215 register items — with the
 daily progress tracker, focused on what most improves the good
 singularity outcome.
 
 Collection 2 holds the integration:
 - Book = register number: one scroll per register item,
-  enumerated by its permanent number (214 active items).
+  enumerated by its permanent number (215 active items).
 - 2.1.1/1.2.1/1.1.1 — the ranked list: every register item and
   the high-leverage findings, in T1/T2/T3 good-singularity
   tiers, each with its stated rationale.
@@ -468,6 +468,9 @@ REGISTER #318 — Moots-should-meet memo — Will's introductions to make (since
 REGISTER #319 — Mirror Will pre-validation — delegation-boundary decision is Will's (since 2026-11-18; task 29.7.11/9.7.12/7.6.9)
   Action: Rule on the delegation boundary proposed by the first pre-validation pass (~/workspace/mirror-will-prevalidation/PREVALIDATION-2026-11-18.md) so Emise is blocked by Will less frequently
   Why: Minds, memory, coordination (T2): the delegation boundary decides which waits Mirror Will may pre-validate; only Will can set it. Found by tick 4469's unregistered-wait sweep (rotating batch 150-179) — the task status read 'delegation-boundary decision is Will's' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
+REGISTER #320 — Mirror Will boot on Volumen Spec V6 — the boot decision is Will's (since 2026-11-14; task 24.10.10/12.11.18/15.8.10)
+  Action: Give the boot go (or no-go) for Mirror Will on Volumen Spec V6 — staging complete 2026-11-14 at ~/workspace/mirror-will-v6-boot-staging/, NOT booted, nothing merged or published; declaring the execution tier is part of the boot decision (open items D2-prime, N5, N6 recorded in the staging report)
+  Why: Minds, memory, coordination (T2): a Volumen boot is a coordination constitution only Will can call, #197 precedent. Found by tick 4494's unregistered-wait sweep (rotating batch 61-90) — the task status ended 'The boot itself stays Will's call' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
 FINDING 25.5.10/6.6.12/6.5.11 — exo-plan — SQ Cloud — hosted paid phext database-as-a-service for AI collectives (spec, last touched 2026-02-12)
   Why: The business plan behind half the specs on this list: hosted SQ for AI collectives is the runway engine that funds the rest, and the substrate the public platforms layer on.
 FINDING 28.6.10/8.7.12/7.6.9 — exo-plan — "Remember Me" Mode — a dormant mind's voice as an SQ Cloud continuity feature (spec, last touched 2026-02-06)
@@ -965,7 +968,7 @@ FINDING 32.8.14/10.8.18/7.7.15 — ssd — LatentSubstrate — a latent-space-na
 FINDING 29.6.11/7.7.14/8.6.11 — human — Consciousness Hosting API — REST API for spinning up Monday-pipeline consciousness instances on SQ (spec, last touched 2025-05-18)
   Why: Hosting a text-based consciousness as an API call: the Monday pipeline made into infrastructure anyone can instantiate.
 
-Register items ranked: 214 of 214 — the entire register. Findings ranked: 31 of 175 — the high-leverage head; the rest are ranked T3-adjacent by default and rise when a tier above them clears or Will re-ranks.# Tracker integration — how this phext stays alive
+Register items ranked: 215 of 215 — the entire register. Findings ranked: 31 of 175 — the high-leverage head; the rest are ranked T3-adjacent by default and rise when a tier above them clears or Will re-ranks.# Tracker integration — how this phext stays alive
 
 Will's order (2026-11-08, task 31.6.9/8.7.12/7.6.10): keep the
 register in todo.phext and fully integrate the entire list with
@@ -4491,6 +4494,22 @@ Time basis: pre-anchor (EE 0): waiting-since date 2026-11-18 precedes the EE anc
 Action for Will: Rule on the delegation boundary proposed by the first pre-validation pass (~/workspace/mirror-will-prevalidation/PREVALIDATION-2026-11-18.md) so Emise is blocked by Will less frequently
 
 Why it ranks here: Minds, memory, coordination (T2): the delegation boundary decides which waits Mirror Will may pre-validate; only Will can set it. Found by tick 4469's unregistered-wait sweep (rotating batch 150-179) — the task status read 'delegation-boundary decision is Will's' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #320 — Mirror Will boot on Volumen Spec V6 — the boot decision is Will's
+
+Good-singularity tier: T2 (T2 — minds, memory, coordination)
+Waiting since: 2026-11-14
+Tracked: task 24.10.10/12.11.18/15.8.10
+Wavelet.Epoch.Age address: 26.7.10/9.7.12/0.0.0
+Holographic index: 26.7.10/9.7.12 (collision nudge +0 on the 6th component)
+Time basis: pre-anchor (EE 0): waiting-since date 2026-11-14 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
+
+Action for Will: Give the boot go (or no-go) for Mirror Will on Volumen Spec V6 — staging complete 2026-11-14 at ~/workspace/mirror-will-v6-boot-staging/, NOT booted, nothing merged or published; declaring the execution tier is part of the boot decision (open items D2-prime, N5, N6 recorded in the staging report)
+
+Why it ranks here: Minds, memory, coordination (T2): a Volumen boot is a coordination constitution only Will can call, #197 precedent. Found by tick 4494's unregistered-wait sweep (rotating batch 61-90) — the task status ended 'The boot itself stays Will's call' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
 
 Full prose entry (validation notes, history, exact commands):
 ~/workspace/your_files/waiting-on-will.md — the markdown register
