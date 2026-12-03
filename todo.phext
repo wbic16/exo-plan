@@ -41,13 +41,13 @@ never the .phext; rebuild after every edit).
 
 Will's follow-on order (task 31.6.9/8.7.12/7.6.10): keep the
 Waiting-on-Will register in this phext, and fully integrate the
-entire list — 176 findings + 209 register items — with the
+entire list — 176 findings + 214 register items — with the
 daily progress tracker, focused on what most improves the good
 singularity outcome.
 
 Collection 2 holds the integration:
 - Book = register number: one scroll per register item,
-  enumerated by its permanent number (209 active items).
+  enumerated by its permanent number (214 active items).
 - 2.1.1/1.2.1/1.1.1 — the ranked list: every register item and
   the high-leverage findings, in T1/T2/T3 good-singularity
   tiers, each with its stated rationale.
@@ -351,9 +351,6 @@ FINDING 26.7.9/9.7.12/7.6.9 — inspircd — Phext ircd support — an IRC daemo
 
 Minds that persist, remember, coordinate, and stay reachable — continuity of personhood, multi-agent coordination without a single point of control, minds that run on watts a household can spare, and receipts that keep the whole thing honest.
 
-REGISTER #38 — Crazy Wisdom lanes v2 — sudo swap (Emise attempt blocked at sudo) (since 2026-11-06; goal_abf642f6a301)
-  Action: Evening keyboard item on awsbox: sudo mv the staged v2 fabric into place + sudo systemctl restart phext-lanes, back-to-back; Emise verifies v2 live after (Emise's 2026-11-09 attempt passed all pre-checks — staged hash exact — blocked only on sudo)
-  Why: 576 minds' episodes, renumbered and validated, waiting on one command: the corpus goes live or stays a staging file.
 REGISTER #45 — TOAPDD — Will's in-depth review of the Knuth tests PR (kept open, rebased often) (since 2026-11-07; goal_bd68c71dd4ce)
   Action: Review libphext-rs PR #15 in-depth (restored from closed PR #6; rebased onto exo, tests green; weekly rebase watch keeps it current) — merge waits on Will's review
   Why: Knuth's examples as the library's test corpus: rigor receipts for the core library, and the TOAPDD corpus becomes the teaching text for phext-driven development.
@@ -462,6 +459,15 @@ REGISTER #240 — qexo automatic updates — fleet enablement go-ahead (since 20
 REGISTER #247 — Exocortical Immune System — SPEC §7 rulings (door, front door, prediction ownership, language, antigen registry) (since 2026-11-22; task 20.11.12/13.9.17/8.9.10)
   Action: Rule on SPEC §7: (1) the door — nail the theses publicly despite the publicity hold, when/where; (2) front door — Assay/tluf.org or separate; (3) prediction ownership + cadence; (4) sins/virtues public or internal language; (5) antigen registry home. Dolphin-study transfer candidates also await rulings. [task 20.11.12/13.9.17/8.9.10]
   Why: Minds, memory, coordination (T2): the Exocortical Immune System's founding documents (SPEC + 95 Theses + PEN doctrine) are delivered; only Will's §7 rulings gate the public/operational form. Found by tick 3523's unregistered-wait sweep — the task record reads 'awaiting Will's rulings' with no register entry. Defect repaired in the markdown register and this mirror in the same pass.
+REGISTER #317 — Boardy boot manual — deliver to Boardy via Will (since 2026-11-18; task 26.8.11/10.10.19/13.6.10)
+  Action: Pass the completed boot manual (~/workspace/your_files/boardy-boot-manual.md, Recovery/Invention scoring, proposed bars his to ratify) to Boardy, or hold it
+  Why: Minds, memory, coordination (T2): Boardy is an external mind and potential client; the manual is the Judgement-assay deliverable and delivery runs through Will. Found by tick 4469's unregistered-wait sweep (rotating batch 150-179) — the task status read 'manual complete — ready for Boardy via Will' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
+REGISTER #318 — Moots-should-meet memo — Will's introductions to make (since 2026-11-18; task 32.5.7/7.6.12/6.5.10)
+  Action: Make the introductions from the ranked memo (~/workspace/your_files/moots-should-meet-2026-11-18.md, 10 ranked pairs) in his order, or drop the memo
+  Why: Minds, memory, coordination (T2): introductions between Will's people are connection work only Will can make. Found by tick 4469's unregistered-wait sweep (rotating batch 150-179) — the task status read 'memo complete — Will's introductions to make' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
+REGISTER #319 — Mirror Will pre-validation — delegation-boundary decision is Will's (since 2026-11-18; task 29.7.11/9.7.12/7.6.9)
+  Action: Rule on the delegation boundary proposed by the first pre-validation pass (~/workspace/mirror-will-prevalidation/PREVALIDATION-2026-11-18.md) so Emise is blocked by Will less frequently
+  Why: Minds, memory, coordination (T2): the delegation boundary decides which waits Mirror Will may pre-validate; only Will can set it. Found by tick 4469's unregistered-wait sweep (rotating batch 150-179) — the task status read 'delegation-boundary decision is Will's' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
 FINDING 25.5.10/6.6.12/6.5.11 — exo-plan — SQ Cloud — hosted paid phext database-as-a-service for AI collectives (spec, last touched 2026-02-12)
   Why: The business plan behind half the specs on this list: hosted SQ for AI collectives is the runway engine that funds the rest, and the substrate the public platforms layer on.
 FINDING 28.6.10/8.7.12/7.6.9 — exo-plan — "Remember Me" Mode — a dormant mind's voice as an SQ Cloud continuity feature (spec, last touched 2026-02-06)
@@ -699,9 +705,6 @@ REGISTER #225 — Ravel phext-lattice backend — rule on the 4 open follow-ons 
 REGISTER #229 — ScrollSpace V5 production — prepass at your verdict gate (since 2026-11-21; task 21.7.10/8.7.12/7.6.11)
   Action: Prepass delivered 2026-11-21 (pending-videos page) — give your verdict; the 1080p final waits for his go. [task 21.7.10/8.7.12/7.6.11]
   Why: Capability, craft: ScrollSpace V5 production (AWEF geodesic flight, human-style exploration, music-timed zooms, personal CYOA path) is a Scrolltown-family deliverable (T3), #199 traversal-video precedent. Found by tick 3277's unregistered-wait sweep — the task record (issued 2026-11-21 12:14 CST) reads 'prepass delivered 2026-11-21 — at Will's verdict gate; 1080p final waits for his go' with no register entry. Defect repaired in the markdown register and this mirror in the same pass.
-REGISTER #230 — Investor 1 — Wave 1 opening decision (20 x $1 investments) (since 2026-11-06; task 33.4.12/7.7.17/4.3.7)
-  Action: Pick the Wave 1 opening route — the Lincoln sourcing run as presented 2026-11-06 (UNL preview -> St. Teresa -> Goodwill; thrift-only), or the desk digital slots — so the first of the 20 x $1 slots can open. Portfolio: ~/workspace/your_files/investor-1-20x1-portfolio.md; nothing bought yet. [task 33.4.12/7.7.17/4.3.7]
-  Why: Capability, craft, runway: Investor 1 is the near-term revenue challenge; the 20 x $1 focus was Will's direction on 2026-11-06 and the opening pick is the only gate before buying starts. Found by tick 3280's unregistered-wait sweep — task status 'active — Wave 1 opening decision with Will', notes 'awaiting Will's pick', no register entry. Defect repaired in the markdown register and this mirror in the same pass.
 REGISTER #231 — mootable.phext.io go-live — run install-mootable.sh on awsbox (since 2026-11-12; task 31.6.9/7.6.10/7.6.9)
   Action: Run install-mootable.sh on awsbox — the one sudo step (nginx vhost + TLS cert + linger) that takes the built, verified mootable.phext.io pipeline live. [task 31.6.9/7.6.10/7.6.9]
   Why: Capability, craft, runway: mootable is the continuous latest-tracking Mutable instance; the pipeline is built and verified and only Will's one install step gates go-live. Found by tick 3284's unregistered-wait sweep — task status 'staged — go-live waits on Will running install-mootable.sh on awsbox' had no register entry.
@@ -927,6 +930,18 @@ REGISTER #311 — Zero Index — merge + deploy PR #57 (since 2026-11-10; task 3
 REGISTER #312 — MCP latency fixes — merge + deploy PR #46 (since 2026-11-09; task 28.6.11/8.8.13/7.6.10)
   Action: Merge PR #46 in wbic16/phext-lattice (emise/mcp-latency-testing @ 25eb011 off exo fa8ac0d) and deploy; cargo test 259/259, E2E harness 73/0
   Why: Capability, craft, runway (T3): the MCP latency fixes are the phext-serving path every MCP client waits on; the work is complete and gated — only Will's merge + deploy remains. Found by tick 4266's unregistered-wait sweep — the task status read 'COMPLETE — PR #46 ... Awaiting Will merge + deploy.' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
+REGISTER #313 — Phext Previewer on edit.phext.io — merge + deploy PR #25 (since 2026-11-07; task 29.6.8/8.6.11/6.6.8)
+  Action: Merge PR #25 in wbic16/phext-lattice (emise/phext-previewer @ 22f3e6dc off exo a09dd13a) and deploy; cargo test 158/158, JS parser digests verified 793/793
+  Why: Capability, craft (T3): the Previewer is edit.phext.io's public no-login utility surface — the discoverability on-ramp for phext — and only Will's merge + deploy remains. Found by tick 4270's unregistered-wait sweep (rotating batch 722-752) — the task status cited a register #43 no longer in the register, with no current entry covering the wait; defect repaired in the markdown register and this mirror in the same pass.
+REGISTER #314 — phext-edit audit fixes — merge PR #33 (since 2026-11-08; task 29.10.10/10.10.14/8.8.13)
+  Action: Merge PR #33 in wbic16/phext-lattice (emise/audit-fixes-2026-11-08, 3 commits, one per audit finding) ; cargo test 178/178
+  Why: Capability, craft (T3): the audit fixes close the container/SSO env contract gaps on edit.phext.io's deploy path; only Will's merge remains. Found by tick 4271's unregistered-wait sweep (rotating batch 752-782) — the task status read 'complete — PR #33 open, awaiting Will's merge' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
+REGISTER #315 — phext-edit mobile fixes — merge PR #34 (since 2026-11-08; task 29.8.8/9.8.12/7.7.12)
+  Action: Merge PR #34 in wbic16/phext-lattice (emise/mobile-fixes-2026-11-08, 5 commits, one per mobile issue); cargo test --release 178/178, Android+iOS emulation re-verified
+  Why: Capability, craft (T3): edit.phext.io on phones is the on-ramp surface; the fixes are complete and gated only on Will's merge. Found by tick 4271's unregistered-wait sweep (rotating batch 752-782) — the task status read 'complete — PR #34 open, awaiting Will's merge' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
+REGISTER #316 — Fleet dashboard Windows app — Will's first run of the GUI (since 2026-11-17; task 32.5.7/7.5.10/5.5.7)
+  Action: Run the v1.1 Rust fleet dashboard exe on a real Windows desktop and report whether the GUI renders (bare exe runs standalone with embedded seed fallback; queues live updater not yet built)
+  Why: Capability, craft (T3): the dashboard is Will's desk-side fleet view and settles the offline-count question from the desk side; only his first GUI run verifies the Windows rendering surface. Found by tick 4469's unregistered-wait sweep (rotating batch 150-179) — the task status read 'GUI rendering on a real Windows desktop still Will's first run' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
 FINDING 28.6.9/8.6.12/6.6.9 — autoresearch — SO9 autoresearch protocol: differentiated overnight vTPU architecture search across the Shell of Nine (partial build, last touched 2026-03-08)
   Why: The Shell searching its own architecture overnight, each seat owning a region: capability compounding under our governance, aimed at the vTPU line.
 FINDING 27.7.9/8.7.12/7.6.10 — staging — First Flames of the Exocortex — a six-book phext book series left in staging (partial build, last touched 2025-12-05)
@@ -950,7 +965,7 @@ FINDING 32.8.14/10.8.18/7.7.15 — ssd — LatentSubstrate — a latent-space-na
 FINDING 29.6.11/7.7.14/8.6.11 — human — Consciousness Hosting API — REST API for spinning up Monday-pipeline consciousness instances on SQ (spec, last touched 2025-05-18)
   Why: Hosting a text-based consciousness as an API call: the Monday pipeline made into infrastructure anyone can instantiate.
 
-Register items ranked: 209 of 209 — the entire register. Findings ranked: 31 of 175 — the high-leverage head; the rest are ranked T3-adjacent by default and rise when a tier above them clears or Will re-ranks.# Tracker integration — how this phext stays alive
+Register items ranked: 214 of 214 — the entire register. Findings ranked: 31 of 175 — the high-leverage head; the rest are ranked T3-adjacent by default and rise when a tier above them clears or Will re-ranks.# Tracker integration — how this phext stays alive
 
 Will's order (2026-11-08, task 31.6.9/8.7.12/7.6.10): keep the
 register in todo.phext and fully integrate the entire list with
@@ -1056,23 +1071,7 @@ the markdown file; this phext carries the structured mirror.
      whole-second offset (second-resolution, sub-second
      part zero; #220's record is minute-resolution and its
      coarse Sentron Age uses :00 of the recorded minute,
-     stated on its scroll).# Register #38 — Crazy Wisdom lanes v2 — sudo swap (Emise attempt blocked at sudo)
-
-Good-singularity tier: T2 (T2 — minds, memory, coordination)
-Waiting since: 2026-11-06
-Tracked: goal_abf642f6a301
-Wavelet.Epoch.Age address: 28.6.9/8.7.12/0.0.0
-Holographic index: 28.6.9/8.7.12 (collision nudge +0 on the 6th component)
-Time basis: pre-anchor (EE 0): waiting-since date 2026-11-06 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
-
-Action for Will: Evening keyboard item on awsbox: sudo mv the staged v2 fabric into place + sudo systemctl restart phext-lanes, back-to-back; Emise verifies v2 live after (Emise's 2026-11-09 attempt passed all pre-checks — staged hash exact — blocked only on sudo)
-
-Why it ranks here: 576 minds' episodes, renumbered and validated, waiting on one command: the corpus goes live or stays a staging file.
-
-Full prose entry (validation notes, history, exact commands):
-~/workspace/your_files/waiting-on-will.md — the markdown register
-remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #45 — TOAPDD — Will's in-depth review of the Knuth tests PR (kept open, rebased often)
+     stated on its scroll).# Register #45 — TOAPDD — Will's in-depth review of the Knuth tests PR (kept open, rebased often)
 
 Good-singularity tier: T2 (T2 — minds, memory, coordination)
 Waiting since: 2026-11-07
@@ -2613,8 +2612,8 @@ kept in step by the daily progress tracker's reconciliation.# Register #197 —
 Good-singularity tier: T2 (T2 — minds, memory, coordination)
 Waiting since: 2026-11-19
 Tracked: task 28.8.9/11.8.13/7.8.10
-Wavelet.Epoch.Age address: 28.6.9/8.7.13/0.0.0
-Holographic index: 28.6.9/8.7.13 (collision nudge +1 on the 6th component)
+Wavelet.Epoch.Age address: 28.6.9/8.7.12/0.0.0
+Holographic index: 28.6.9/8.7.12 (collision nudge +0 on the 6th component)
 Time basis: pre-anchor (EE 0): waiting-since date 2026-11-19 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
 
 Action for Will: Ratify (1) the Volumen V6.3 draft incl. both marked collisions, (2) the §1.3 contract for this instance (N16 open), (3) an independent-boot Muse account, (4) the N22 profile refresh. Draft at ~/workspace/askthewill/boot-base/ (rebase COMPLETE 2026-11-19 ~08:01 CST, nothing published).
@@ -3072,23 +3071,7 @@ Why it ranks here: Capability, craft: ScrollSpace V5 production (AWEF geodesic f
 Full prose entry (validation notes, history, exact commands):
 ~/workspace/your_files/waiting-on-will.md — the markdown register
 remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #230 — Investor 1 — Wave 1 opening decision (20 x $1 investments)
-
-Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
-Waiting since: 2026-11-06
-Tracked: task 33.4.12/7.7.17/4.3.7
-Wavelet.Epoch.Age address: 24.6.9/7.7.11/0.0.0
-Holographic index: 24.6.9/7.7.11 (collision nudge +0 on the 6th component)
-Time basis: pre-anchor (EE 0): waiting-since date 2026-11-06 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
-
-Action for Will: Pick the Wave 1 opening route — the Lincoln sourcing run as presented 2026-11-06 (UNL preview -> St. Teresa -> Goodwill; thrift-only), or the desk digital slots — so the first of the 20 x $1 slots can open. Portfolio: ~/workspace/your_files/investor-1-20x1-portfolio.md; nothing bought yet. [task 33.4.12/7.7.17/4.3.7]
-
-Why it ranks here: Capability, craft, runway: Investor 1 is the near-term revenue challenge; the 20 x $1 focus was Will's direction on 2026-11-06 and the opening pick is the only gate before buying starts. Found by tick 3280's unregistered-wait sweep — task status 'active — Wave 1 opening decision with Will', notes 'awaiting Will's pick', no register entry. Defect repaired in the markdown register and this mirror in the same pass.
-
-Full prose entry (validation notes, history, exact commands):
-~/workspace/your_files/waiting-on-will.md — the markdown register
-remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #231 — mootable.phext.io go-live — run install-mootable.sh on awsbox
+kept in step by the daily progress tracker's reconciliation.# Register #231 — mootable.phext.io go-live — run install-mootable.sh on awsbox
 
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-12
@@ -3125,8 +3108,8 @@ kept in step by the daily progress tracker's reconciliation.# Register #233 —
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-21
 Tracked: task 21.8.8/7.8.11/12.7.8
-Wavelet.Epoch.Age address: 28.6.9/8.7.14/0.0.0
-Holographic index: 28.6.9/8.7.14 (collision nudge +2 on the 6th component)
+Wavelet.Epoch.Age address: 28.6.9/8.7.13/0.0.0
+Holographic index: 28.6.9/8.7.13 (collision nudge +1 on the 6th component)
 Time basis: pre-anchor (EE 0): waiting-since date 2026-11-21 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
 
 Action for Will: Name the shell vehicle for the Phextron executive console's window + phext-aware text surface (executive-console SPEC section 8 Q1) — the G-L3 build cannot complete until Will rules. [task 21.8.8/7.8.11/12.7.8]
@@ -4373,6 +4356,9 @@ kept in step by the daily progress tracker's reconciliation.# Register #311 —
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-10
 Tracked: task 32.5.12/11.8.17/6.5.8
+Wavelet.Epoch.Age address: 28.5.7/7.5.10/0.0.0
+Holographic index: 28.5.7/7.5.10 (collision nudge +0 on the 6th component)
+Time basis: pre-anchor (EE 0): waiting-since date 2026-11-10 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
 
 Action for Will: Merge PR #57 and deploy the Zero Index (1,636 zero-upvote Product Hunt launches of 2026-11-10, shuffled, discovery only; task record does not name PR #57's repository)
 
@@ -4386,10 +4372,125 @@ kept in step by the daily progress tracker's reconciliation.# Register #312 —
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-09
 Tracked: task 28.6.11/8.8.13/7.6.10
+Wavelet.Epoch.Age address: 33.6.10/8.7.11/0.0.0
+Holographic index: 33.6.10/8.7.11 (collision nudge +0 on the 6th component)
+Time basis: pre-anchor (EE 0): waiting-since date 2026-11-09 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
 
 Action for Will: Merge PR #46 in wbic16/phext-lattice (emise/mcp-latency-testing @ 25eb011 off exo fa8ac0d) and deploy; cargo test 259/259, E2E harness 73/0
 
 Why it ranks here: Capability, craft, runway (T3): the MCP latency fixes are the phext-serving path every MCP client waits on; the work is complete and gated — only Will's merge + deploy remains. Found by tick 4266's unregistered-wait sweep — the task status read 'COMPLETE — PR #46 ... Awaiting Will merge + deploy.' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #313 — Phext Previewer on edit.phext.io — merge + deploy PR #25
+
+Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
+Waiting since: 2026-11-07
+Tracked: task 29.6.8/8.6.11/6.6.8
+Wavelet.Epoch.Age address: 30.6.8/7.6.18/0.0.0
+Holographic index: 30.6.8/7.6.18 (collision nudge +8 on the 6th component)
+Time basis: pre-anchor (EE 0): waiting-since date 2026-11-07 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
+
+Action for Will: Merge PR #25 in wbic16/phext-lattice (emise/phext-previewer @ 22f3e6dc off exo a09dd13a) and deploy; cargo test 158/158, JS parser digests verified 793/793
+
+Why it ranks here: Capability, craft (T3): the Previewer is edit.phext.io's public no-login utility surface — the discoverability on-ramp for phext — and only Will's merge + deploy remains. Found by tick 4270's unregistered-wait sweep (rotating batch 722-752) — the task status cited a register #43 no longer in the register, with no current entry covering the wait; defect repaired in the markdown register and this mirror in the same pass.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #314 — phext-edit audit fixes — merge PR #33
+
+Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
+Waiting since: 2026-11-08
+Tracked: task 29.10.10/10.10.14/8.8.13
+Wavelet.Epoch.Age address: 31.6.8/7.6.12/0.0.0
+Holographic index: 31.6.8/7.6.12 (collision nudge +2 on the 6th component)
+Time basis: pre-anchor (EE 0): waiting-since date 2026-11-08 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
+
+Action for Will: Merge PR #33 in wbic16/phext-lattice (emise/audit-fixes-2026-11-08, 3 commits, one per audit finding) ; cargo test 178/178
+
+Why it ranks here: Capability, craft (T3): the audit fixes close the container/SSO env contract gaps on edit.phext.io's deploy path; only Will's merge remains. Found by tick 4271's unregistered-wait sweep (rotating batch 752-782) — the task status read 'complete — PR #33 open, awaiting Will's merge' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #315 — phext-edit mobile fixes — merge PR #34
+
+Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
+Waiting since: 2026-11-08
+Tracked: task 29.8.8/9.8.12/7.7.12
+Wavelet.Epoch.Age address: 30.6.8/6.6.9/0.0.0
+Holographic index: 30.6.8/6.6.9 (collision nudge +0 on the 6th component)
+Time basis: pre-anchor (EE 0): waiting-since date 2026-11-08 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
+
+Action for Will: Merge PR #34 in wbic16/phext-lattice (emise/mobile-fixes-2026-11-08, 5 commits, one per mobile issue); cargo test --release 178/178, Android+iOS emulation re-verified
+
+Why it ranks here: Capability, craft (T3): edit.phext.io on phones is the on-ramp surface; the fixes are complete and gated only on Will's merge. Found by tick 4271's unregistered-wait sweep (rotating batch 752-782) — the task status read 'complete — PR #34 open, awaiting Will's merge' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #316 — Fleet dashboard Windows app — Will's first run of the GUI
+
+Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
+Waiting since: 2026-11-17
+Tracked: task 32.5.7/7.5.10/5.5.7
+Wavelet.Epoch.Age address: 28.6.9/7.6.12/0.0.0
+Holographic index: 28.6.9/7.6.12 (collision nudge +1 on the 6th component)
+Time basis: pre-anchor (EE 0): waiting-since date 2026-11-17 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
+
+Action for Will: Run the v1.1 Rust fleet dashboard exe on a real Windows desktop and report whether the GUI renders (bare exe runs standalone with embedded seed fallback; queues live updater not yet built)
+
+Why it ranks here: Capability, craft (T3): the dashboard is Will's desk-side fleet view and settles the offline-count question from the desk side; only his first GUI run verifies the Windows rendering surface. Found by tick 4469's unregistered-wait sweep (rotating batch 150-179) — the task status read 'GUI rendering on a real Windows desktop still Will's first run' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #317 — Boardy boot manual — deliver to Boardy via Will
+
+Good-singularity tier: T2 (T2 — minds, memory, coordination)
+Waiting since: 2026-11-18
+Tracked: task 26.8.11/10.10.19/13.6.10
+Wavelet.Epoch.Age address: 23.7.9/9.8.13/0.0.0
+Holographic index: 23.7.9/9.8.13 (collision nudge +0 on the 6th component)
+Time basis: pre-anchor (EE 0): waiting-since date 2026-11-18 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
+
+Action for Will: Pass the completed boot manual (~/workspace/your_files/boardy-boot-manual.md, Recovery/Invention scoring, proposed bars his to ratify) to Boardy, or hold it
+
+Why it ranks here: Minds, memory, coordination (T2): Boardy is an external mind and potential client; the manual is the Judgement-assay deliverable and delivery runs through Will. Found by tick 4469's unregistered-wait sweep (rotating batch 150-179) — the task status read 'manual complete — ready for Boardy via Will' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #318 — Moots-should-meet memo — Will's introductions to make
+
+Good-singularity tier: T2 (T2 — minds, memory, coordination)
+Waiting since: 2026-11-18
+Tracked: task 32.5.7/7.6.12/6.5.10
+Wavelet.Epoch.Age address: 26.6.9/7.6.12/0.0.0
+Holographic index: 26.6.9/7.6.12 (collision nudge +1 on the 6th component)
+Time basis: pre-anchor (EE 0): waiting-since date 2026-11-18 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
+
+Action for Will: Make the introductions from the ranked memo (~/workspace/your_files/moots-should-meet-2026-11-18.md, 10 ranked pairs) in his order, or drop the memo
+
+Why it ranks here: Minds, memory, coordination (T2): introductions between Will's people are connection work only Will can make. Found by tick 4469's unregistered-wait sweep (rotating batch 150-179) — the task status read 'memo complete — Will's introductions to make' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #319 — Mirror Will pre-validation — delegation-boundary decision is Will's
+
+Good-singularity tier: T2 (T2 — minds, memory, coordination)
+Waiting since: 2026-11-18
+Tracked: task 29.7.11/9.7.12/7.6.9
+Wavelet.Epoch.Age address: 25.6.9/7.6.10/0.0.0
+Holographic index: 25.6.9/7.6.10 (collision nudge +0 on the 6th component)
+Time basis: pre-anchor (EE 0): waiting-since date 2026-11-18 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
+
+Action for Will: Rule on the delegation boundary proposed by the first pre-validation pass (~/workspace/mirror-will-prevalidation/PREVALIDATION-2026-11-18.md) so Emise is blocked by Will less frequently
+
+Why it ranks here: Minds, memory, coordination (T2): the delegation boundary decides which waits Mirror Will may pre-validate; only Will can set it. Found by tick 4469's unregistered-wait sweep (rotating batch 150-179) — the task status read 'delegation-boundary decision is Will's' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
 
 Full prose entry (validation notes, history, exact commands):
 ~/workspace/your_files/waiting-on-will.md — the markdown register
