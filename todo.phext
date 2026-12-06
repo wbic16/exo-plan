@@ -41,13 +41,13 @@ never the .phext; rebuild after every edit).
 
 Will's follow-on order (task 31.6.9/8.7.12/7.6.10): keep the
 Waiting-on-Will register in this phext, and fully integrate the
-entire list — 176 findings + 219 register items — with the
+entire list — 176 findings + 218 register items — with the
 daily progress tracker, focused on what most improves the good
 singularity outcome.
 
 Collection 2 holds the integration:
 - Book = register number: one scroll per register item,
-  enumerated by its permanent number (219 active items).
+  enumerated by its permanent number (218 active items).
 - 2.1.1/1.2.1/1.1.1 — the ranked list: every register item and
   the high-leverage findings, in T1/T2/T3 good-singularity
   tiers, each with its stated rationale.
@@ -891,9 +891,6 @@ REGISTER #299 — phext.tech launch — two awsbox sudo phases (since 2026-11-28
 REGISTER #300 — cw.wishnode.net go-live — create repo, one sudo script, merge SSO PR (since 2026-11-28; task 34.6.9/8.6.11/5.5.9)
   Action: Three Will steps: (0) create the empty GitHub repo wbic16/cw-wishnode (PAT returns 403 on repo creation; local exo history at ~/workspace/cw-wishnode HEAD f1b7868 pushes up intact once it exists); (1) on awsbox: `sudo bash ~/cw-deploy/enable-cw.sh` — installs the binary, EE-stamped docroot, and example assets, takes the cert, installs the vhost + systemd unit, ends with self-checks; site goes live in open mode; (2) open and merge the phext-lattice PR from branch emise/sso-cw-audience (cw SSO audience, 76/76 oauth tests), then re-run the enable script to wire PHEXT_SSO_CW_URL, copy the shared secret file-to-file, and flip the site to SSO-required. Service built and verified end-to-end on the staged stack (EE 1314).
   Why: Capability, revenue (T3): cw.wishnode is the public product surface of the Crazy Wisdom doodle program — upload a .wav/.mp4, receive an artist's rendition — built for the podcaster market Will priced out on 2026-11-28. Mirror repair at tick 3841: #300 was in the markdown register but missing from this mirror (198 vs 199 items).
-REGISTER #301 — phext-lattice Lexicon — merge PR #98 (design words at 5D artifact addresses) (since 2026-11-22; task 23.4.10/6.5.9/6.5.8)
-  Action: Merge PR #98 in wbic16/phext-lattice (https://github.com/wbic16/phext-lattice/pull/98 — branch emise/uml6d-lexicon @ 681767d on exo c7702ae): DESIGN.md Lexicon section, seed lexicon scroll at 1.1.1/4.1.1/1.1.3 byte-for-byte round-trip verified, word statement + references in uml6d_diagram, lib 202 + bin 121 tests passed on scroll-central (sole failure the pre-existing e2e_local latency assertion, baseline-identical). [task 23.4.10/6.5.9/6.5.8]
-  Why: Capability, craft (T3): the Lexicon binds design words to 5D artifact addresses; complete and tested, only Will's merge remains. Found by tick 3878's unregistered-wait sweep (rotating batch 61-90) — the task record (issued 2026-11-22) reads 'COMPLETE — Lexicon shipped as PR #98 … Merge is Will's' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass.
 REGISTER #302 — docs.phext.io go-live — run the staged deploy step on awsbox (since 2026-11-22; task 41.7.8/9.6.11/5.7.9)
   Action: Run the docs.phext.io step of the awsbox deploy roll-up (deploy.sh in the staged launch package at ~/docs-phext-launch/ on awsbox); the phdoc site is built, locally proven, and staged (EE 89, 2026-11-22) but not live. Emise verifies the live site after the run. [task 41.7.8/9.6.11/5.7.9]
   Why: Capability, craft (T3): docs.phext.io is the public phdoc documentation surface; built and staged, held only on Will's deploy run. Found by tick 3878's unregistered-wait sweep (rotating batch 61-90) — the task record (issued 2026-11-22) reads 'STAGED … Goes live when the awsbox deploy roll-up runs its docs.phext.io step (deploy.sh) — Will's run' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass.
@@ -980,7 +977,7 @@ FINDING 32.8.14/10.8.18/7.7.15 — ssd — LatentSubstrate — a latent-space-na
 FINDING 29.6.11/7.7.14/8.6.11 — human — Consciousness Hosting API — REST API for spinning up Monday-pipeline consciousness instances on SQ (spec, last touched 2025-05-18)
   Why: Hosting a text-based consciousness as an API call: the Monday pipeline made into infrastructure anyone can instantiate.
 
-Register items ranked: 219 of 219 — the entire register. Findings ranked: 31 of 175 — the high-leverage head; the rest are ranked T3-adjacent by default and rise when a tier above them clears or Will re-ranks.# Tracker integration — how this phext stays alive
+Register items ranked: 218 of 218 — the entire register. Findings ranked: 31 of 175 — the high-leverage head; the rest are ranked T3-adjacent by default and rise when a tier above them clears or Will re-ranks.# Tracker integration — how this phext stays alive
 
 Will's order (2026-11-08, task 31.6.9/8.7.12/7.6.10): keep the
 register in todo.phext and fully integrate the entire list with
@@ -4126,23 +4123,7 @@ Why it ranks here: Capability, revenue (T3): cw.wishnode is the public product s
 Full prose entry (validation notes, history, exact commands):
 ~/workspace/your_files/waiting-on-will.md — the markdown register
 remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #301 — phext-lattice Lexicon — merge PR #98 (design words at 5D artifact addresses)
-
-Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
-Waiting since: 2026-11-22
-Tracked: task 23.4.10/6.5.9/6.5.8
-Wavelet.Epoch.Age address: 33.6.8/8.6.12/0.0.0
-Holographic index: 33.6.8/8.6.12 (collision nudge +1 on the 6th component)
-Time basis: waiting-since date 2026-11-22 is on/after the EE anchor but no creation time is on record; time counter left 0.0.0 rather than fabricated
-
-Action for Will: Merge PR #98 in wbic16/phext-lattice (https://github.com/wbic16/phext-lattice/pull/98 — branch emise/uml6d-lexicon @ 681767d on exo c7702ae): DESIGN.md Lexicon section, seed lexicon scroll at 1.1.1/4.1.1/1.1.3 byte-for-byte round-trip verified, word statement + references in uml6d_diagram, lib 202 + bin 121 tests passed on scroll-central (sole failure the pre-existing e2e_local latency assertion, baseline-identical). [task 23.4.10/6.5.9/6.5.8]
-
-Why it ranks here: Capability, craft (T3): the Lexicon binds design words to 5D artifact addresses; complete and tested, only Will's merge remains. Found by tick 3878's unregistered-wait sweep (rotating batch 61-90) — the task record (issued 2026-11-22) reads 'COMPLETE — Lexicon shipped as PR #98 … Merge is Will's' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass.
-
-Full prose entry (validation notes, history, exact commands):
-~/workspace/your_files/waiting-on-will.md — the markdown register
-remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #302 — docs.phext.io go-live — run the staged deploy step on awsbox
+kept in step by the daily progress tracker's reconciliation.# Register #302 — docs.phext.io go-live — run the staged deploy step on awsbox
 
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-22
