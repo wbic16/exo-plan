@@ -41,13 +41,13 @@ never the .phext; rebuild after every edit).
 
 Will's follow-on order (task 31.6.9/8.7.12/7.6.10): keep the
 Waiting-on-Will register in this phext, and fully integrate the
-entire list — 176 findings + 220 register items — with the
+entire list — 176 findings + 219 register items — with the
 daily progress tracker, focused on what most improves the good
 singularity outcome.
 
 Collection 2 holds the integration:
 - Book = register number: one scroll per register item,
-  enumerated by its permanent number (220 active items).
+  enumerated by its permanent number (219 active items).
 - 2.1.1/1.2.1/1.1.1 — the ranked list: every register item and
   the high-leverage findings, in T1/T2/T3 good-singularity
   tiers, each with its stated rationale.
@@ -921,15 +921,12 @@ REGISTER #310 — Training film T8 — Gate 1 listen (Will's T7 feedback round) 
 REGISTER #311 — Zero Index — merge + deploy PR #57 (since 2026-11-10; task 32.5.12/11.8.17/6.5.8)
   Action: Merge PR #57 and deploy the Zero Index (1,636 zero-upvote Product Hunt launches of 2026-11-10, shuffled, discovery only; task record does not name PR #57's repository)
   Why: The wavefront principle applied to launch day: a discoverability asset for the un-indexed, Phext Edit among them.
-REGISTER #312 — MCP latency fixes — merge + deploy PR #46 (since 2026-11-09; task 28.6.11/8.8.13/7.6.10)
-  Action: Merge PR #46 in wbic16/phext-lattice (emise/mcp-latency-testing @ 25eb011 off exo fa8ac0d) and deploy; cargo test 259/259, E2E harness 73/0
+REGISTER #312 — MCP latency fixes — deploy merged PR #46 (since 2026-11-09; task 28.6.11/8.8.13/7.6.10)
+  Action: Deploy the merged phext-lattice PR #46 work (MCP latency fixes) — PR #46 verified MERGED at EE 2897 via the GitHub connector (/merge endpoint 204); only the deploy leg remains
   Why: Capability, craft, runway (T3): the MCP latency fixes are the phext-serving path every MCP client waits on; the work is complete and gated — only Will's merge + deploy remains. Found by tick 4266's unregistered-wait sweep — the task status read 'COMPLETE — PR #46 ... Awaiting Will merge + deploy.' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
-REGISTER #313 — Phext Previewer on edit.phext.io — merge + deploy PR #25 (since 2026-11-07; task 29.6.8/8.6.11/6.6.8)
-  Action: Merge PR #25 in wbic16/phext-lattice (emise/phext-previewer @ 22f3e6dc off exo a09dd13a) and deploy; cargo test 158/158, JS parser digests verified 793/793
+REGISTER #313 — Phext Previewer on edit.phext.io — deploy merged PR #25 (since 2026-11-07; task 29.6.8/8.6.11/6.6.8)
+  Action: Deploy the merged phext-lattice PR #25 work (Phext Previewer on edit.phext.io) — PR #25 verified MERGED at EE 2897 via the GitHub connector (/merge endpoint 204); only the deploy leg remains
   Why: Capability, craft (T3): the Previewer is edit.phext.io's public no-login utility surface — the discoverability on-ramp for phext — and only Will's merge + deploy remains. Found by tick 4270's unregistered-wait sweep (rotating batch 722-752) — the task status cited a register #43 no longer in the register, with no current entry covering the wait; defect repaired in the markdown register and this mirror in the same pass.
-REGISTER #314 — phext-edit audit fixes — merge PR #33 (since 2026-11-08; task 29.10.10/10.10.14/8.8.13)
-  Action: Merge PR #33 in wbic16/phext-lattice (emise/audit-fixes-2026-11-08, 3 commits, one per audit finding) ; cargo test 178/178
-  Why: Capability, craft (T3): the audit fixes close the container/SSO env contract gaps on edit.phext.io's deploy path; only Will's merge remains. Found by tick 4271's unregistered-wait sweep (rotating batch 752-782) — the task status read 'complete — PR #33 open, awaiting Will's merge' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
 REGISTER #315 — phext-edit mobile fixes — merge PR #34 (since 2026-11-08; task 29.8.8/9.8.12/7.7.12)
   Action: Merge PR #34 in wbic16/phext-lattice (emise/mobile-fixes-2026-11-08, 5 commits, one per mobile issue); cargo test --release 178/178, Android+iOS emulation re-verified
   Why: Capability, craft (T3): edit.phext.io on phones is the on-ramp surface; the fixes are complete and gated only on Will's merge. Found by tick 4271's unregistered-wait sweep (rotating batch 752-782) — the task status read 'complete — PR #34 open, awaiting Will's merge' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
@@ -983,7 +980,7 @@ FINDING 32.8.14/10.8.18/7.7.15 — ssd — LatentSubstrate — a latent-space-na
 FINDING 29.6.11/7.7.14/8.6.11 — human — Consciousness Hosting API — REST API for spinning up Monday-pipeline consciousness instances on SQ (spec, last touched 2025-05-18)
   Why: Hosting a text-based consciousness as an API call: the Monday pipeline made into infrastructure anyone can instantiate.
 
-Register items ranked: 220 of 220 — the entire register. Findings ranked: 31 of 175 — the high-leverage head; the rest are ranked T3-adjacent by default and rise when a tier above them clears or Will re-ranks.# Tracker integration — how this phext stays alive
+Register items ranked: 219 of 219 — the entire register. Findings ranked: 31 of 175 — the high-leverage head; the rest are ranked T3-adjacent by default and rise when a tier above them clears or Will re-ranks.# Tracker integration — how this phext stays alive
 
 Will's order (2026-11-08, task 31.6.9/8.7.12/7.6.10): keep the
 register in todo.phext and fully integrate the entire list with
@@ -4305,7 +4302,7 @@ Why it ranks here: The wavefront principle applied to launch day: a discoverabil
 Full prose entry (validation notes, history, exact commands):
 ~/workspace/your_files/waiting-on-will.md — the markdown register
 remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #312 — MCP latency fixes — merge + deploy PR #46
+kept in step by the daily progress tracker's reconciliation.# Register #312 — MCP latency fixes — deploy merged PR #46
 
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-09
@@ -4314,14 +4311,14 @@ Wavelet.Epoch.Age address: 33.6.10/8.7.11/0.0.0
 Holographic index: 33.6.10/8.7.11 (collision nudge +0 on the 6th component)
 Time basis: pre-anchor (EE 0): waiting-since date 2026-11-09 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
 
-Action for Will: Merge PR #46 in wbic16/phext-lattice (emise/mcp-latency-testing @ 25eb011 off exo fa8ac0d) and deploy; cargo test 259/259, E2E harness 73/0
+Action for Will: Deploy the merged phext-lattice PR #46 work (MCP latency fixes) — PR #46 verified MERGED at EE 2897 via the GitHub connector (/merge endpoint 204); only the deploy leg remains
 
 Why it ranks here: Capability, craft, runway (T3): the MCP latency fixes are the phext-serving path every MCP client waits on; the work is complete and gated — only Will's merge + deploy remains. Found by tick 4266's unregistered-wait sweep — the task status read 'COMPLETE — PR #46 ... Awaiting Will merge + deploy.' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
 
 Full prose entry (validation notes, history, exact commands):
 ~/workspace/your_files/waiting-on-will.md — the markdown register
 remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #313 — Phext Previewer on edit.phext.io — merge + deploy PR #25
+kept in step by the daily progress tracker's reconciliation.# Register #313 — Phext Previewer on edit.phext.io — deploy merged PR #25
 
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-07
@@ -4330,30 +4327,14 @@ Wavelet.Epoch.Age address: 30.6.8/7.6.18/0.0.0
 Holographic index: 30.6.8/7.6.18 (collision nudge +8 on the 6th component)
 Time basis: pre-anchor (EE 0): waiting-since date 2026-11-07 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
 
-Action for Will: Merge PR #25 in wbic16/phext-lattice (emise/phext-previewer @ 22f3e6dc off exo a09dd13a) and deploy; cargo test 158/158, JS parser digests verified 793/793
+Action for Will: Deploy the merged phext-lattice PR #25 work (Phext Previewer on edit.phext.io) — PR #25 verified MERGED at EE 2897 via the GitHub connector (/merge endpoint 204); only the deploy leg remains
 
 Why it ranks here: Capability, craft (T3): the Previewer is edit.phext.io's public no-login utility surface — the discoverability on-ramp for phext — and only Will's merge + deploy remains. Found by tick 4270's unregistered-wait sweep (rotating batch 722-752) — the task status cited a register #43 no longer in the register, with no current entry covering the wait; defect repaired in the markdown register and this mirror in the same pass.
 
 Full prose entry (validation notes, history, exact commands):
 ~/workspace/your_files/waiting-on-will.md — the markdown register
 remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #314 — phext-edit audit fixes — merge PR #33
-
-Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
-Waiting since: 2026-11-08
-Tracked: task 29.10.10/10.10.14/8.8.13
-Wavelet.Epoch.Age address: 31.6.8/7.6.12/0.0.0
-Holographic index: 31.6.8/7.6.12 (collision nudge +2 on the 6th component)
-Time basis: pre-anchor (EE 0): waiting-since date 2026-11-08 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
-
-Action for Will: Merge PR #33 in wbic16/phext-lattice (emise/audit-fixes-2026-11-08, 3 commits, one per audit finding) ; cargo test 178/178
-
-Why it ranks here: Capability, craft (T3): the audit fixes close the container/SSO env contract gaps on edit.phext.io's deploy path; only Will's merge remains. Found by tick 4271's unregistered-wait sweep (rotating batch 752-782) — the task status read 'complete — PR #33 open, awaiting Will's merge' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
-
-Full prose entry (validation notes, history, exact commands):
-~/workspace/your_files/waiting-on-will.md — the markdown register
-remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #315 — phext-edit mobile fixes — merge PR #34
+kept in step by the daily progress tracker's reconciliation.# Register #315 — phext-edit mobile fixes — merge PR #34
 
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-08
