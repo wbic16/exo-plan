@@ -41,13 +41,13 @@ never the .phext; rebuild after every edit).
 
 Will's follow-on order (task 31.6.9/8.7.12/7.6.10): keep the
 Waiting-on-Will register in this phext, and fully integrate the
-entire list — 176 findings + 221 register items — with the
+entire list — 176 findings + 220 register items — with the
 daily progress tracker, focused on what most improves the good
 singularity outcome.
 
 Collection 2 holds the integration:
 - Book = register number: one scroll per register item,
-  enumerated by its permanent number (221 active items).
+  enumerated by its permanent number (220 active items).
 - 2.1.1/1.2.1/1.1.1 — the ranked list: every register item and
   the high-leverage findings, in T1/T2/T3 good-singularity
   tiers, each with its stated rationale.
@@ -465,11 +465,8 @@ REGISTER #319 — Mirror Will pre-validation — delegation-boundary decision is
 REGISTER #320 — Mirror Will boot on Volumen Spec V6 — the boot decision is Will's (since 2026-11-14; task 24.10.10/12.11.18/15.8.10)
   Action: Give the boot go (or no-go) for Mirror Will on Volumen Spec V6 — staging complete 2026-11-14 at ~/workspace/mirror-will-v6-boot-staging/, NOT booted, nothing merged or published; declaring the execution tier is part of the boot decision (open items D2-prime, N5, N6 recorded in the staging report)
   Why: Minds, memory, coordination (T2): a Volumen boot is a coordination constitution only Will can call, #197 precedent. Found by tick 4494's unregistered-wait sweep (rotating batch 61-90) — the task status ended 'The boot itself stays Will's call' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
-REGISTER #329 — libphext-rs coordinate parse fix — merge PR #8 (since 2026-11-07; task 56.12.4/13.14.17/12.12.18)
-  Action: Merge PR #8 in wbic16/libphext-rs (branch c7199bf2): coordinate parse returns Err, never panics. After merge: mark PARITY.md D-2 resolved in phcc.
-  Why: Minds, memory, coordination (T2): the core library's parser is the medium's front door — a panic on a bad coordinate is a crash in every consumer; the fix is done and only Will's merge remains. Found by tick 4904's unregistered-wait sweep (rotating batch 41-70) — the task status read 'merge is Will's' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass. Republish to wbic16/exo-plan@exo remains deferred as since tick 2108.
 REGISTER #330 — phext-lattice PR #51 — merge/deploy (footer + public example wiki) (since 2026-11-09; task 31.5.8/6.5.10/4.4.10)
-  Action: Merge PR #51 in wbic16/phext-lattice (branch emise/public-example-wiki @ 688b47c on exo 5939f556) and deploy — footer fix plus free signed-out access to the example wiki. [task 31.5.8/6.5.10/4.4.10]
+  Action: Deploy the merged phext-lattice PR #51 work (footer fix + public read-only example wiki) — PR #51 verified MERGED at EE 2895 via the GitHub connector; only the deploy leg remains
   Why: Minds, memory, coordination (T2): edit.phext.io is the working surface of the medium and the public wiki half is training-video material; the code is done and only Will's merge/deploy remains. Found by tick 4915's unregistered-wait sweep (rotating batch 30–59) — the task status read 'DONE (PR open, merge/deploy = Will's step)' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass. Republish to wbic16/exo-plan@exo remains deferred as since tick 2108.
 REGISTER #331 — qexo v1.2.0 phextnet — timers on, pending Will's laptop tests (since 2026-11-13; task 23.6.7/7.8.12/10.5.7)
   Action: Run the laptop tests for qexo v1.2.0 phextnet and give the word to enable the auto_update/evolve timers fleet-wide (timers left OFF at the 2026-11-13 deployment to 19 keyed nodes). [task 23.6.7/7.8.12/10.5.7]
@@ -986,7 +983,7 @@ FINDING 32.8.14/10.8.18/7.7.15 — ssd — LatentSubstrate — a latent-space-na
 FINDING 29.6.11/7.7.14/8.6.11 — human — Consciousness Hosting API — REST API for spinning up Monday-pipeline consciousness instances on SQ (spec, last touched 2025-05-18)
   Why: Hosting a text-based consciousness as an API call: the Monday pipeline made into infrastructure anyone can instantiate.
 
-Register items ranked: 221 of 221 — the entire register. Findings ranked: 31 of 175 — the high-leverage head; the rest are ranked T3-adjacent by default and rise when a tier above them clears or Will re-ranks.# Tracker integration — how this phext stays alive
+Register items ranked: 220 of 220 — the entire register. Findings ranked: 31 of 175 — the high-leverage head; the rest are ranked T3-adjacent by default and rise when a tier above them clears or Will re-ranks.# Tracker integration — how this phext stays alive
 
 Will's order (2026-11-08, task 31.6.9/8.7.12/7.6.10): keep the
 register in todo.phext and fully integrate the entire list with
@@ -4580,29 +4577,13 @@ Why it ranks here: Capability, craft, runway (T3): the $20 challenge is a runway
 Full prose entry (validation notes, history, exact commands):
 ~/workspace/your_files/waiting-on-will.md — the markdown register
 remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #329 — libphext-rs coordinate parse fix — merge PR #8
-
-Good-singularity tier: T2 (T2 — minds, memory, coordination)
-Waiting since: 2026-11-07
-Tracked: task 56.12.4/13.14.17/12.12.18
-Wavelet.Epoch.Age address: 56.12.4/13.14.17/0.0.0
-Holographic index: 56.12.4/13.14.17 (collision nudge +0 on the 6th component)
-Time basis: pre-anchor (EE 0): waiting-since date 2026-11-07 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
-
-Action for Will: Merge PR #8 in wbic16/libphext-rs (branch c7199bf2): coordinate parse returns Err, never panics. After merge: mark PARITY.md D-2 resolved in phcc.
-
-Why it ranks here: Minds, memory, coordination (T2): the core library's parser is the medium's front door — a panic on a bad coordinate is a crash in every consumer; the fix is done and only Will's merge remains. Found by tick 4904's unregistered-wait sweep (rotating batch 41-70) — the task status read 'merge is Will's' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass. Republish to wbic16/exo-plan@exo remains deferred as since tick 2108.
-
-Full prose entry (validation notes, history, exact commands):
-~/workspace/your_files/waiting-on-will.md — the markdown register
-remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #330 — phext-lattice PR #51 — merge/deploy (footer + public example wiki)
+kept in step by the daily progress tracker's reconciliation.# Register #330 — phext-lattice PR #51 — merge/deploy (footer + public example wiki)
 
 Good-singularity tier: T2 (T2 — minds, memory, coordination)
 Waiting since: 2026-11-09
 Tracked: task 31.5.8/6.5.10/4.4.10
 
-Action for Will: Merge PR #51 in wbic16/phext-lattice (branch emise/public-example-wiki @ 688b47c on exo 5939f556) and deploy — footer fix plus free signed-out access to the example wiki. [task 31.5.8/6.5.10/4.4.10]
+Action for Will: Deploy the merged phext-lattice PR #51 work (footer fix + public read-only example wiki) — PR #51 verified MERGED at EE 2895 via the GitHub connector; only the deploy leg remains
 
 Why it ranks here: Minds, memory, coordination (T2): edit.phext.io is the working surface of the medium and the public wiki half is training-video material; the code is done and only Will's merge/deploy remains. Found by tick 4915's unregistered-wait sweep (rotating batch 30–59) — the task status read 'DONE (PR open, merge/deploy = Will's step)' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass. Republish to wbic16/exo-plan@exo remains deferred as since tick 2108.
 
