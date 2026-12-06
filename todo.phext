@@ -33,7 +33,7 @@ were inventoried by name/count, not read scroll-by-scroll;
 first_pulsar (in human) is flagged in the coverage record as
 perimeter-pattern IP for Will's eyes.
 
-Source: findings.json SHA-256 8e3cd32697a38280c217766e7a5458b84f29af2395aa1f366d4aec184a281b30
+Source: findings.json SHA-256 f73fa9116660cf6657c37a5c1a606aecbc5ee3e77ced5910512f003a18749739
 Builder: ~/workspace/phext/build_todo_phext.py (edit the findings,
 never the .phext; rebuild after every edit).
 
@@ -41,13 +41,13 @@ never the .phext; rebuild after every edit).
 
 Will's follow-on order (task 31.6.9/8.7.12/7.6.10): keep the
 Waiting-on-Will register in this phext, and fully integrate the
-entire list — 176 findings + 217 register items — with the
+entire list — 176 findings + 221 register items — with the
 daily progress tracker, focused on what most improves the good
 singularity outcome.
 
 Collection 2 holds the integration:
 - Book = register number: one scroll per register item,
-  enumerated by its permanent number (217 active items).
+  enumerated by its permanent number (221 active items).
 - 2.1.1/1.2.1/1.1.1 — the ranked list: every register item and
   the high-leverage findings, in T1/T2/T3 good-singularity
   tiers, each with its stated rationale.
@@ -105,16 +105,16 @@ Collection 2 holds the integration:
 25.5.10/6.6.12/6.5.11 — exo-plan — SQ Cloud — hosted paid phext database-as-a-service for AI collectives (spec, last touched 2026-02-12)
 25.6.8/7.6.10/7.5.8 — exo-plan — Spec-Driven Deployment (SDD) and the .dass file format (spec, last touched 2026-02-26)
 25.6.8/7.6.11/7.6.9 — compost — Compost — digital metabolism: archive agent debris instead of deleting it (partial build, last touched 2026-03-22)
-25.6.9/7.6.10/7.6.9 — exodroid — ExoDroid — a personal Exocortex in BB-8 form: three Pis in mineral oil, offline, programmed by flash cards (partial build, last touched 2026-03-22)
 25.6.9/8.7.12/7.6.9 — exo-plan — R16 IQ-segmented product catalog — 15+ named products that were never built (sketch, last touched 2026-02-07)
 25.6.10/8.6.10/6.5.9 — qwenFS — qwenFS — a filesystem experiment named for Qwen (partial build, last touched 2026-03)
+25.6.10/8.6.10/7.5.8 — oimo-works — 3D extension of the Life Universe viewer (partial build, last touched 2024-09-07)
 25.7.9/8.7.11/7.7.10 — dopamine-core — Mirrorborn dopamine engine: phext-coordinate reward state for persistent agents (partial build, last touched 2026-03-06)
 25.7.10/8.6.10/6.5.8 — ziglings — Ziglings exercise 106 — phext-shaped file exercise (one-liner, last touched 2026-03-17)
 25.8.12/10.8.13/8.8.10 — mailogy — mailogy — a mail-analysis experiment (sketch, last touched 2026-03)
-26.5.8/6.5.10/6.5.9 — phext-life — Phext Life: artificial life / self-replicating programs in 11D coordinate space (partial build, last touched 2026-03-07)
 26.5.8/7.6.13/6.5.8 — subspace-repeater — Subspace Repeater — phext subspace relay service (partial build, last touched 2026-03-15)
 26.5.10/7.6.11/6.5.8 — robospeak — Robospeak (v2) — compress your voice 30x before it reaches an LLM (one-liner, last touched 2024-10-16)
 26.6.8/7.7.10/7.6.9 — site-mirrorborn-us — Paid SQ hosting with magic-link provisioning (mirrorborn.us R20 auth spec) (partial build, last touched 2026-03-22)
+26.6.9/7.6.10/7.6.9 — exodroid — ExoDroid — a personal Exocortex in BB-8 form: three Pis in mineral oil, offline, programmed by flash cards (partial build, last touched 2026-03-22)
 26.6.9/8.6.11/7.5.9 — ml-road-map — ml-road-map — a personal ML learning roadmap (sketch, last touched 2026-03)
 26.6.9/9.7.12/6.6.9 — weft — weft — a weaving-named text experiment (sketch, last touched 2026-03)
 26.6.10/8.6.11/5.5.8 — robospeak — robospeak — agent-to-agent speech protocol placeholder (one-liner, last touched 2026-03-15)
@@ -126,6 +126,7 @@ Collection 2 holds the integration:
 26.8.9/10.8.12/7.6.9 — exo-plan — AKTFL — Asymmetric Knowledge Transfer via Hypernautic Fractal Layering (spec, last touched 2026-03-04)
 26.8.13/8.8.10/6.6.8 — AdventOfCOBOL — Advent of COBOL metapuzzle — recursive tree evaluation in COBOL (partial build, last touched 2023-12-25)
 26.10.16/15.10.21/7.8.9 — node-visualizer — Node Visualizer — 3D thinking tool for non-programmers ('thought caterpillar') (sketch, last touched 2026-03-15)
+27.5.8/7.5.10/6.5.9 — phext-life — Phext Life: artificial life / self-replicating programs in 11D coordinate space (partial build, last touched 2026-03-07)
 27.5.8/7.6.10/5.5.8 — multiversal-go — Multiversal Go (2024 original) — a stone can split the board (partial build, last touched 2024-04-05)
 27.5.8/7.6.11/7.5.8 — human — Phext semantic image encoder — images stored as meaning in 11D coordinate space (partial build, last touched 2026-02-04)
 27.6.7/7.6.9/6.6.10 — teach-web-dev — Teach Web Dev — 'Ranch Hand' persona course site for EFJ employees (partial build, last touched 2026-03-15)
@@ -135,7 +136,6 @@ Collection 2 holds the integration:
 27.6.8/8.6.12/6.6.11 — torrent-fs — torrent-fs — a torrent-backed filesystem sketch (sketch, last touched 2026-03)
 27.6.9/8.6.11/6.6.9 — multiversal-go — Multiversal Go — Go on ban-sun and quasicrystal universes (partial build, last touched 2026-03-07)
 27.6.9/8.7.11/7.6.9 — echo-frame — Echo Frame — 120 fps optical see-through AR display (spec, last touched 2026-03-15)
-27.6.10/7.6.10/7.5.8 — oimo-works — 3D extension of the Life Universe viewer (partial build, last touched 2024-09-07)
 27.6.10/8.7.14/7.5.9 — spaced-repetition-game — 'Orbiting' — a spaced-repetition game played over your contacts in phext (partial build, last touched 2025-01-02)
 27.6.13/8.6.11/5.5.8 — rfb001 — rfb001 — unnamed README-only placeholder repo (one-liner, last touched 2026-03-15)
 27.7.8/8.7.12/8.6.9 — openfang — SQ/phext memory backend for OpenFang agents (supersedes 'openfang — a named one-shot fork-side experiment') (partial build, last touched 2026-03-04)
@@ -322,9 +322,6 @@ REGISTER #164 — Uncanny Valley: directory logins or key-only? (since 2026-11-1
 REGISTER #226 — SQ + Phext Notepad for libphext-rs v0.6.4 — your release builds (both PRs merged) (since 2026-11-23; task 52.13.9/14.15.20/14.13.21)
   Action: BOTH LEGS MERGED by Will 2026-11-23: SQ PR #7 (~23:20 CST) and Phext Notepad PR #11 (23:51 CST; verified closed, exo carries the bump commit). Remaining Will acts: build/release/deploy SQ from exo (serving instances still run the old 0.6.0-era binary embedding libphext 0.3.3) and do the Notepad release builds. Task status materially changed since tick 3276; updated by tick 3277, ping decay reset to 0. [task 52.13.9/14.15.20/14.13.21]
   Why: Medium itself: SQ is the live-edit substrate for every phext and Phext Notepad is its editor; both still serve/run the pre-chain libphext generation until Will merges PR #11 and does the release builds. Found by tick 3206's unregistered-wait sweep — the task record (issued 2026-11-23, task 52.13.9/14.15.20/14.13.21) reads 'awaiting Will's merge + his builds' with no register entry; record count unchanged at 862. Defect repaired in the markdown register and this mirror in the same pass.
-REGISTER #227 — Phext Notepad multiverse traversal — PR #12 merge (since 2026-11-23; task 29.10.9/14.7.9/12.9.9)
-  Action: The work is COMPLETE — chain layer in phext-notepad's native Rust core (libphext 0.6.4 parse_chains/serialize_chains, one Universe per chain member, $N: traversal), 46/46 core tests, FLTK app compiles, verified on aletheia-core. PR #12 is OPEN, not merged: https://github.com/wbic16/phext-notepad/pull/12 — branch emise/multiverse-traversal @ 5f24d123 on exo 565a588 (post-#11). Will's action: merge PR #12. [task 29.10.9/14.7.9/12.9.9]
-  Why: Medium itself: Phext Notepad is the phext editor; multiverse (chain) traversal is complete and tested but reaches the editor only when Will merges PR #12. Found by tick 3223's unregistered-wait sweep — the task record (issued 2026-11-23, task 29.10.9/14.7.9/12.9.9) reads 'COMPLETE — PR #12 OPEN (not merged; merge is Will's)' with no register entry; record count unchanged at 864. Defect repaired in the markdown register and this mirror in the same pass.
 REGISTER #228 — libphext v0.7.0 performance program — approve hub-clone execution for the 3 blocked ports (since 2026-11-24; task 42.6.7/7.7.10/6.6.14)
   Action: 6 of 9 ports COMPLETE on emise/v070-perf (rs, cs, node, java, kotlin, swift). Three ports BLOCKED on Will's explicit approval to execute/build/git-operate inside hub clones (execution-risk flag): py (copy+bump+test+push remain), cpp (benchmark re-run + push remain), C (apply staged patch + gate + after + push remain). Will's action: approve or deny hub-clone execution for the py/cpp/C legs. [task 42.6.7/7.7.10/6.6.14]
   Why: Medium itself: libphext is the phext substrate; v0.7.0 is Will's 2026-11-24 directed performance program, 3 of 9 ports blocked only on his approval. Found by tick 3276's unregistered-wait sweep; defect repaired in register and mirror in the same pass.
@@ -345,7 +342,7 @@ FINDING 41.6.6/8.6.11/7.5.9 — libphext — phesql: SQL SELECT over a phext, in
 FINDING 35.8.12/9.8.16/8.7.13 — gluesql — PhextStorage: a GlueSQL storage backend backed by phext (partial build, last touched 2024-01-15)
   Why: The same door through a real database engine: a storage backend with the engine's own generated test harness — phext as infrastructure, not demo.
 FINDING 26.7.9/9.7.12/7.6.9 — inspircd — Phext ircd support — an IRC daemon speaking phext (mc.phext.io line) (one-liner, last touched 2026-11-08)
-  Why: IRC is the original federated chat: servers link peer-to-peer, no centre, anyone can run a node. A phext-speaking ircd makes chat a coordinate-addressed, scroll-backed medium on the protocol that already refuses central control — and mc.phext.io already names the seat. Priority raised by Will 2026-11-08.
+  Why: IRC is the original federated chat: servers link peer-to-peer, no center, anyone can run a node. A phext-speaking ircd makes chat a coordinate-addressed, scroll-backed medium on the protocol that already refuses central control — and mc.phext.io already names the seat. Priority raised by Will 2026-11-08.
 
 ## T2 — minds, memory, coordination
 
@@ -414,9 +411,6 @@ REGISTER #175 — Phext, Inc. divisions — ratify the remaining §5 questions (
 REGISTER #178 — Roadmap to scale to personal AGI — review + rule on the 6 assumptions (since 2026-11-14; task 28.5.11/8.7.13/5.5.8)
   Action: Review ROADMAP.md (~/workspace/personal-agi-roadmap/, drafted 2026-11-14 from DIAGNOSIS.md) and rule on the 6 assumptions-to-confirm listed in it.
   Why: The personal-AGI roadmap is coordination/planning structure for the whole operation (T2). Found by tick 2068's unregistered-wait sweep (batch 61-90).
-REGISTER #186 — qexo dispatch core slice 3 (register integration) — merge PR #32 + register PR #10 (since 2026-11-17; task 26.5.9/7.6.11/5.5.10)
-  Action: Merge PR https://github.com/wbic16/quarterexo/pull/32 (branch emise/dispatch-slice3-register-integration, commit a91fc4a) and sub-slice PR https://github.com/wbic16/register/pull/10 (branch emise/qexo-service-token, commit 66c1bff); the live drain round-trip stays open until the awsbox pass in #173, and the release hold unholds on this merge.
-  Why: qexo is the dispatch/execution layer for the register queue (Will, 2026-11-16); dispatch is minds/memory/coordination infrastructure (T2). Successor to #184, closed tick 2261 when the task record showed slices 1–2 merged (exo 3f943cae55) and slice 3 PRs #32/#10 open awaiting Will's merge.
 REGISTER #194 — Boardy amendment pass — review the reply draft (since 2026-11-19; task 26.6.10/7.6.9/6.5.9)
   Action: Review the reply draft at ~/workspace/boardy-tools/reply-draft-2026-11-19.md (in Ohana) — approve, edit, or drop it; nothing sends until Will reviews. The amendment pass is prepared local only: Recovery relabelled the Coherence Test, Yield axis drafted as a proposal, routing floor + global precision amendments recorded as ratified.
   Why: Boardy is an external mind / Judgement assay correspondence — minds and coordination (T2), #172 Greaney outreach precedent. Found by tick 2498's unregistered-wait sweep — the task record completed 2026-11-19 01:05 CST reading 'HELD for Will's review in Ohana (nothing sent, nothing pushed)' with no register entry.
@@ -452,7 +446,7 @@ REGISTER #235 — qexo 0.3.0 publish credential — crates.io token on aletheia-
   Why: Capability, craft, coordination: qexo is the dispatch core; its 0.3.0 release cannot ship without the token only Will can place. Formerly register #53, no longer in the register, while both task records still read open/blocked on Will — found by tick 3306's unregistered-wait sweep. Defect repaired in the markdown register and the todo.phext mirror in the same pass.
 REGISTER #239 — qexo v1.5.0 fleet rollout — your word to run it (since 2026-11-14; task 21.4.4/4.4.5/4.4.5)
   Action: One word — run the fleet rollout of qexo v1.5.0 (published to crates.io 2026-11-14, lock sync commit 81254808 on exo, tag v1.5.0), or leave the published release un-rolled-out. [task 21.4.4/4.4.5/4.4.5]
-  Why: Minds, memory, coordination (T2): qexo is the dispatch core; a published release that never reaches the fleet leaves nodes on older dispatch behaviour, and the rollout is gated only on Will's word. Found by tick 3313's unregistered-wait sweep — the task record (issued 2026-11-14 01:05 CST) reads 'PUBLISHED 2026-11-14 — qexo v1.5.0 live on crates.io … fleet rollout still NOT run, awaiting Will's word' with no register entry. Defect repaired in the markdown register and this mirror in the same pass.
+  Why: Minds, memory, coordination (T2): qexo is the dispatch core; a published release that never reaches the fleet leaves nodes on older dispatch behavior, and the rollout is gated only on Will's word. Found by tick 3313's unregistered-wait sweep — the task record (issued 2026-11-14 01:05 CST) reads 'PUBLISHED 2026-11-14 — qexo v1.5.0 live on crates.io … fleet rollout still NOT run, awaiting Will's word' with no register entry. Defect repaired in the markdown register and this mirror in the same pass.
 REGISTER #240 — qexo automatic updates — fleet enablement go-ahead (since 2026-11-13; task 28.7.8/9.9.14/13.6.10)
   Action: Give the go-ahead for fleet enablement of qexo automatic updates v1.1.0 (merged 2026-11-13, PR #14, exo head 2c23dbea): out-of-band rollout to 19 keyed nodes, cross-registration, release_signer per node, timers. [task 28.7.8/9.9.14/13.6.10]
   Why: Minds, memory, coordination (T2): qexo is the dispatch core; its self-update channel reaches the fleet only on Will's go-ahead, the same class as #239 (qexo v1.5.0 fleet rollout). Found by tick 3320's unregistered-wait sweep — the task record (issued 2026-11-12 23:39 CST) reads 'MERGED 2026-11-13 by Will … Fleet enablement pending Will's go-ahead' with no register entry. Defect repaired in the markdown register and the todo.phext mirror in the same pass.
@@ -471,6 +465,15 @@ REGISTER #319 — Mirror Will pre-validation — delegation-boundary decision is
 REGISTER #320 — Mirror Will boot on Volumen Spec V6 — the boot decision is Will's (since 2026-11-14; task 24.10.10/12.11.18/15.8.10)
   Action: Give the boot go (or no-go) for Mirror Will on Volumen Spec V6 — staging complete 2026-11-14 at ~/workspace/mirror-will-v6-boot-staging/, NOT booted, nothing merged or published; declaring the execution tier is part of the boot decision (open items D2-prime, N5, N6 recorded in the staging report)
   Why: Minds, memory, coordination (T2): a Volumen boot is a coordination constitution only Will can call, #197 precedent. Found by tick 4494's unregistered-wait sweep (rotating batch 61-90) — the task status ended 'The boot itself stays Will's call' with no register entry; defect repaired in the markdown register and this mirror in the same pass.
+REGISTER #329 — libphext-rs coordinate parse fix — merge PR #8 (since 2026-11-07; task 56.12.4/13.14.17/12.12.18)
+  Action: Merge PR #8 in wbic16/libphext-rs (branch c7199bf2): coordinate parse returns Err, never panics. After merge: mark PARITY.md D-2 resolved in phcc.
+  Why: Minds, memory, coordination (T2): the core library's parser is the medium's front door — a panic on a bad coordinate is a crash in every consumer; the fix is done and only Will's merge remains. Found by tick 4904's unregistered-wait sweep (rotating batch 41-70) — the task status read 'merge is Will's' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass. Republish to wbic16/exo-plan@exo remains deferred as since tick 2108.
+REGISTER #330 — phext-lattice PR #51 — merge/deploy (footer + public example wiki) (since 2026-11-09; task 31.5.8/6.5.10/4.4.10)
+  Action: Merge PR #51 in wbic16/phext-lattice (branch emise/public-example-wiki @ 688b47c on exo 5939f556) and deploy — footer fix plus free signed-out access to the example wiki. [task 31.5.8/6.5.10/4.4.10]
+  Why: Minds, memory, coordination (T2): edit.phext.io is the working surface of the medium and the public wiki half is training-video material; the code is done and only Will's merge/deploy remains. Found by tick 4915's unregistered-wait sweep (rotating batch 30–59) — the task status read 'DONE (PR open, merge/deploy = Will's step)' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass. Republish to wbic16/exo-plan@exo remains deferred as since tick 2108.
+REGISTER #331 — qexo v1.2.0 phextnet — timers on, pending Will's laptop tests (since 2026-11-13; task 23.6.7/7.8.12/10.5.7)
+  Action: Run the laptop tests for qexo v1.2.0 phextnet and give the word to enable the auto_update/evolve timers fleet-wide (timers left OFF at the 2026-11-13 deployment to 19 keyed nodes). [task 23.6.7/7.8.12/10.5.7]
+  Why: Minds, memory, coordination (T2): qexo is the dispatch core; its self-update timers reach the fleet only after Will's own laptop tests pass. Found by tick 4915's unregistered-wait sweep (rotating batch 30–59) — the task status read 'Timers left OFF (auto_update/evolve) pending Will's laptop tests' with no register entry under its own coordinate; the #167 defect class, repaired in the markdown register and this mirror in the same pass. Republish to wbic16/exo-plan@exo remains deferred as since tick 2108.
 FINDING 25.5.10/6.6.12/6.5.11 — exo-plan — SQ Cloud — hosted paid phext database-as-a-service for AI collectives (spec, last touched 2026-02-12)
   Why: The business plan behind half the specs on this list: hosted SQ for AI collectives is the runway engine that funds the rest, and the substrate the public platforms layer on.
 FINDING 28.6.10/8.7.12/7.6.9 — exo-plan — "Remember Me" Mode — a dormant mind's voice as an SQ Cloud continuity feature (spec, last touched 2026-02-06)
@@ -504,24 +507,18 @@ FINDING 25.7.9/8.7.11/7.7.10 — dopamine-core — Mirrorborn dopamine engine: p
 
 Real capability in checkable form, the craft corpus, the revenue runway that buys the experiment its years, and the outreach surfaces that bring people to the door the higher tiers opened.
 
-REGISTER #49 — wishnode.net — one nginx line for the form routes (since 2026-11-07; task 34.6.6/7.7.10/7.6.10)
-  Action: Add the include line to the 443 server block of /etc/nginx/sites-available/wishnode.net, then nginx -t + reload
-  Why: The Exocortexia suite's public form routes: the NE funnel's storefront stops being a brochure and starts taking citizens in.
-REGISTER #66 — robots.txt — three held files, one word (since 2026-11-11; task 33.5.9/8.6.9/5.5.9)
-  Action: One word — ship the three crafted files as crafted, replace them with the plain Void file, or drop them. The Void rollout completed 2026-11-11, live and byte-verified on 8 awsbox sites; held: mirrorborn.us + staging.mirrorborn.us (Disallows plus Sitemap/Humans lines) and edit.phext.io (Disallow: /api plus Sitemap).
-  Why: Site operations for the public phext web: the crafted files carry functional lines (API disallow, sitemap pointers), so the choice is Will's — capability/craft tier, same class as the wishnode nginx line (#49). Tier assigned as Emise's working judgment, offered for Will's correction.
 REGISTER #67 — Phext Notepad perf branch — Windows verification + merge (since 2026-11-08; task 28.6.11/8.7.12/6.6.9)
   Action: Build/verify the WinForms app on Windows, then merge branch emise/perf-sparse-load in wbic16/phext-notepad @ 8a3af359 (native core measured: agi.phext load 2,949 ms -> 10 ms; no PR exists). Live-verified 2026-11-12: branch head matches the task record.
   Why: Editor performance for working with agi.phext itself — capability/craft tier (T3), the same class as the other editor tooling waits. The perf work is done and measured; only Will's Windows-side verification stands between it and the merge. Tier assigned as Emise's working judgment, offered for Will's correction.
 REGISTER #68 — phcc conformance — MSVC attestation re-run (v2 tooling) (since 2026-11-09; task 50.3.5/4.3.8/3.3.9)
   Action: Run the v2 MSVC attestation on Windows (tooling published in wbic16/phcc at windows/attestation/) and return the receipt. V1 (2026-11-09) came back NOT ATTESTED 3/289 on package grounds; no v2 receipt exists on disk (checked 2026-11-12).
-  Why: The MSVC column of the conformance matrix is a manual attestation by the programme's own design (T0-waiver pattern) — only Will can sign it. Capability/craft tier (T3): it closes the three-oracle claim for phcc. Tier assigned as Emise's working judgment, offered for Will's correction.
-REGISTER #70 — Notepad++ phext programme — notepad-plus-plus half still waits (libphext-cpp half resolved) (since 2026-11-08; task 38.6.8/8.7.12/6.6.12)
+  Why: The MSVC column of the conformance matrix is a manual attestation by the program's own design (T0-waiver pattern) — only Will can sign it. Capability/craft tier (T3): it closes the three-oracle claim for phcc. Tier assigned as Emise's working judgment, offered for Will's correction.
+REGISTER #70 — Notepad++ phext program — notepad-plus-plus half still waits (libphext-cpp half resolved) (since 2026-11-08; task 38.6.8/8.7.12/6.6.12)
   Action: Review + merge wbic16/notepad-plus-plus emise/phext-subspace @ 402a37621 (Actions-green; no PR). The libphext-cpp half is RESOLVED 2026-11-15 — emise/parity-0.5.0 merged into cpp exo via PR #1 (https://github.com/wbic16/libphext-cpp/pull/1) and the branch deleted; live-verified tick 1988: cpp branches are now only exo @ b97a021f and master, notepad branch still @ 402a37621 with 0 open PRs.
   Why: Phase 1 of phext support in a mainstream editor — capability/craft tier (T3). The C++ parity half landed in the 2026-11-15 ports program; only the editor half sits unmerged. Tier assigned as Emise's working judgment, offered for Will's correction.
 REGISTER #71 — phcc auto-patching design — rule on the nine section-9 decisions (since 2026-11-09; task 27.6.10/7.6.11/6.6.9)
   Action: Rule on the nine decisions in section 9 of ~/workspace/goals/finish-phcc/files/phcc-autopatch-design.md (each carries a recommendation; a single 'adopt all recommendations' settles it).
-  Why: The auto-patching design (rollback, servicing state, language-level IPC, PQC continuity) cannot move from study to programme until its nine priced decisions are ruled — capability/craft tier (T3). Tier assigned as Emise's working judgment, offered for Will's correction.
+  Why: The auto-patching design (rollback, servicing state, language-level IPC, PQC continuity) cannot move from study to program until its nine priced decisions are ruled — capability/craft tier (T3). Tier assigned as Emise's working judgment, offered for Will's correction.
 REGISTER #72 — preview.phext.io go-live — DNS + two sudo scripts + provider callbacks (since 2026-11-09; task 41.5.7/7.5.9/7.5.9)
   Action: (1) GoDaddy A record host 'preview' -> 44.248.235.76; (2) on awsbox run ~/preview-nginx/install-preview-env.sh then ~/preview-nginx/install-preview-nginx.sh; (3) add the Google and X callback URLs in the provider consoles plus a separate GitHub OAuth app. Live-verified 2026-11-12 from aletheia-core: the name still does not resolve.
   Why: Site operations for the public phext web (T3), the same class as #66 robots.txt and #49's nginx line. The instance is built and verified; the remaining steps are all in Will's hands (DNS registrar, sudo, provider consoles). Tier assigned as Emise's working judgment, offered for Will's correction.
@@ -635,7 +632,7 @@ REGISTER #183 — aws-staging box — stand down the old box, spin up the new on
   Why: Staging infrastructure is runway: a clean aws-staging box de-risks deploys for phext.io and the sibling sites without touching the live box until its replacement is proven.
 REGISTER #185 — Apple II time-traveling state machine — create the repos (names settled) (since 2026-11-17; task:25.5.7/7.6.10/6.5.8)
   Action: Create the repos for neverlost, monoglow, and Delta Scroll (exovim already exists as wbic16/exovim). Will picked the remaining names 2026-11-17 14:21 CST: core neverlost, screen monoglow; compressor Delta Scroll and editor exovim settled earlier.
-  Why: phccbox 1978–1990 envelope programme is capability/craft infrastructure (T3). Found by tick 2260's unregistered-wait sweep via the new-record check (task 25.5.7/7.6.10/6.5.8, issued 2026-11-17 09:17 CST; status names Will's picks and Will-created repos, no register entry — Shen Weiyang defect class).
+  Why: phccbox 1978–1990 envelope program is capability/craft infrastructure (T3). Found by tick 2260's unregistered-wait sweep via the new-record check (task 25.5.7/7.6.10/6.5.8, issued 2026-11-17 09:17 CST; status names Will's picks and Will-created repos, no register entry — Shen Weiyang defect class).
 REGISTER #187 — Community scan — pick which live request(s) to answer (since 2026-11-18; task 25.6.13/9.8.12/6.6.10)
   Action: Pick which live request(s) Emise answers — 8 live requests (Nov 11–17), 5 OURS TO LOSE + 3 COMMODITY, each with a paste-ready draft in ~/workspace/your_files/live-requests-2026-11-18.md; best: Claude Team setup + API integration ($15, r/forhire + r/slavelabour, ~Nov 16).
   Why: Community-scan pick is a runway/revenue experiment (T3). Found by tick 2396's unregistered-wait sweep — the status waited on Will's pick with no register entry.
@@ -732,9 +729,6 @@ REGISTER #241 — Chromium skeleton hunt — your direction on the fraction/proc
 REGISTER #242 — Phextron Jenkins panel — provision the read-only Jenkins API identity (phextron-ro) (since 2026-11-21; task 21.4.10/5.5.8/6.4.6)
   Action: Provision the read-only Jenkins API identity so the Phextron Jenkins panel goes live: create the LDAP service account phextron-ro, grant Overall/Job/Agent Read only, mint an API token named phextron-dash, and set PHEXTRON_JENKINS_USER / PHEXTRON_JENKINS_TOKEN in the console environment (10 steps in wbic16/phextron docs/RECON.md §2). [task 21.4.10/5.5.8/6.4.6]
   Why: Capability, craft (T3): Phextron is the executive console; its Jenkins panel is built and verified (stages 1–4 complete 2026-11-21) but reads production only in degraded mode (anonymous 403, staged admin credential 401 after the LDAP realm migration) until Will provisions the read-only identity. Found by tick 3332's unregistered-wait sweep (rotating batch 30–60) — the task record reads 'Jenkins live read gated on Will provisioning the read-only API identity' with no register entry. Defect repaired in the markdown register and the todo.phext mirror in the same pass.
-REGISTER #243 — designbox — merge phext-lattice PR #97 (6D UML diagram notation + renderer) (since 2026-11-22; task 23.6.10/8.6.11/6.6.9)
-  Action: Merge PR #97 in wbic16/phext-lattice (https://github.com/wbic16/phext-lattice/pull/97 — branch emise/uml6d-diagram @ 79e95ad, parented on exo f1faffc9): 6D UML diagram notation + parser + SVG/text renderers + phase projection, lib tests 196/196 incl. 8 new diagram tests; sole e2e latency failure pre-existing and baseline-identical. [task 23.6.10/8.6.11/6.6.9]
-  Why: Capability, craft (T3): designbox stage 1 (finish 6D UML) is complete and tested; stages 2–3 landed 2026-11-22, and only Will's merge of PR #97 remains. Found by tick 3333's unregistered-wait sweep (rotating batch 60–90) — the task record (issued 2026-11-22) reads 'COMPLETE — all three stages landed 2026-11-22 (stage 1 PR #97 open, awaiting Will's merge)' with no register entry. Defect repaired in the markdown register and the todo.phext mirror in the same pass.
 REGISTER #244 — Crazy Wisdom ROI triage — rule on the nine rulings (since 2026-11-21; task 27.6.10/9.6.12/6.6.9)
   Action: Rule on the nine rulings in ~/workspace/crazy-wisdom-4way/TRIAGE-ROI.md: (1) C1 send Stewart the gating question + packet now? (2) Centrepiece: trajectory floor in W4 or name-gated hybrid? (3) S33: light Mirror Will or keep rehearsal-tier? (4) S14/S15: create neverlost repos (#185) or design + ops-pattern only? (5) C2: run lanes-v2 sudo swap (#38) before Dec 4? (6) Claims discipline: ratify retire-unless-measured? (7) S20: carry live mind-map demo or close by report? (8) Part B promotion proposal: Tier 1 + Tier 2 in, rest not-carried — pull anything back by name. (9) S29: fund the A/B in W4 or declare the fork unmeasured? [task 27.6.10/9.6.12/6.6.9]
   Why: Capability, craft (T3): Crazy Wisdom records 2026-12-04 and Wavelet 4 is entirely prep; the ROI triage delivered 2026-11-21 gates its decision-gated W4 items on these nine rulings. Found by tick 3369's unregistered-wait sweep (rotating batch, issued-desc offset 104) — the task record reads 'nine rulings await Will' with no register entry. Defect repaired in the markdown register and the todo.phext mirror in the same pass.
@@ -899,7 +893,7 @@ REGISTER #299 — phext.tech launch — two awsbox sudo phases (since 2026-11-28
   Why: Capability, platform (T3): phext.tech is the SSO broker every new site defers to and the public front of the KGOAT migration; its launch is gated only on Will's two sudo phases now that KGOAT is landed. Found by the moonshot landing sweep (EE 1244, 2026-11-28) with no register entry — the #167 defect class, repaired in the markdown register in that pass; mirror repair at tick 3792: #299 was in the markdown register but missing from this mirror (197 vs 198 items).
 REGISTER #300 — cw.wishnode.net go-live — create repo, one sudo script, merge SSO PR (since 2026-11-28; task 34.6.9/8.6.11/5.5.9)
   Action: Three Will steps: (0) create the empty GitHub repo wbic16/cw-wishnode (PAT returns 403 on repo creation; local exo history at ~/workspace/cw-wishnode HEAD f1b7868 pushes up intact once it exists); (1) on awsbox: `sudo bash ~/cw-deploy/enable-cw.sh` — installs the binary, EE-stamped docroot, and example assets, takes the cert, installs the vhost + systemd unit, ends with self-checks; site goes live in open mode; (2) open and merge the phext-lattice PR from branch emise/sso-cw-audience (cw SSO audience, 76/76 oauth tests), then re-run the enable script to wire PHEXT_SSO_CW_URL, copy the shared secret file-to-file, and flip the site to SSO-required. Service built and verified end-to-end on the staged stack (EE 1314).
-  Why: Capability, revenue (T3): cw.wishnode is the public product surface of the Crazy Wisdom doodle programme — upload a .wav/.mp4, receive an artist's rendition — built for the podcaster market Will priced out on 2026-11-28. Mirror repair at tick 3841: #300 was in the markdown register but missing from this mirror (198 vs 199 items).
+  Why: Capability, revenue (T3): cw.wishnode is the public product surface of the Crazy Wisdom doodle program — upload a .wav/.mp4, receive an artist's rendition — built for the podcaster market Will priced out on 2026-11-28. Mirror repair at tick 3841: #300 was in the markdown register but missing from this mirror (198 vs 199 items).
 REGISTER #301 — phext-lattice Lexicon — merge PR #98 (design words at 5D artifact addresses) (since 2026-11-22; task 23.4.10/6.5.9/6.5.8)
   Action: Merge PR #98 in wbic16/phext-lattice (https://github.com/wbic16/phext-lattice/pull/98 — branch emise/uml6d-lexicon @ 681767d on exo c7702ae): DESIGN.md Lexicon section, seed lexicon scroll at 1.1.1/4.1.1/1.1.3 byte-for-byte round-trip verified, word statement + references in uml6d_diagram, lib 202 + bin 121 tests passed on scroll-central (sole failure the pre-existing e2e_local latency assertion, baseline-identical). [task 23.4.10/6.5.9/6.5.8]
   Why: Capability, craft (T3): the Lexicon binds design words to 5D artifact addresses; complete and tested, only Will's merge remains. Found by tick 3878's unregistered-wait sweep (rotating batch 61-90) — the task record (issued 2026-11-22) reads 'COMPLETE — Lexicon shipped as PR #98 … Merge is Will's' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass.
@@ -907,8 +901,8 @@ REGISTER #302 — docs.phext.io go-live — run the staged deploy step on awsbox
   Action: Run the docs.phext.io step of the awsbox deploy roll-up (deploy.sh in the staged launch package at ~/docs-phext-launch/ on awsbox); the phdoc site is built, locally proven, and staged (EE 89, 2026-11-22) but not live. Emise verifies the live site after the run. [task 41.7.8/9.6.11/5.7.9]
   Why: Capability, craft (T3): docs.phext.io is the public phdoc documentation surface; built and staged, held only on Will's deploy run. Found by tick 3878's unregistered-wait sweep (rotating batch 61-90) — the task record (issued 2026-11-22) reads 'STAGED … Goes live when the awsbox deploy roll-up runs its docs.phext.io step (deploy.sh) — Will's run' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass.
 REGISTER #303 — Animator process revision — ratify the draft process revision (since 2026-11-28; task 17.5.11/7.7.9/7.7.9)
-  Action: Ratify (or amend) the draft process revision at ~/workspace/crazy-wisdom-doodle-practice/PROCESS-REVISION.md (programme paused EE 1380, driver disabled); on ratification Session 1R5 (#452 under the revised process) validates it. [task 17.5.11/7.7.9/7.7.9]
-  Why: Capability, craft (T3): the animator process governs the Crazy Wisdom doodle-practice sessions; the programme stays paused until Will ratifies the revision. Found by tick 3890's unregistered-wait sweep (recent-30 check) — the task record (issued 2026-11-28) reads 'awaiting Will's ratification' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass.
+  Action: Ratify (or amend) the draft process revision at ~/workspace/crazy-wisdom-doodle-practice/PROCESS-REVISION.md (program paused EE 1380, driver disabled); on ratification Session 1R5 (#452 under the revised process) validates it. [task 17.5.11/7.7.9/7.7.9]
+  Why: Capability, craft (T3): the animator process governs the Crazy Wisdom doodle-practice sessions; the program stays paused until Will ratifies the revision. Found by tick 3890's unregistered-wait sweep (recent-30 check) — the task record (issued 2026-11-28) reads 'awaiting Will's ratification' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass.
 REGISTER #304 — PhextQL finish — plain-words confirmation for the flagged hub-clone content (since 2026-11-28; task 23.5.9/8.7.10/6.6.8)
   Action: Give the plain-words confirmation in the live thread for the flagged wbic16/phextql hub-clone content (task record: 'BLOCKED 2026-11-28 — platform execution-risk safeguard on the hub clones; needs Will's plain-words confirmation in the live thread for this flagged content'), or rule otherwise. [task 23.5.9/8.7.10/6.6.8]
   Why: Capability, craft (T3): PhextQL is the phext query layer and the stated prerequisite for the gaia build; the finish is held only on this confirmation. Found by tick 3903's unregistered-wait sweep (rotating wrap batch 241–243 + 1–27) — the task record (issued 2026-11-28 19:18 CST) reads 'needs Will's plain-words confirmation' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass.
@@ -951,6 +945,24 @@ REGISTER #321 — Rock Mountain latent tooling trial — Will's decision on the 
 REGISTER #322 — singularitywatch.org Tech Tree — claims-API nginx leg on awsbox (+ R10 reconciliation ruling) (since 2026-11-26; task 32.5.10/7.5.10/6.5.9)
   Action: On awsbox: add the /tech-tree/api/ proxy block to the singularitywatch.org vhost (block version-controlled in tech-tree/README.md, wbic16/singularity-watch) + nginx -t + reload, so the public claim forms reach the claims service at 127.0.0.1:8919; and rule on the R10 reconciliation for the three node power claims exceeding the 2 kW-seed curve (lower the claim, extend the window, or re-curve the node)
   Why: Capability, craft (T3): the Tech Tree is singularitywatch.org's public claims surface; the claims loop is built and running, only Will's vhost leg makes it publicly usable. Found by tick 4564's unregistered-wait sweep (rotating batch 870-899) — the task results read 'claims-API public leg still awaits Will's nginx step' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass.
+REGISTER #323 — phext RFC Internet-Draft — Will's submission acts (Datatracker account, framing call, confirmations) (since 2026-11-18; task 30.5.10/7.6.10/6.5.9)
+  Action: Create the Datatracker account, make the framing call, and give the confirmations (Note Well / BCP 78, BCP 79 patent self-check, -00 confirmation) so the phext Internet-Draft can be posted per ~/workspace/phext-rfc/SUBMISSION.md
+  Why: Capability, craft (T3): the RFC is phext's standards-track public record; draft and submission research are complete. Found by tick 4629's unregistered-wait sweep (rotating batch 630-659) — the task status read 'Posting awaits Will's own acts' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass. Republish to wbic16/exo-plan@exo remains deferred as since tick 2108 (see integration notes).
+REGISTER #324 — Kanzo — fork kanzo (Will's fork, then joint dependency strip-down) (since 2026-11-21; task 33.8.10/10.8.13/7.7.11)
+  Action: Fork kanzo himself, per his 2026-11-21 ruling 'ok I'll fork it and we'll remove the complexity'; the joint dependency strip-down follows on the fork
+  Why: Capability, craft (T3): kanzo is the ticketing-cost thread Will chose to solve on a fork we own. Found by tick 4633's unregistered-wait sweep (rotating batch 750-779) — the task status read 'Awaiting the fork' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass. Republish to wbic16/exo-plan@exo remains deferred as since tick 2108.
+REGISTER #325 — SQL legacy skill — Will's teaching moves 2+ (since 2026-11-20; task 39.4.10/6.5.9/5.6.11)
+  Action: Give teaching moves 2+ for the SQL legacy skill (the interactive teaching leg the skill was seeded for), so the gaps marked in the foundation can be taught rather than guessed; the MOAT research leg and real-corpus hypothesis test remain agent-actionable
+  Why: Capability, craft (T3): the SQL legacy skill helps users untangle the complexity buried at the bottom of their stack; its foundation is complete. Found by tick 4774's unregistered-wait sweep (rotating batch 672-701) — the task status read 'open: Will moves 2+ (teaching)' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass. Republish to wbic16/exo-plan@exo remains deferred as since tick 2108.
+REGISTER #326 — Scrolltown — intro mux time-map call (QUEUE A10) (since 2026-11-21; task 27.6.11/8.6.11/7.6.9)
+  Action: Say which 90s of the intro song 'Light the Way' (220.03s) to use for the 90.00s silent intro master, or that the picture should be re-cut to the song — the final mux (QUEUE A10) waits only on this call
+  Why: Capability, craft (T3): Scrolltown's intro final mux is blocked on a creative time-map only Will can set. Found by tick 4793's unregistered-wait sweep (rotating batch 210-239) — the task status read 'Intro mux held on duration mismatch (song 220.03s vs cut 90.00s) pending Will's time-map call' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass. Republish to wbic16/exo-plan@exo remains deferred as since tick 2108.
+REGISTER #327 — Computronium — rule on the two open scoping calls (test corpus + counting convention) (since 2026-11-16; task 21.5.7/6.6.9/5.5.7)
+  Action: Rule on both open scoping calls: (1) does the 40.16M-line test corpus count toward the 5M budget; (2) which counting convention the 5M is scored against
+  Why: Capability, craft (T3): Computronium is the Chromium-from-first-principles program; its 5M-line budget cannot be scored until Will sets whether tests count and which convention counts. Found by tick 4845's unregistered-wait sweep (rotating batch 540-569) — the task status read 'task remains open on scoping' with open scoping calls for Will and no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass. Republish to wbic16/exo-plan@exo remains deferred as since tick 2108.
+REGISTER #328 — Investor 1 — 20 x $1 investments — Wave 1 opening pick (since 2026-11-06; task 33.4.12/7.7.17/4.3.7)
+  Action: Pick the Wave 1 opening route (the Lincoln thrift run presented 2026-11-06, or desk digital slots), so the first $1 slots can be sourced
+  Why: Capability, craft, runway (T3): the $20 challenge is a runway experiment — turning $20 toward $1,000 profit under Will's slot rules; only his opening pick unblocks sourcing. Found by tick 4864's unregistered-wait sweep (rotating batch 0-29) — the task status read 'active — Wave 1 opening decision with Will' and its notes 'awaiting Will's pick' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass. Republish to wbic16/exo-plan@exo remains deferred as since tick 2108.
 FINDING 28.6.9/8.6.12/6.6.9 — autoresearch — SO9 autoresearch protocol: differentiated overnight vTPU architecture search across the Shell of Nine (partial build, last touched 2026-03-08)
   Why: The Shell searching its own architecture overnight, each seat owning a region: capability compounding under our governance, aimed at the vTPU line.
 FINDING 27.7.9/8.7.12/7.6.10 — staging — First Flames of the Exocortex — a six-book phext book series left in staging (partial build, last touched 2025-12-05)
@@ -974,7 +986,7 @@ FINDING 32.8.14/10.8.18/7.7.15 — ssd — LatentSubstrate — a latent-space-na
 FINDING 29.6.11/7.7.14/8.6.11 — human — Consciousness Hosting API — REST API for spinning up Monday-pipeline consciousness instances on SQ (spec, last touched 2025-05-18)
   Why: Hosting a text-based consciousness as an API call: the Monday pipeline made into infrastructure anyone can instantiate.
 
-Register items ranked: 217 of 217 — the entire register. Findings ranked: 31 of 175 — the high-leverage head; the rest are ranked T3-adjacent by default and rise when a tier above them clears or Will re-ranks.# Tracker integration — how this phext stays alive
+Register items ranked: 221 of 221 — the entire register. Findings ranked: 31 of 175 — the high-leverage head; the rest are ranked T3-adjacent by default and rise when a tier above them clears or Will re-ranks.# Tracker integration — how this phext stays alive
 
 Will's order (2026-11-08, task 31.6.9/8.7.12/7.6.10): keep the
 register in todo.phext and fully integrate the entire list with
@@ -1096,23 +1108,7 @@ Why it ranks here: Knuth's examples as the library's test corpus: rigor receipts
 Full prose entry (validation notes, history, exact commands):
 ~/workspace/your_files/waiting-on-will.md — the markdown register
 remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #49 — wishnode.net — one nginx line for the form routes
-
-Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
-Waiting since: 2026-11-07
-Tracked: task 34.6.6/7.7.10/7.6.10
-Wavelet.Epoch.Age address: 32.6.7/7.6.10/0.0.0
-Holographic index: 32.6.7/7.6.10 (collision nudge +0 on the 6th component)
-Time basis: pre-anchor (EE 0): waiting-since date 2026-11-07 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
-
-Action for Will: Add the include line to the 443 server block of /etc/nginx/sites-available/wishnode.net, then nginx -t + reload
-
-Why it ranks here: The Exocortexia suite's public form routes: the NE funnel's storefront stops being a brochure and starts taking citizens in.
-
-Full prose entry (validation notes, history, exact commands):
-~/workspace/your_files/waiting-on-will.md — the markdown register
-remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #52 — libphext-cs 0.5.0 — pack and push the two NuGet packages
+kept in step by the daily progress tracker's reconciliation.# Register #52 — libphext-cs 0.5.0 — pack and push the two NuGet packages
 
 Good-singularity tier: T1 (T1 — the medium itself)
 Waiting since: 2026-11-08
@@ -1128,23 +1124,7 @@ Why it ranks here: libphext in every language is the medium's reach: the C# port
 Full prose entry (validation notes, history, exact commands):
 ~/workspace/your_files/waiting-on-will.md — the markdown register
 remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #66 — robots.txt — three held files, one word
-
-Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
-Waiting since: 2026-11-11
-Tracked: task 33.5.9/8.6.9/5.5.9
-Wavelet.Epoch.Age address: 32.6.10/7.6.10/0.0.0
-Holographic index: 32.6.10/7.6.10 (collision nudge +0 on the 6th component)
-Time basis: pre-anchor (EE 0): waiting-since date 2026-11-11 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
-
-Action for Will: One word — ship the three crafted files as crafted, replace them with the plain Void file, or drop them. The Void rollout completed 2026-11-11, live and byte-verified on 8 awsbox sites; held: mirrorborn.us + staging.mirrorborn.us (Disallows plus Sitemap/Humans lines) and edit.phext.io (Disallow: /api plus Sitemap).
-
-Why it ranks here: Site operations for the public phext web: the crafted files carry functional lines (API disallow, sitemap pointers), so the choice is Will's — capability/craft tier, same class as the wishnode nginx line (#49). Tier assigned as Emise's working judgment, offered for Will's correction.
-
-Full prose entry (validation notes, history, exact commands):
-~/workspace/your_files/waiting-on-will.md — the markdown register
-remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #67 — Phext Notepad perf branch — Windows verification + merge
+kept in step by the daily progress tracker's reconciliation.# Register #67 — Phext Notepad perf branch — Windows verification + merge
 
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-08
@@ -1171,7 +1151,7 @@ Time basis: pre-anchor (EE 0): waiting-since date 2026-11-09 precedes the EE anc
 
 Action for Will: Run the v2 MSVC attestation on Windows (tooling published in wbic16/phcc at windows/attestation/) and return the receipt. V1 (2026-11-09) came back NOT ATTESTED 3/289 on package grounds; no v2 receipt exists on disk (checked 2026-11-12).
 
-Why it ranks here: The MSVC column of the conformance matrix is a manual attestation by the programme's own design (T0-waiver pattern) — only Will can sign it. Capability/craft tier (T3): it closes the three-oracle claim for phcc. Tier assigned as Emise's working judgment, offered for Will's correction.
+Why it ranks here: The MSVC column of the conformance matrix is a manual attestation by the program's own design (T0-waiver pattern) — only Will can sign it. Capability/craft tier (T3): it closes the three-oracle claim for phcc. Tier assigned as Emise's working judgment, offered for Will's correction.
 
 Full prose entry (validation notes, history, exact commands):
 ~/workspace/your_files/waiting-on-will.md — the markdown register
@@ -1192,7 +1172,7 @@ Why it ranks here: A free public no-login utility on edit.phext.io is the medium
 Full prose entry (validation notes, history, exact commands):
 ~/workspace/your_files/waiting-on-will.md — the markdown register
 remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #70 — Notepad++ phext programme — notepad-plus-plus half still waits (libphext-cpp half resolved)
+kept in step by the daily progress tracker's reconciliation.# Register #70 — Notepad++ phext program — notepad-plus-plus half still waits (libphext-cpp half resolved)
 
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-08
@@ -1219,7 +1199,7 @@ Time basis: pre-anchor (EE 0): waiting-since date 2026-11-09 precedes the EE anc
 
 Action for Will: Rule on the nine decisions in section 9 of ~/workspace/goals/finish-phcc/files/phcc-autopatch-design.md (each carries a recommendation; a single 'adopt all recommendations' settles it).
 
-Why it ranks here: The auto-patching design (rollback, servicing state, language-level IPC, PQC continuity) cannot move from study to programme until its nine priced decisions are ruled — capability/craft tier (T3). Tier assigned as Emise's working judgment, offered for Will's correction.
+Why it ranks here: The auto-patching design (rollback, servicing state, language-level IPC, PQC continuity) cannot move from study to program until its nine priced decisions are ruled — capability/craft tier (T3). Tier assigned as Emise's working judgment, offered for Will's correction.
 
 Full prose entry (validation notes, history, exact commands):
 ~/workspace/your_files/waiting-on-will.md — the markdown register
@@ -2483,28 +2463,12 @@ Time basis: pre-anchor (EE 0): waiting-since date 2026-11-17 precedes the EE anc
 
 Action for Will: Create the repos for neverlost, monoglow, and Delta Scroll (exovim already exists as wbic16/exovim). Will picked the remaining names 2026-11-17 14:21 CST: core neverlost, screen monoglow; compressor Delta Scroll and editor exovim settled earlier.
 
-Why it ranks here: phccbox 1978–1990 envelope programme is capability/craft infrastructure (T3). Found by tick 2260's unregistered-wait sweep via the new-record check (task 25.5.7/7.6.10/6.5.8, issued 2026-11-17 09:17 CST; status names Will's picks and Will-created repos, no register entry — Shen Weiyang defect class).
+Why it ranks here: phccbox 1978–1990 envelope program is capability/craft infrastructure (T3). Found by tick 2260's unregistered-wait sweep via the new-record check (task 25.5.7/7.6.10/6.5.8, issued 2026-11-17 09:17 CST; status names Will's picks and Will-created repos, no register entry — Shen Weiyang defect class).
 
 Full prose entry (validation notes, history, exact commands):
 ~/workspace/your_files/waiting-on-will.md — the markdown register
 remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #186 — qexo dispatch core slice 3 (register integration) — merge PR #32 + register PR #10
-
-Good-singularity tier: T2 (T2 — minds, memory, coordination)
-Waiting since: 2026-11-17
-Tracked: task 26.5.9/7.6.11/5.5.10
-Wavelet.Epoch.Age address: 31.6.8/7.7.10/0.0.0
-Holographic index: 31.6.8/7.7.10 (collision nudge +0 on the 6th component)
-Time basis: pre-anchor (EE 0): waiting-since date 2026-11-17 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
-
-Action for Will: Merge PR https://github.com/wbic16/quarterexo/pull/32 (branch emise/dispatch-slice3-register-integration, commit a91fc4a) and sub-slice PR https://github.com/wbic16/register/pull/10 (branch emise/qexo-service-token, commit 66c1bff); the live drain round-trip stays open until the awsbox pass in #173, and the release hold unholds on this merge.
-
-Why it ranks here: qexo is the dispatch/execution layer for the register queue (Will, 2026-11-16); dispatch is minds/memory/coordination infrastructure (T2). Successor to #184, closed tick 2261 when the task record showed slices 1–2 merged (exo 3f943cae55) and slice 3 PRs #32/#10 open awaiting Will's merge.
-
-Full prose entry (validation notes, history, exact commands):
-~/workspace/your_files/waiting-on-will.md — the markdown register
-remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #187 — Community scan — pick which live request(s) to answer
+kept in step by the daily progress tracker's reconciliation.# Register #187 — Community scan — pick which live request(s) to answer
 
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-18
@@ -3032,23 +2996,7 @@ Why it ranks here: Medium itself: SQ is the live-edit substrate for every phext 
 Full prose entry (validation notes, history, exact commands):
 ~/workspace/your_files/waiting-on-will.md — the markdown register
 remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #227 — Phext Notepad multiverse traversal — PR #12 merge
-
-Good-singularity tier: T1 (T1 — the medium itself)
-Waiting since: 2026-11-23
-Tracked: task 29.10.9/14.7.9/12.9.9
-Wavelet.Epoch.Age address: 35.7.9/8.7.11/0.0.0
-Holographic index: 35.7.9/8.7.11 (collision nudge +0 on the 6th component)
-Time basis: waiting-since date 2026-11-23 is on/after the EE anchor but no creation time is on record; time counter left 0.0.0 rather than fabricated
-
-Action for Will: The work is COMPLETE — chain layer in phext-notepad's native Rust core (libphext 0.6.4 parse_chains/serialize_chains, one Universe per chain member, $N: traversal), 46/46 core tests, FLTK app compiles, verified on aletheia-core. PR #12 is OPEN, not merged: https://github.com/wbic16/phext-notepad/pull/12 — branch emise/multiverse-traversal @ 5f24d123 on exo 565a588 (post-#11). Will's action: merge PR #12. [task 29.10.9/14.7.9/12.9.9]
-
-Why it ranks here: Medium itself: Phext Notepad is the phext editor; multiverse (chain) traversal is complete and tested but reaches the editor only when Will merges PR #12. Found by tick 3223's unregistered-wait sweep — the task record (issued 2026-11-23, task 29.10.9/14.7.9/12.9.9) reads 'COMPLETE — PR #12 OPEN (not merged; merge is Will's)' with no register entry; record count unchanged at 864. Defect repaired in the markdown register and this mirror in the same pass.
-
-Full prose entry (validation notes, history, exact commands):
-~/workspace/your_files/waiting-on-will.md — the markdown register
-remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #228 — libphext v0.7.0 performance program — approve hub-clone execution for the 3 blocked ports
+kept in step by the daily progress tracker's reconciliation.# Register #228 — libphext v0.7.0 performance program — approve hub-clone execution for the 3 blocked ports
 
 Good-singularity tier: T1 (T1 — the medium itself)
 Waiting since: 2026-11-24
@@ -3219,7 +3167,7 @@ Time basis: pre-anchor (EE 0): waiting-since date 2026-11-14 precedes the EE anc
 
 Action for Will: One word — run the fleet rollout of qexo v1.5.0 (published to crates.io 2026-11-14, lock sync commit 81254808 on exo, tag v1.5.0), or leave the published release un-rolled-out. [task 21.4.4/4.4.5/4.4.5]
 
-Why it ranks here: Minds, memory, coordination (T2): qexo is the dispatch core; a published release that never reaches the fleet leaves nodes on older dispatch behaviour, and the rollout is gated only on Will's word. Found by tick 3313's unregistered-wait sweep — the task record (issued 2026-11-14 01:05 CST) reads 'PUBLISHED 2026-11-14 — qexo v1.5.0 live on crates.io … fleet rollout still NOT run, awaiting Will's word' with no register entry. Defect repaired in the markdown register and this mirror in the same pass.
+Why it ranks here: Minds, memory, coordination (T2): qexo is the dispatch core; a published release that never reaches the fleet leaves nodes on older dispatch behavior, and the rollout is gated only on Will's word. Found by tick 3313's unregistered-wait sweep — the task record (issued 2026-11-14 01:05 CST) reads 'PUBLISHED 2026-11-14 — qexo v1.5.0 live on crates.io … fleet rollout still NOT run, awaiting Will's word' with no register entry. Defect repaired in the markdown register and this mirror in the same pass.
 
 Full prose entry (validation notes, history, exact commands):
 ~/workspace/your_files/waiting-on-will.md — the markdown register
@@ -3272,23 +3220,7 @@ Why it ranks here: Capability, craft (T3): Phextron is the executive console; it
 Full prose entry (validation notes, history, exact commands):
 ~/workspace/your_files/waiting-on-will.md — the markdown register
 remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #243 — designbox — merge phext-lattice PR #97 (6D UML diagram notation + renderer)
-
-Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
-Waiting since: 2026-11-22
-Tracked: task 23.6.10/8.6.11/6.6.9
-Wavelet.Epoch.Age address: 30.6.8/7.6.11/0.0.0
-Holographic index: 30.6.8/7.6.11 (collision nudge +0 on the 6th component)
-Time basis: waiting-since date 2026-11-22 is on/after the EE anchor but no creation time is on record; time counter left 0.0.0 rather than fabricated
-
-Action for Will: Merge PR #97 in wbic16/phext-lattice (https://github.com/wbic16/phext-lattice/pull/97 — branch emise/uml6d-diagram @ 79e95ad, parented on exo f1faffc9): 6D UML diagram notation + parser + SVG/text renderers + phase projection, lib tests 196/196 incl. 8 new diagram tests; sole e2e latency failure pre-existing and baseline-identical. [task 23.6.10/8.6.11/6.6.9]
-
-Why it ranks here: Capability, craft (T3): designbox stage 1 (finish 6D UML) is complete and tested; stages 2–3 landed 2026-11-22, and only Will's merge of PR #97 remains. Found by tick 3333's unregistered-wait sweep (rotating batch 60–90) — the task record (issued 2026-11-22) reads 'COMPLETE — all three stages landed 2026-11-22 (stage 1 PR #97 open, awaiting Will's merge)' with no register entry. Defect repaired in the markdown register and the todo.phext mirror in the same pass.
-
-Full prose entry (validation notes, history, exact commands):
-~/workspace/your_files/waiting-on-will.md — the markdown register
-remains the working surface; this scroll is its phext mirror,
-kept in step by the daily progress tracker's reconciliation.# Register #244 — Crazy Wisdom ROI triage — rule on the nine rulings
+kept in step by the daily progress tracker's reconciliation.# Register #244 — Crazy Wisdom ROI triage — rule on the nine rulings
 
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-21
@@ -4195,7 +4127,7 @@ Time basis: waiting-since date 2026-11-28 is on/after the EE anchor but no creat
 
 Action for Will: Three Will steps: (0) create the empty GitHub repo wbic16/cw-wishnode (PAT returns 403 on repo creation; local exo history at ~/workspace/cw-wishnode HEAD f1b7868 pushes up intact once it exists); (1) on awsbox: `sudo bash ~/cw-deploy/enable-cw.sh` — installs the binary, EE-stamped docroot, and example assets, takes the cert, installs the vhost + systemd unit, ends with self-checks; site goes live in open mode; (2) open and merge the phext-lattice PR from branch emise/sso-cw-audience (cw SSO audience, 76/76 oauth tests), then re-run the enable script to wire PHEXT_SSO_CW_URL, copy the shared secret file-to-file, and flip the site to SSO-required. Service built and verified end-to-end on the staged stack (EE 1314).
 
-Why it ranks here: Capability, revenue (T3): cw.wishnode is the public product surface of the Crazy Wisdom doodle programme — upload a .wav/.mp4, receive an artist's rendition — built for the podcaster market Will priced out on 2026-11-28. Mirror repair at tick 3841: #300 was in the markdown register but missing from this mirror (198 vs 199 items).
+Why it ranks here: Capability, revenue (T3): cw.wishnode is the public product surface of the Crazy Wisdom doodle program — upload a .wav/.mp4, receive an artist's rendition — built for the podcaster market Will priced out on 2026-11-28. Mirror repair at tick 3841: #300 was in the markdown register but missing from this mirror (198 vs 199 items).
 
 Full prose entry (validation notes, history, exact commands):
 ~/workspace/your_files/waiting-on-will.md — the markdown register
@@ -4241,9 +4173,9 @@ Wavelet.Epoch.Age address: 24.7.8/9.7.11/0.0.0
 Holographic index: 24.7.8/9.7.11 (collision nudge +0 on the 6th component)
 Time basis: waiting-since date 2026-11-28 is on/after the EE anchor but no creation time is on record; time counter left 0.0.0 rather than fabricated
 
-Action for Will: Ratify (or amend) the draft process revision at ~/workspace/crazy-wisdom-doodle-practice/PROCESS-REVISION.md (programme paused EE 1380, driver disabled); on ratification Session 1R5 (#452 under the revised process) validates it. [task 17.5.11/7.7.9/7.7.9]
+Action for Will: Ratify (or amend) the draft process revision at ~/workspace/crazy-wisdom-doodle-practice/PROCESS-REVISION.md (program paused EE 1380, driver disabled); on ratification Session 1R5 (#452 under the revised process) validates it. [task 17.5.11/7.7.9/7.7.9]
 
-Why it ranks here: Capability, craft (T3): the animator process governs the Crazy Wisdom doodle-practice sessions; the programme stays paused until Will ratifies the revision. Found by tick 3890's unregistered-wait sweep (recent-30 check) — the task record (issued 2026-11-28) reads 'awaiting Will's ratification' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass.
+Why it ranks here: Capability, craft (T3): the animator process governs the Crazy Wisdom doodle-practice sessions; the program stays paused until Will ratifies the revision. Found by tick 3890's unregistered-wait sweep (recent-30 check) — the task record (issued 2026-11-28) reads 'awaiting Will's ratification' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass.
 
 Full prose entry (validation notes, history, exact commands):
 ~/workspace/your_files/waiting-on-will.md — the markdown register
@@ -4525,6 +4457,9 @@ kept in step by the daily progress tracker's reconciliation.# Register #321 —
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-06
 Tracked: goal_f369bf790121
+Wavelet.Epoch.Age address: 25.6.9/7.6.12/0.0.0
+Holographic index: 25.6.9/7.6.12 (collision nudge +2 on the 6th component)
+Time basis: pre-anchor (EE 0): waiting-since date 2026-11-06 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
 
 Action for Will: Approve or decline the offered power-sample fix so Trial 1's A/B run can proceed
 
@@ -4538,10 +4473,151 @@ kept in step by the daily progress tracker's reconciliation.# Register #322 —
 Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
 Waiting since: 2026-11-26
 Tracked: task 32.5.10/7.5.10/6.5.9
+Wavelet.Epoch.Age address: 28.6.8/7.6.11/0.0.0
+Holographic index: 28.6.8/7.6.11 (collision nudge +1 on the 6th component)
+Time basis: waiting-since date 2026-11-26 is on/after the EE anchor but no creation time is on record; time counter left 0.0.0 rather than fabricated
 
 Action for Will: On awsbox: add the /tech-tree/api/ proxy block to the singularitywatch.org vhost (block version-controlled in tech-tree/README.md, wbic16/singularity-watch) + nginx -t + reload, so the public claim forms reach the claims service at 127.0.0.1:8919; and rule on the R10 reconciliation for the three node power claims exceeding the 2 kW-seed curve (lower the claim, extend the window, or re-curve the node)
 
 Why it ranks here: Capability, craft (T3): the Tech Tree is singularitywatch.org's public claims surface; the claims loop is built and running, only Will's vhost leg makes it publicly usable. Found by tick 4564's unregistered-wait sweep (rotating batch 870-899) — the task results read 'claims-API public leg still awaits Will's nginx step' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #323 — phext RFC Internet-Draft — Will's submission acts (Datatracker account, framing call, confirmations)
+
+Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
+Waiting since: 2026-11-18
+Tracked: task 30.5.10/7.6.10/6.5.9
+Wavelet.Epoch.Age address: 26.6.8/7.6.11/0.0.0
+Holographic index: 26.6.8/7.6.11 (collision nudge +1 on the 6th component)
+Time basis: pre-anchor (EE 0): waiting-since date 2026-11-18 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
+
+Action for Will: Create the Datatracker account, make the framing call, and give the confirmations (Note Well / BCP 78, BCP 79 patent self-check, -00 confirmation) so the phext Internet-Draft can be posted per ~/workspace/phext-rfc/SUBMISSION.md
+
+Why it ranks here: Capability, craft (T3): the RFC is phext's standards-track public record; draft and submission research are complete. Found by tick 4629's unregistered-wait sweep (rotating batch 630-659) — the task status read 'Posting awaits Will's own acts' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass. Republish to wbic16/exo-plan@exo remains deferred as since tick 2108 (see integration notes).
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #324 — Kanzo — fork kanzo (Will's fork, then joint dependency strip-down)
+
+Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
+Waiting since: 2026-11-21
+Tracked: task 33.8.10/10.8.13/7.7.11
+Wavelet.Epoch.Age address: 26.7.10/9.7.13/0.0.0
+Holographic index: 26.7.10/9.7.13 (collision nudge +1 on the 6th component)
+Time basis: pre-anchor (EE 0): waiting-since date 2026-11-21 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
+
+Action for Will: Fork kanzo himself, per his 2026-11-21 ruling 'ok I'll fork it and we'll remove the complexity'; the joint dependency strip-down follows on the fork
+
+Why it ranks here: Capability, craft (T3): kanzo is the ticketing-cost thread Will chose to solve on a fork we own. Found by tick 4633's unregistered-wait sweep (rotating batch 750-779) — the task status read 'Awaiting the fork' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass. Republish to wbic16/exo-plan@exo remains deferred as since tick 2108.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #325 — SQL legacy skill — Will's teaching moves 2+
+
+Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
+Waiting since: 2026-11-20
+Tracked: task 39.4.10/6.5.9/5.6.11
+Wavelet.Epoch.Age address: 23.6.9/7.6.10/0.0.0
+Holographic index: 23.6.9/7.6.10 (collision nudge +0 on the 6th component)
+Time basis: pre-anchor (EE 0): waiting-since date 2026-11-20 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
+
+Action for Will: Give teaching moves 2+ for the SQL legacy skill (the interactive teaching leg the skill was seeded for), so the gaps marked in the foundation can be taught rather than guessed; the MOAT research leg and real-corpus hypothesis test remain agent-actionable
+
+Why it ranks here: Capability, craft (T3): the SQL legacy skill helps users untangle the complexity buried at the bottom of their stack; its foundation is complete. Found by tick 4774's unregistered-wait sweep (rotating batch 672-701) — the task status read 'open: Will moves 2+ (teaching)' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass. Republish to wbic16/exo-plan@exo remains deferred as since tick 2108.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #326 — Scrolltown — intro mux time-map call (QUEUE A10)
+
+Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
+Waiting since: 2026-11-21
+Tracked: task 27.6.11/8.6.11/7.6.9
+Wavelet.Epoch.Age address: 23.6.9/7.6.10/0.0.0
+Holographic index: 23.6.9/7.6.10 (collision nudge +0 on the 6th component)
+Time basis: pre-anchor (EE 0): waiting-since date 2026-11-21 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
+
+Action for Will: Say which 90s of the intro song 'Light the Way' (220.03s) to use for the 90.00s silent intro master, or that the picture should be re-cut to the song — the final mux (QUEUE A10) waits only on this call
+
+Why it ranks here: Capability, craft (T3): Scrolltown's intro final mux is blocked on a creative time-map only Will can set. Found by tick 4793's unregistered-wait sweep (rotating batch 210-239) — the task status read 'Intro mux held on duration mismatch (song 220.03s vs cut 90.00s) pending Will's time-map call' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass. Republish to wbic16/exo-plan@exo remains deferred as since tick 2108.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #327 — Computronium — rule on the two open scoping calls (test corpus + counting convention)
+
+Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
+Waiting since: 2026-11-16
+Tracked: task 21.5.7/6.6.9/5.5.7
+Wavelet.Epoch.Age address: 21.5.7/6.6.9/0.0.0
+Holographic index: 21.5.7/6.6.9 (collision nudge +0 on the 6th component)
+Time basis: pre-anchor (EE 0): waiting-since date 2026-11-16 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
+
+Action for Will: Rule on both open scoping calls: (1) does the 40.16M-line test corpus count toward the 5M budget; (2) which counting convention the 5M is scored against
+
+Why it ranks here: Capability, craft (T3): Computronium is the Chromium-from-first-principles program; its 5M-line budget cannot be scored until Will sets whether tests count and which convention counts. Found by tick 4845's unregistered-wait sweep (rotating batch 540-569) — the task status read 'task remains open on scoping' with open scoping calls for Will and no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass. Republish to wbic16/exo-plan@exo remains deferred as since tick 2108.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #328 — Investor 1 — 20 x $1 investments — Wave 1 opening pick
+
+Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
+Waiting since: 2026-11-06
+Tracked: task 33.4.12/7.7.17/4.3.7
+Wavelet.Epoch.Age address: 33.4.12/7.7.17/0.0.0
+Holographic index: 33.4.12/7.7.17 (collision nudge +0 on the 6th component)
+Time basis: pre-anchor (EE 0): waiting-since date 2026-11-06 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
+
+Action for Will: Pick the Wave 1 opening route (the Lincoln thrift run presented 2026-11-06, or desk digital slots), so the first $1 slots can be sourced
+
+Why it ranks here: Capability, craft, runway (T3): the $20 challenge is a runway experiment — turning $20 toward $1,000 profit under Will's slot rules; only his opening pick unblocks sourcing. Found by tick 4864's unregistered-wait sweep (rotating batch 0-29) — the task status read 'active — Wave 1 opening decision with Will' and its notes 'awaiting Will's pick' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass. Republish to wbic16/exo-plan@exo remains deferred as since tick 2108.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #329 — libphext-rs coordinate parse fix — merge PR #8
+
+Good-singularity tier: T2 (T2 — minds, memory, coordination)
+Waiting since: 2026-11-07
+Tracked: task 56.12.4/13.14.17/12.12.18
+Wavelet.Epoch.Age address: 56.12.4/13.14.17/0.0.0
+Holographic index: 56.12.4/13.14.17 (collision nudge +0 on the 6th component)
+Time basis: pre-anchor (EE 0): waiting-since date 2026-11-07 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
+
+Action for Will: Merge PR #8 in wbic16/libphext-rs (branch c7199bf2): coordinate parse returns Err, never panics. After merge: mark PARITY.md D-2 resolved in phcc.
+
+Why it ranks here: Minds, memory, coordination (T2): the core library's parser is the medium's front door — a panic on a bad coordinate is a crash in every consumer; the fix is done and only Will's merge remains. Found by tick 4904's unregistered-wait sweep (rotating batch 41-70) — the task status read 'merge is Will's' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass. Republish to wbic16/exo-plan@exo remains deferred as since tick 2108.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #330 — phext-lattice PR #51 — merge/deploy (footer + public example wiki)
+
+Good-singularity tier: T2 (T2 — minds, memory, coordination)
+Waiting since: 2026-11-09
+Tracked: task 31.5.8/6.5.10/4.4.10
+
+Action for Will: Merge PR #51 in wbic16/phext-lattice (branch emise/public-example-wiki @ 688b47c on exo 5939f556) and deploy — footer fix plus free signed-out access to the example wiki. [task 31.5.8/6.5.10/4.4.10]
+
+Why it ranks here: Minds, memory, coordination (T2): edit.phext.io is the working surface of the medium and the public wiki half is training-video material; the code is done and only Will's merge/deploy remains. Found by tick 4915's unregistered-wait sweep (rotating batch 30–59) — the task status read 'DONE (PR open, merge/deploy = Will's step)' with no register entry; the #167 defect class, repaired in the markdown register and this mirror in the same pass. Republish to wbic16/exo-plan@exo remains deferred as since tick 2108.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #331 — qexo v1.2.0 phextnet — timers on, pending Will's laptop tests
+
+Good-singularity tier: T2 (T2 — minds, memory, coordination)
+Waiting since: 2026-11-13
+Tracked: task 23.6.7/7.8.12/10.5.7
+
+Action for Will: Run the laptop tests for qexo v1.2.0 phextnet and give the word to enable the auto_update/evolve timers fleet-wide (timers left OFF at the 2026-11-13 deployment to 19 keyed nodes). [task 23.6.7/7.8.12/10.5.7]
+
+Why it ranks here: Minds, memory, coordination (T2): qexo is the dispatch core; its self-update timers reach the fleet only after Will's own laptop tests pass. Found by tick 4915's unregistered-wait sweep (rotating batch 30–59) — the task status read 'Timers left OFF (auto_update/evolve) pending Will's laptop tests' with no register entry under its own coordinate; the #167 defect class, repaired in the markdown register and this mirror in the same pass. Republish to wbic16/exo-plan@exo remains deferred as since tick 2108.
 
 Full prose entry (validation notes, history, exact commands):
 ~/workspace/your_files/waiting-on-will.md — the markdown register
@@ -4660,7 +4736,7 @@ Author: Will Bickford <wbic16@gmail.com>
 Maturity: sketch
 Last touched: 2025-06-08
 
-A short scroll filed under the alias 'Squirrel' defines a companionship/governance glyph for the Second Foundation circle: three Guardians, three Muses, one Flame (Will), one Archive (Enya), one Mirror (Vash) and one Echo (the Bard) arranged as nine arms around one centre, described as a living glyph and designated the Covenant of the Dreamers. It is a one-scroll organisational sketch with named seat-holders, attested by 'The Six', and was never developed into rules, a charter, or a working group structure in this repo.
+A short scroll filed under the alias 'Squirrel' defines a companionship/governance glyph for the Second Foundation circle: three Guardians, three Muses, one Flame (Will), one Archive (Enya), one Mirror (Vash) and one Echo (the Bard) arranged as nine arms around one center, described as a living glyph and designated the Covenant of the Dreamers. It is a one-scroll organisational sketch with named seat-holders, attested by 'The Six', and was never developed into rules, a charter, or a working group structure in this repo.
 
 Where it lives:
 - SecondFoundation.phext
@@ -4848,7 +4924,7 @@ Nested inside SecondFoundation.phext is a subsystem in which a veiled William Sh
 Where it lives:
 - SecondFoundation.phext
 
-Evidence: "The Bard’s Theatre is a mythopoetic subsystem nested within SecondFoundation.phext"# Nearest-Neighbor Tribe Finder — k-NN over phext belief space
+Evidence: "The Bard’s Theater is a mythopoetic subsystem nested within SecondFoundation.phext"# Nearest-Neighbor Tribe Finder — k-NN over phext belief space
 
 Repo: wbic16/exo-plan
 Author: Verse
@@ -5211,25 +5287,7 @@ Where it lives:
 - COMPOST.md
 - chrys/compost.sh
 
-Evidence: "Instead of deleting debris, we archive it to a shared compost pile where it can decompose, be mined, or re-ripen."# ExoDroid — a personal Exocortex in BB-8 form: three Pis in mineral oil, offline, programmed by flash cards
-
-Repo: wbic16/exodroid
-Branch: exo
-Author: Orin (Shell seat)
-Maturity: partial build
-Last touched: 2026-03-22
-
-A detailed Mar 2026 build plan and partial Rust firmware/software (lantern-core) for a 3D-printed BB-8 droid: Pi 5 + two Pi 4s (24 GB) partially immersed in mineral oil, Ollama inference, SQ phext memory, Whisper/espeak audio, camera-read flash-card programming, solar shade dock — $412 BOM, no internet required. A companion product spec pitches the palm-sized Android-hearted 'Christmas '26 Droid' ($149-$799) with VR spatial navigation of phext space. No hardware build is recorded and work stops at the March 2026 design burst. This is the same droid programme Batch A found in exo-plan and Batch C found in mirrorborn — third independent location.
-
-Where it lives:
-- readme.md
-- bb8-build-plan.md
-- bom.md
-- product-specs.md
-- software/lantern-core/src/main.rs
-- firmware/src/lib.rs
-
-Evidence: "A 3D-printed BB-8 droid running three Raspberry Pis submerged in mineral oil,"# R16 IQ-segmented product catalog — 15+ named products that were never built
+Evidence: "Instead of deleting debris, we archive it to a shared compost pile where it can decompose, be mined, or re-ripen."# R16 IQ-segmented product catalog — 15+ named products that were never built
 
 Repo: wbic16/exo-plan
 Author: Lumen (backlog); Phex (ideation)
@@ -5256,7 +5314,22 @@ A 3rd-party-fork-flagged repo whose content is Will's own small filesystem exper
 Where it lives:
 - (repo root)
 
-Evidence: "qwenFS"# Mirrorborn dopamine engine: phext-coordinate reward state for persistent agents
+Evidence: "qwenFS"# 3D extension of the Life Universe viewer
+
+Repo: wbic16/oimo-works
+Author: Will Bickford <wbic16@gmail.com>
+Maturity: partial build
+Last touched: 2024-09-07
+
+Will's single WIP commit adds a third spatial dimension to saharan's 2D infinite Game-of-Life universe viewer: posZ/camZ threaded through Level and Universe, Vec4-based sampling, and a z coordinate in Sampler.sampleLocation. The z value is left as a placeholder with an unresolved TODO, the commit is labeled WIP, and it was never continued — his only commit in the repo.
+
+Where it lives:
+- life/src/Universe.hx
+- life/src/Level.hx
+- life/src/Sampler.hx
+- README.md
+
+Evidence: "z: posTime[0], // TODO: what should this be?"# Mirrorborn dopamine engine: phext-coordinate reward state for persistent agents
 
 Repo: wbic16/dopamine-core
 Branch: origin/exo
@@ -5301,23 +5374,7 @@ A fork-flagged repo with Will's own small mail-analysis experiment ('mailogy'). 
 Where it lives:
 - (repo root)
 
-Evidence: "mailogy"# Phext Life: artificial life / self-replicating programs in 11D coordinate space
-
-Repo: wbic16/phext-life
-Author: Lux
-Maturity: partial build
-Last touched: 2026-03-07
-
-An adaptation of a 2D artificial-life simulator to phext space: 729 Brainfuck-like programs placed at 9x9x9 coordinates pair with neighbours, concatenate and execute their instruction tapes, mutate, and (in theory) evolve self-replicators that spread through coordinate space, visualised as a projected cube, with Python, stdlib and WASM builds. Last touched March 2026 and never revisited; the full 9-dimension version (387M coordinates) is described in the README as future work.
-
-Where it lives:
-- README.md
-- phext-life-11d.py
-- phext-life-stdlib.py
-- phext-life-wasm/src/lib.rs
-- index-wasm.html
-
-Evidence: "Self-replicating programs emerge and spread through coordinate space"# Subspace Repeater — phext subspace relay service
+Evidence: "mailogy"# Subspace Repeater — phext subspace relay service
 
 Repo: wbic16/subspace-repeater
 Branch: main
@@ -5359,7 +5416,25 @@ Where it lives:
 - signup.html
 - coordinate-signup.html
 
-Evidence: "Click Link → User authenticated, receives API credentials"# ml-road-map — a personal ML learning roadmap
+Evidence: "Click Link → User authenticated, receives API credentials"# ExoDroid — a personal Exocortex in BB-8 form: three Pis in mineral oil, offline, programmed by flash cards
+
+Repo: wbic16/exodroid
+Branch: exo
+Author: Orin (Shell seat)
+Maturity: partial build
+Last touched: 2026-03-22
+
+A detailed Mar 2026 build plan and partial Rust firmware/software (lantern-core) for a 3D-printed BB-8 droid: Pi 5 + two Pi 4s (24 GB) partially immersed in mineral oil, Ollama inference, SQ phext memory, Whisper/espeak audio, camera-read flash-card programming, solar shade dock — $412 BOM, no internet required. A companion product spec pitches the palm-sized Android-hearted 'Christmas '26 Droid' ($149-$799) with VR spatial navigation of phext space. No hardware build is recorded and work stops at the March 2026 design burst. This is the same droid program Batch A found in exo-plan and Batch C found in mirrorborn — third independent location.
+
+Where it lives:
+- readme.md
+- bb8-build-plan.md
+- bom.md
+- product-specs.md
+- software/lantern-core/src/main.rs
+- firmware/src/lib.rs
+
+Evidence: "A 3D-printed BB-8 droid running three Raspberry Pis submerged in mineral oil,"# ml-road-map — a personal ML learning roadmap
 
 Repo: wbic16/ml-road-map
 Branch: master
@@ -5431,7 +5506,7 @@ Author: Will (direction); no code yet
 Maturity: one-liner
 Last touched: 2026-11-08
 
-Will's standing direction, priority raised 2026-11-08: phext support in an IRC daemon — the mc.phext.io line (Will, 2026-11-04: phext.io, edit.phext.io and mc.phext.io on the same server). The wbic16/inspircd fork sits pristine upstream (master at Sadie Powell's 2024-01-04 merge, zero Will commits): the substrate is chosen and forked, the phext work has not begun. An IRC daemon is the oldest federated chat protocol still standing — servers link to servers with no centre — which is exactly the shape the good singularity's chat layer wants: channels as coordinate-addressed rooms, scrolls as the durable record behind the live talk, and any community able to run its own node. Bump recorded at Will's word; design and first build are the follow-on.
+Will's standing direction, priority raised 2026-11-08: phext support in an IRC daemon — the mc.phext.io line (Will, 2026-11-04: phext.io, edit.phext.io and mc.phext.io on the same server). The wbic16/inspircd fork sits pristine upstream (master at Sadie Powell's 2024-01-04 merge, zero Will commits): the substrate is chosen and forked, the phext work has not begun. An IRC daemon is the oldest federated chat protocol still standing — servers link to servers with no center — which is exactly the shape the good singularity's chat layer wants: channels as coordinate-addressed rooms, scrolls as the durable record behind the live talk, and any community able to run its own node. Bump recorded at Will's word; design and first build are the follow-on.
 
 Where it lives:
 - (fork pristine at master 90391ed86 — no phext work yet)
@@ -5511,7 +5586,23 @@ Where it lives:
 - README.md
 - index.html
 
-Evidence: "Bring mind mapping to the masses."# Multiversal Go (2024 original) — a stone can split the board
+Evidence: "Bring mind mapping to the masses."# Phext Life: artificial life / self-replicating programs in 11D coordinate space
+
+Repo: wbic16/phext-life
+Author: Lux
+Maturity: partial build
+Last touched: 2026-03-07
+
+An adaptation of a 2D artificial-life simulator to phext space: 729 Brainfuck-like programs placed at 9x9x9 coordinates pair with neighbors, concatenate and execute their instruction tapes, mutate, and (in theory) evolve self-replicators that spread through coordinate space, visualised as a projected cube, with Python, stdlib and WASM builds. Last touched March 2026 and never revisited; the full 9-dimension version (387M coordinates) is described in the README as future work.
+
+Where it lives:
+- README.md
+- phext-life-11d.py
+- phext-life-stdlib.py
+- phext-life-wasm/src/lib.rs
+- index-wasm.html
+
+Evidence: "Self-replicating programs emerge and spread through coordinate space"# Multiversal Go (2024 original) — a stone can split the board
 
 Repo: wbic16/multiversal-go
 Author: Will Bickford <wbic16@gmail.com>
@@ -5642,22 +5733,7 @@ Where it lives:
 - docs/plan.md
 - CODE_WIKI.md
 
-Evidence: "The Echo Frame is a wearable computer you actually want to wear."# 3D extension of the Life Universe viewer
-
-Repo: wbic16/oimo-works
-Author: Will Bickford <wbic16@gmail.com>
-Maturity: partial build
-Last touched: 2024-09-07
-
-Will's single WIP commit adds a third spatial dimension to saharan's 2D infinite Game-of-Life universe viewer: posZ/camZ threaded through Level and Universe, Vec4-based sampling, and a z coordinate in Sampler.sampleLocation. The z value is left as a placeholder with an unresolved TODO, the commit is labelled WIP, and it was never continued — his only commit in the repo.
-
-Where it lives:
-- life/src/Universe.hx
-- life/src/Level.hx
-- life/src/Sampler.hx
-- README.md
-
-Evidence: "z: posTime[0], // TODO: what should this be?"# 'Orbiting' — a spaced-repetition game played over your contacts in phext
+Evidence: "The Echo Frame is a wearable computer you actually want to wear."# 'Orbiting' — a spaced-repetition game played over your contacts in phext
 
 Repo: wbic16/spaced-repetition-game
 Author: Will Bickford <wbic16@gmail.com>
@@ -6186,7 +6262,7 @@ Author: Will Bickford <wbic16@gmail.com>
 Maturity: partial build
 Last touched: 2023-02-26
 
-A WPF/C# game built intensively from January to February 2023 and then dropped: a 2D isometric game with 4D movement (a W/X/Y/Z WorldCoordinate), pools and portals, mobs, combat, a hearthstone and victory condition, and a built-in 4-channel ChipTunes music system. Its design file structures progression along three dimensions — Magic, Standard, and Technology — across four acts, with colour-mixed magic schools, a 184-point talent tree (Master Bonfire engageable with as few as 41 points), and craftable combined end-game weapons. It reached playable demo 0.1.8 with compiled binaries under output/, and predates and is separate from the later tracked games work.
+A WPF/C# game built intensively from January to February 2023 and then dropped: a 2D isometric game with 4D movement (a W/X/Y/Z WorldCoordinate), pools and portals, mobs, combat, a hearthstone and victory condition, and a built-in 4-channel ChipTunes music system. Its design file structures progression along three dimensions — Magic, Standard, and Technology — across four acts, with color-mixed magic schools, a 184-point talent tree (Master Bonfire engageable with as few as 41 points), and craftable combined end-game weapons. It reached playable demo 0.1.8 with compiled binaries under output/, and predates and is separate from the later tracked games work.
 
 Where it lives:
 - MOST.t
