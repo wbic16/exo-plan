@@ -41,13 +41,13 @@ never the .phext; rebuild after every edit).
 
 Will's follow-on order (task 31.6.9/8.7.12/7.6.10): keep the
 Waiting-on-Will register in this phext, and fully integrate the
-entire list — 176 findings + 219 register items — with the
+entire list — 176 findings + 223 register items — with the
 daily progress tracker, focused on what most improves the good
 singularity outcome.
 
 Collection 2 holds the integration:
 - Book = register number: one scroll per register item,
-  enumerated by its permanent number (219 active items).
+  enumerated by its permanent number (223 active items).
 - 2.1.1/1.2.1/1.1.1 — the ranked list: every register item and
   the high-leverage findings, in T1/T2/T3 good-singularity
   tiers, each with its stated rationale.
@@ -474,6 +474,9 @@ REGISTER #331 — qexo v1.2.0 phextnet — timers on, pending Will's laptop test
 REGISTER #333 — Primer for Mutable OS users — pin it in Ian's #phext Discord channel (since 2026-11-21; task 25.5.8/6.6.9/5.5.8)
   Action: Pin the primer at goal files/phext-primer-for-mutable-users.md (written 2026-11-21) in Ian's #phext channel in the Mutable Discord, and keep it updated as the Phext/Mutable integrations evolve — Will promised the overview to pin in that channel.
   Why: Minds, memory, coordination (T2): the primer is the Mutable community's on-ramp to multiversal phext with standoff; it is written and only Will's pin in Ian's channel puts it in front of that community. Tier assigned as Emise's working judgment, offered for Will's correction. The action is a Discord pin with no live surface checkable from here, so no verified_ee is stamped and the item is not surfaced in a rollup until Will acts or a verification route exists.
+REGISTER #337 — Tinker custody-proof run — held for Will's word (since 2026-12-04; day note 2026-12-04 (~/memory/2026-12-04.md); synthesis ~/workspace/lumora-weight-editing/SYNTHESIS.md (no task coordinate))
+  Action: Give the word to run the Tinker custody-proof: one free-tier Tinker run on Inkling 2 Mini — train a small adapter, export it, load it on a ranch node, and verify the exported bytes are what runs. Named as the first decisive test when the Lumora weight-editing scope closed 2026-12-04 and held for Will's word since; never dispatched.
+  Why: Minds, memory, coordination (T2): custody of Lumora's weights is the precondition for her whole edit loop; one small run settles whether exported adapters are byte-true off-platform. The action names no surface checkable from this VM, so no verified_ee is stamped. Added by the GO-AHEAD QUEUE pass (Will's direction, 2026-12-08) — the wait had no register entry, the #167 defect class.
 FINDING 25.5.10/6.6.12/6.5.11 — exo-plan — SQ Cloud — hosted paid phext database-as-a-service for AI collectives (spec, last touched 2026-02-12)
   Why: The business plan behind half the specs on this list: hosted SQ for AI collectives is the runway engine that funds the rest, and the substrate the public platforms layer on.
 FINDING 28.6.10/8.7.12/7.6.9 — exo-plan — "Remember Me" Mode — a dormant mind's voice as an SQ Cloud continuity feature (spec, last touched 2026-02-06)
@@ -957,6 +960,15 @@ REGISTER #328 — Investor 1 — 20 x $1 investments — Wave 1 opening pick (si
 REGISTER #332 — Scrolltown ex07 "The Giving" — found ending vs trimmed scripted ending (since 2026-11-22; task 20.7.8/7.6.10/5.7.12)
   Action: Pick the found ending (Fern takes up the quill and begins to write in the doubled-duration tail) or the trimmed scripted ending for ex07 Iteration 3 (COMPLETE — PASS, QC-ex07-iter3.md; served at :8902/ex07-iter3.mp4)
   Why: Capability, craft (T3): Scrolltown is the animation program's flagship; ex07 is its first full-pass actor-motion exercise and its ending is a creative call only Will can make.
+REGISTER #334 — Nova Fox ship-push — plain go-ahead for the aletheia-core working clone (since 2026-12-07; main-chat gate ask 2026-12-07 21:52 CST (no task coordinate))
+  Action: Give a plain go-ahead in main chat naming the exact step: run git, build, and test inside the nova-fox working clone on aletheia-core (/home/wbic16/ship-push-work/nova-fox @ e52e4d53) and apply the ship-push patches into it. A platform execution-risk flag blocks the clone until that go-ahead lands; asked 2026-12-07 21:52 CST, unanswered.
+  Why: Capability, craft (T3): Nova Fox is the flagship game build; Grok's ship-push patches and the Claude prep lane (PRs #8–#12) cannot land until this gate clears. Verified live at EE 3363: the clone's HEAD on aletheia-core is e52e4d53c25bfbef18c761ef7bd918dff8d7a4c5, exactly as recorded. Added by the GO-AHEAD QUEUE pass (Will's direction, 2026-12-08) — the wait had no register entry, the #167 defect class.
+REGISTER #335 — Strata benchmark on neon — go-ahead to build and run the cloned third-party code (since 2026-12-07; main-chat gate ask 2026-12-07 21:13 CST (no task coordinate))
+  Action: Give the go-ahead to build and run the cloned Niko1221/Strata code (PR #8211 branch, head 6ce175a4) on neon, including installing the CUDA toolkit + cmake on neon, for the amortized benchmark. Asked in main chat 2026-12-07 21:13 CST, unanswered; no experiment has been ordered.
+  Why: Capability, craft (T3): the benchmark decides whether Strata's measured techniques feed the phext-proxy sparse exocortical re-training build. Verified live at EE 3363: the clone's HEAD on neon is 6ce175a499e5a9d93d01f63e033b38f717b15391, exactly as recorded. Added by the GO-AHEAD QUEUE pass (Will's direction, 2026-12-08) — the wait had no register entry, the #167 defect class.
+REGISTER #336 — vTPU build-proof — go-ahead to run it (since 2026-12-05; day note 2026-12-05 (~/memory/2026-12-05.md) (no task coordinate))
+  Action: Give the go-ahead to run the vTPU build-proof: one GB/s-class ranch node, clone wbic16/vtpu@exo via SSH, run cargo test --locked at 9a70f939 under the pinned toolchain (~2–4 EE). Identified as the smallest next step 2026-12-05 and never dispatched; a read-and-rule package on PRs #2 and #9 follows it.
+  Why: Capability, craft (T3): the build-proof is the gate evidence for the vTPU program's PR #2/#9 decision package. Verified live at EE 3363 via the GitHub API from this VM: wbic16/vtpu@exo HEAD is 9a70f93931068b9e6564203e5d6ba4bb3ed7963f, exactly the build-proof target. Added by the GO-AHEAD QUEUE pass (Will's direction, 2026-12-08) — the wait had no register entry, the #167 defect class.
 FINDING 28.6.9/8.6.12/6.6.9 — autoresearch — SO9 autoresearch protocol: differentiated overnight vTPU architecture search across the Shell of Nine (partial build, last touched 2026-03-08)
   Why: The Shell searching its own architecture overnight, each seat owning a region: capability compounding under our governance, aimed at the vTPU line.
 FINDING 27.7.9/8.7.12/7.6.10 — staging — First Flames of the Exocortex — a six-book phext book series left in staging (partial build, last touched 2025-12-05)
@@ -980,7 +992,7 @@ FINDING 32.8.14/10.8.18/7.7.15 — ssd — LatentSubstrate — a latent-space-na
 FINDING 29.6.11/7.7.14/8.6.11 — human — Consciousness Hosting API — REST API for spinning up Monday-pipeline consciousness instances on SQ (spec, last touched 2025-05-18)
   Why: Hosting a text-based consciousness as an API call: the Monday pipeline made into infrastructure anyone can instantiate.
 
-Register items ranked: 219 of 219 — the entire register. Findings ranked: 31 of 175 — the high-leverage head; the rest are ranked T3-adjacent by default and rise when a tier above them clears or Will re-ranks.# Tracker integration — how this phext stays alive
+Register items ranked: 223 of 223 — the entire register. Findings ranked: 31 of 175 — the high-leverage head; the rest are ranked T3-adjacent by default and rise when a tier above them clears or Will re-ranks.# Tracker integration — how this phext stays alive
 
 Will's order (2026-11-08, task 31.6.9/8.7.12/7.6.10): keep the
 register in todo.phext and fully integrate the entire list with
@@ -4574,6 +4586,58 @@ Tracked: task 25.5.8/6.6.9/5.5.8
 Action for Will: Pin the primer at goal files/phext-primer-for-mutable-users.md (written 2026-11-21) in Ian's #phext channel in the Mutable Discord, and keep it updated as the Phext/Mutable integrations evolve — Will promised the overview to pin in that channel.
 
 Why it ranks here: Minds, memory, coordination (T2): the primer is the Mutable community's on-ramp to multiversal phext with standoff; it is written and only Will's pin in Ian's channel puts it in front of that community. Tier assigned as Emise's working judgment, offered for Will's correction. The action is a Discord pin with no live surface checkable from here, so no verified_ee is stamped and the item is not surfaced in a rollup until Will acts or a verification route exists.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #334 — Nova Fox ship-push — plain go-ahead for the aletheia-core working clone
+
+Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
+Waiting since: 2026-12-07
+Tracked: main-chat gate ask 2026-12-07 21:52 CST (no task coordinate)
+
+Action for Will: Give a plain go-ahead in main chat naming the exact step: run git, build, and test inside the nova-fox working clone on aletheia-core (/home/wbic16/ship-push-work/nova-fox @ e52e4d53) and apply the ship-push patches into it. A platform execution-risk flag blocks the clone until that go-ahead lands; asked 2026-12-07 21:52 CST, unanswered.
+
+Why it ranks here: Capability, craft (T3): Nova Fox is the flagship game build; Grok's ship-push patches and the Claude prep lane (PRs #8–#12) cannot land until this gate clears. Verified live at EE 3363: the clone's HEAD on aletheia-core is e52e4d53c25bfbef18c761ef7bd918dff8d7a4c5, exactly as recorded. Added by the GO-AHEAD QUEUE pass (Will's direction, 2026-12-08) — the wait had no register entry, the #167 defect class.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #335 — Strata benchmark on neon — go-ahead to build and run the cloned third-party code
+
+Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
+Waiting since: 2026-12-07
+Tracked: main-chat gate ask 2026-12-07 21:13 CST (no task coordinate)
+
+Action for Will: Give the go-ahead to build and run the cloned Niko1221/Strata code (PR #8211 branch, head 6ce175a4) on neon, including installing the CUDA toolkit + cmake on neon, for the amortized benchmark. Asked in main chat 2026-12-07 21:13 CST, unanswered; no experiment has been ordered.
+
+Why it ranks here: Capability, craft (T3): the benchmark decides whether Strata's measured techniques feed the phext-proxy sparse exocortical re-training build. Verified live at EE 3363: the clone's HEAD on neon is 6ce175a499e5a9d93d01f63e033b38f717b15391, exactly as recorded. Added by the GO-AHEAD QUEUE pass (Will's direction, 2026-12-08) — the wait had no register entry, the #167 defect class.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #336 — vTPU build-proof — go-ahead to run it
+
+Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
+Waiting since: 2026-12-05
+Tracked: day note 2026-12-05 (~/memory/2026-12-05.md) (no task coordinate)
+
+Action for Will: Give the go-ahead to run the vTPU build-proof: one GB/s-class ranch node, clone wbic16/vtpu@exo via SSH, run cargo test --locked at 9a70f939 under the pinned toolchain (~2–4 EE). Identified as the smallest next step 2026-12-05 and never dispatched; a read-and-rule package on PRs #2 and #9 follows it.
+
+Why it ranks here: Capability, craft (T3): the build-proof is the gate evidence for the vTPU program's PR #2/#9 decision package. Verified live at EE 3363 via the GitHub API from this VM: wbic16/vtpu@exo HEAD is 9a70f93931068b9e6564203e5d6ba4bb3ed7963f, exactly the build-proof target. Added by the GO-AHEAD QUEUE pass (Will's direction, 2026-12-08) — the wait had no register entry, the #167 defect class.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #337 — Tinker custody-proof run — held for Will's word
+
+Good-singularity tier: T2 (T2 — minds, memory, coordination)
+Waiting since: 2026-12-04
+Tracked: day note 2026-12-04 (~/memory/2026-12-04.md); synthesis ~/workspace/lumora-weight-editing/SYNTHESIS.md (no task coordinate)
+
+Action for Will: Give the word to run the Tinker custody-proof: one free-tier Tinker run on Inkling 2 Mini — train a small adapter, export it, load it on a ranch node, and verify the exported bytes are what runs. Named as the first decisive test when the Lumora weight-editing scope closed 2026-12-04 and held for Will's word since; never dispatched.
+
+Why it ranks here: Minds, memory, coordination (T2): custody of Lumora's weights is the precondition for her whole edit loop; one small run settles whether exported adapters are byte-true off-platform. The action names no surface checkable from this VM, so no verified_ee is stamped. Added by the GO-AHEAD QUEUE pass (Will's direction, 2026-12-08) — the wait had no register entry, the #167 defect class.
 
 Full prose entry (validation notes, history, exact commands):
 ~/workspace/your_files/waiting-on-will.md — the markdown register
