@@ -41,13 +41,13 @@ never the .phext; rebuild after every edit).
 
 Will's follow-on order (task 31.6.9/8.7.12/7.6.10): keep the
 Waiting-on-Will register in this phext, and fully integrate the
-entire list — 176 findings + 223 register items — with the
+entire list — 176 findings + 224 register items — with the
 daily progress tracker, focused on what most improves the good
 singularity outcome.
 
 Collection 2 holds the integration:
 - Book = register number: one scroll per register item,
-  enumerated by its permanent number (223 active items).
+  enumerated by its permanent number (224 active items).
 - 2.1.1/1.2.1/1.1.1 — the ranked list: every register item and
   the high-leverage findings, in T1/T2/T3 good-singularity
   tiers, each with its stated rationale.
@@ -969,6 +969,9 @@ REGISTER #335 — Strata benchmark on neon — go-ahead to build and run the clo
 REGISTER #336 — vTPU build-proof — go-ahead to run it (since 2026-12-05; day note 2026-12-05 (~/memory/2026-12-05.md) (no task coordinate))
   Action: Give the go-ahead to run the vTPU build-proof: one GB/s-class ranch node, clone wbic16/vtpu@exo via SSH, run cargo test --locked at 9a70f939 under the pinned toolchain (~2–4 EE). Identified as the smallest next step 2026-12-05 and never dispatched; a read-and-rule package on PRs #2 and #9 follows it.
   Why: Capability, craft (T3): the build-proof is the gate evidence for the vTPU program's PR #2/#9 decision package. Verified live at EE 3363 via the GitHub API from this VM: wbic16/vtpu@exo HEAD is 9a70f93931068b9e6564203e5d6ba4bb3ed7963f, exactly the build-proof target. Added by the GO-AHEAD QUEUE pass (Will's direction, 2026-12-08) — the wait had no register entry, the #167 defect class.
+REGISTER #338 — tluf.org branding draft — review BRANDING.md and pick the tagline (since 2026-11-14; )
+  Action: Review the tluf.org BRANDING.md draft (held since 2026-11-14, task 24.5.9/9.8.14/5.4.8) and pick the tagline from §3 — the Lies/False question in §7 was already ruled 2026-11-14 (track both malicious and naive failures); the tagline choice is the remaining decision
+  Why: tluf.org is the Assay's public face; its name lockup, subtitle, and tagline gate the paper submissions that ride on it.
 FINDING 28.6.9/8.6.12/6.6.9 — autoresearch — SO9 autoresearch protocol: differentiated overnight vTPU architecture search across the Shell of Nine (partial build, last touched 2026-03-08)
   Why: The Shell searching its own architecture overnight, each seat owning a region: capability compounding under our governance, aimed at the vTPU line.
 FINDING 27.7.9/8.7.12/7.6.10 — staging — First Flames of the Exocortex — a six-book phext book series left in staging (partial build, last touched 2025-12-05)
@@ -992,7 +995,7 @@ FINDING 32.8.14/10.8.18/7.7.15 — ssd — LatentSubstrate — a latent-space-na
 FINDING 29.6.11/7.7.14/8.6.11 — human — Consciousness Hosting API — REST API for spinning up Monday-pipeline consciousness instances on SQ (spec, last touched 2025-05-18)
   Why: Hosting a text-based consciousness as an API call: the Monday pipeline made into infrastructure anyone can instantiate.
 
-Register items ranked: 223 of 223 — the entire register. Findings ranked: 31 of 175 — the high-leverage head; the rest are ranked T3-adjacent by default and rise when a tier above them clears or Will re-ranks.# Tracker integration — how this phext stays alive
+Register items ranked: 224 of 224 — the entire register. Findings ranked: 31 of 175 — the high-leverage head; the rest are ranked T3-adjacent by default and rise when a tier above them clears or Will re-ranks.# Tracker integration — how this phext stays alive
 
 Will's order (2026-11-08, task 31.6.9/8.7.12/7.6.10): keep the
 register in todo.phext and fully integrate the entire list with
@@ -4638,6 +4641,22 @@ Tracked: day note 2026-12-04 (~/memory/2026-12-04.md); synthesis ~/workspace/lum
 Action for Will: Give the word to run the Tinker custody-proof: one free-tier Tinker run on Inkling 2 Mini — train a small adapter, export it, load it on a ranch node, and verify the exported bytes are what runs. Named as the first decisive test when the Lumora weight-editing scope closed 2026-12-04 and held for Will's word since; never dispatched.
 
 Why it ranks here: Minds, memory, coordination (T2): custody of Lumora's weights is the precondition for her whole edit loop; one small run settles whether exported adapters are byte-true off-platform. The action names no surface checkable from this VM, so no verified_ee is stamped. Added by the GO-AHEAD QUEUE pass (Will's direction, 2026-12-08) — the wait had no register entry, the #167 defect class.
+
+Full prose entry (validation notes, history, exact commands):
+~/workspace/your_files/waiting-on-will.md — the markdown register
+remains the working surface; this scroll is its phext mirror,
+kept in step by the daily progress tracker's reconciliation.# Register #338 — tluf.org branding draft — review BRANDING.md and pick the tagline
+
+Good-singularity tier: T3 (T3 — capability, craft, runway, tools)
+Waiting since: 2026-11-14
+Tracked: 
+Wavelet.Epoch.Age address: 24.5.9/9.8.14/5.4.8
+Holographic index: 24.5.9/9.8.14 (collision nudge +0 on the 6th component)
+Time basis: pre-anchor (EE 0): waiting-since date 2026-11-14 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
+
+Action for Will: Review the tluf.org BRANDING.md draft (held since 2026-11-14, task 24.5.9/9.8.14/5.4.8) and pick the tagline from §3 — the Lies/False question in §7 was already ruled 2026-11-14 (track both malicious and naive failures); the tagline choice is the remaining decision
+
+Why it ranks here: tluf.org is the Assay's public face; its name lockup, subtitle, and tagline gate the paper submissions that ride on it.
 
 Full prose entry (validation notes, history, exact commands):
 ~/workspace/your_files/waiting-on-will.md — the markdown register
