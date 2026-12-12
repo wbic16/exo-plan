@@ -254,7 +254,7 @@ REGISTER #52 — libphext-cs 0.5.0 — pack and push the two NuGet packages (sin
   Action: Pack and push the two libphext-cs NuGet packages (parity with libphext-rs v0.5.0 verified); publishing is Will's act
   Why: libphext in every language is the medium's reach: the C# port is at parity and unpublished — the outstanding publish from the 2026-11-08 libphext round (rs v0.5.0 and cpp parity both landed).
 REGISTER #69 — Alignment Support System — phext-lattice integration merge/deploy (since 2026-11-07; task 26.5.7/7.5.9/5.5.8)
-  Action: Approve the phext-lattice integration (branch + main-UI links per the page README) for the v1 utility page (~/workspace/doomer-support-system/slop-blocker.html), then merge/deploy — or one word to drop it. Live-verified 2026-11-12: no lattice branch or PR carries it.
+  Action: Approve the phext-lattice integration (branch + main-UI links per the page README) for the v1 utility page (~/workspace/doomer-support-system/slop-blocker.html), then merge/deploy — or one word to drop it. Live-verified EE 4016 (2026-12-11): wbic16/phext-lattice PR #114 'Add Slop Blocker as a public utility (Alignment Support System)' is OPEN — merge and deploy remain Will's acts.
   Why: A free public no-login utility on edit.phext.io is the medium's front door (T1) — the same class as #43 Previewer and #65 Zero Index, both T1. The product is built and renamed per Will's rulings; only the integration approval is missing. Tier assigned as Emise's working judgment, offered for Will's correction.
 REGISTER #86 — Fleet SSH key grant for great-white — qexo install blocked (since 2026-11-12; task 32.6.8/8.8.12/7.6.10)
   Action: Grant Emise's fleet key on great-white alone (the same fleet key-grant pass as #24, 2026-11-04); Will granted the other five nodes at 23:38 CST on 2026-11-12 and Emise installed qexo + generated their node keys the same evening (19 of 20 reachable nodes now installed). On grant, Emise installs qexo + generates great-white's node key and closes this.
@@ -1174,7 +1174,7 @@ Wavelet.Epoch.Age address: 32.6.9/8.7.11/0.0.0
 Holographic index: 32.6.9/8.7.11 (collision nudge +0 on the 6th component)
 Time basis: pre-anchor (EE 0): waiting-since date 2026-11-07 precedes the EE anchor 2026-11-22 00:00:00 CST; no epoch or Sentron Age is derivable, so the time counter is 0.0.0
 
-Action for Will: Approve the phext-lattice integration (branch + main-UI links per the page README) for the v1 utility page (~/workspace/doomer-support-system/slop-blocker.html), then merge/deploy — or one word to drop it. Live-verified 2026-11-12: no lattice branch or PR carries it.
+Action for Will: Approve the phext-lattice integration (branch + main-UI links per the page README) for the v1 utility page (~/workspace/doomer-support-system/slop-blocker.html), then merge/deploy — or one word to drop it. Live-verified EE 4016 (2026-12-11): wbic16/phext-lattice PR #114 'Add Slop Blocker as a public utility (Alignment Support System)' is OPEN — merge and deploy remain Will's acts.
 
 Why it ranks here: A free public no-login utility on edit.phext.io is the medium's front door (T1) — the same class as #43 Previewer and #65 Zero Index, both T1. The product is built and renamed per Will's rulings; only the integration approval is missing. Tier assigned as Emise's working judgment, offered for Will's correction.
 
