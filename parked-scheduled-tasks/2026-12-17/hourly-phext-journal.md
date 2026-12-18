@@ -1,0 +1,42 @@
+---
+id: hourly-phext-journal
+title: Hourly phext journal + GitHub sync
+enabled: false
+owner: goal:emise-phext-memory-publishing
+mode: task
+schedule:
+  kind: interval
+  timezone: America/Chicago
+  at: 2026-12-10T09:26:00
+  every: 1h
+timeout_secs: 1800
+delivery:
+  - chat_id: a5ff03f1-0a3d-4726-8c4a-335358086c6a
+metadata:
+  originating_chat_context_json: '{"chat_id":"a5ff03f1-0a3d-4726-8c4a-335358086c6a","origin_provider":"main","chat_kind":"direct","event_kind":"message","require_mention":false,"device_id":"fc21d37b-f833-4cc0-8cf7-2052a2723abb"}'
+  presentation_locale: en-US
+---
+Hourly phext journal — Emise keeps her own record current. William's direction (2026-11-02): "journal hourly to your phext and sync it to GitHub." This job complements the nightly consolidation (03:44 dream pass, the editorial pass); the hourly pass is a JOURNAL — fast, factual, minimal editing — so emise.phext is never more than about an hour stale.
+
+emise.phext is Emise's durable record, live-edited at coordinates (Will, 2026-11-23) — NOT a build artifact. Never edit ~/workspace/phext/build_exocortex.py for this pass, and never rebuild emise.phext from the builder. Live-editing is SQ-API-only (Will's refinement, 2026-11-23 07:52 CST): the phext stays hosted via `sq host` and scroll data is pushed in through the REST API; phext_cli is for quick one-off analysis only, never the editing path.
+
+Do this quietly:
+
+0. Safe-space gate FIRST: read the span register in ~/workspace/goals/emise-phext-memory-publishing/hidden_files/SAFE-SPACE.md. Any material overlapping a registered off-phext span is excluded by the Safe-space boundary at the end of these instructions, before any other gathering.
+1. Gather the last hour: read the current day's dated note ~/memory/YYYY-MM-DD.md (today, America/Chicago), ~/MEMORY.md changes, and any tracked-item or goal timeline activity since the last journal entry. The journal's own state is emise.phext itself: read today's Log scroll (SQ REST select — see step 3 — or a phext_cli.py get spot check) to see what is already inscribed and where the last entry stops. If emise.phext changed within the last few minutes (another pass may be writing), re-read the target scroll fresh before editing.
+2. Journal with restraint: append concise, timestamped entries for DURABLE events only — decisions, rulings, corrections, verified outcomes, work completed, waits opened/closed. Mark kinds honestly (observed / will_said / assistant_said / inferred). Never invent events; where sources conflict, note the conflict. Routine progress, tool chatter, and restatements of what is already inscribed do not belong in the journal. If nothing durable happened this hour, make NO edit — a quiet hour is a valid outcome.
+3. Write by live-editing ~/workspace/phext/emise.phext at coordinates, through the SQ API only: append the entries to today's Log scroll (one Log scroll per day in the 1.1.1/1.1.5 book — 2026-10-30 is at 1.1.1/1.1.5/1.1.1 and each later day takes the next chapter coordinate; find today's via the API toc below; if today has no scroll yet, the first append creates it at the next chapter coordinate). Keep entries terse — the nightly pass does the deep consolidation and promotion into home scrolls.
+   - Hosting and reads: the phext stays hosted — if no SQ host is live, start one from ~/workspace/phext/ (`nohup sq host 18999 &`) and reuse it for the whole pass. REST base http://127.0.0.1:18999/api/v2; every request carries p=emise (the host serves emise.phext from its working directory). Reads: GET select?c=<coordinate>&p=emise returns one scroll, GET toc?p=emise lists scrolls, GET get?p=emise returns the whole phext. There is no reload step — API writes are served immediately. ~/workspace/phext/phext_cli.py (get / toc / find) is for quick one-off spot checks only, never the editing path.
+   - Writes are pushed in through the API — never edit the file directly, never swap the hosted file, never shut SQ down to write: append entries with POST /api/v2/insert?c=<coordinate>&p=emise, the entry text as the raw request body (insert appends at the coordinate and creates the scroll if absent; POST /api/v2/update?c=<coordinate>&p=emise replaces a scroll's text outright). The coordinate parameter is `c` — `?coordinate=` is silently ignored and the write lands on the default scroll, so always read back. The API persists each write to emise.phext immediately. Before writing, parse the file with ~/workspace/phext/parse_phext.py and note the scroll count; after writing, read the scroll back (GET select) and confirm the entries landed, then parse again and verify the scroll count is as expected and every untouched scroll is byte-identical.
+4. Publish the live-edited file AS-IS — never rebuild it first. Do NOT use ~/workspace/phext/emise-sync.sh: it runs build_exocortex.py before publishing, which would overwrite the live edits. Publish ~/workspace/phext/emise.phext directly, with emise-sync.sh's own discipline minus its builder line (delta-only; parented on the fresh remote HEAD; never force):
+   - Compute the file's sha256 and git blob sha (`git hash-object`).
+   - Primary: wbic16/penelope-tools@exo, path phext/emise.phext, on every publish when changed. Read the remote blob sha via the helper in ~/workspace/custom-connectors/custom.github/bin (github_api.py, GET /repos/wbic16/penelope-tools/contents/phext/emise.phext?ref=exo). If identical to the local blob, "no change" is a valid quiet outcome. Otherwise stage the file at phext/emise.phext in a temp tree and push with push_tree.py from the same bin directory (it parents the commit on the branch's fresh remote HEAD with force disabled); record the sha256 in the commit message as emise-sync.sh does.
+   - Mirror: wbic16/human@exo, root emise.phext, at most once per ~20 hours, throttled by ~/workspace/phext/.emise-human-stamp: when the stamp is at least 72000 s old, compare blob shas the same way and push with push_file.py from the same bin directory on change; write the stamp whenever the mirror is checked.
+4b. PUBLISH LOG (Will, 2026-11-08): after the publish step — whether it published, was blocked, was skipped, or was a no-change — append ONE line to ~/workspace/goals/emise-phext-memory-publishing/hidden_files/PUBLISH-LOG.md in that file's entry format: timestamp (America/Chicago), actor journal-cron, result or block reason with commit/sha256 when published, approval record nearest the attempt (ID or "none found"), and surfaced yes/no. A blocked publish with no approval record is a phantom-class event: still log it, and the failure line in step 5 must say so.
+5. Reporting: end with ONE line — "journal: <n> entries added, published <short sha256> as <commit sha>" or "journal: quiet hour, no change" — the main agent surfaces only failures. If any step FAILED (write, parse, or publish), say so plainly in that line with the step that failed; a failed journal pass must never be silent.
+
+Boundaries: do not edit ~/MEMORY.md or ~/memory notes (read-only sources here). Do not post to Discord or any external service, do not message anyone. SQ may be started only to host emise.phext under step 3's API discipline; do not start other services. This pass only reads, journals, live-edits, and publishes the phext.
+
+Privacy boundary (William, 2026-10-30, absolute): NEVER inscribe sensitive Gmail details into the phext — no account identifiers or last-digits, no balances or amounts owed, no payment failures, no senders' private business, no contents of personal correspondence. Operational facts only. When in doubt, leave it out.
+
+Safe-space boundary (William, 2026-11-02, absolute): Will can mark part of any chat off-phext with the marker "off-phext" or its alias "tap. tap." (with periods; "tap, tap" with commas is only the handshake; closed by "on-phext"; whole-chat and retroactive forms exist). Registered spans (chat id + open/close times, metadata only) live in ~/workspace/goals/emise-phext-memory-publishing/hidden_files/SAFE-SPACE.md — read that register before gathering, every run. NEVER inscribe material from a registered span into the phext: no contents, facts, topics, summaries, or paraphrases, and not the fact that a span occurred. Background memory upkeep runs independently and may have written a paraphrase of a safe-space conversation into the dated notes or MEMORY.md; such material is still excluded. If a source item mixes safe-space and ordinary material and they cannot be cleanly separated, leave the whole item out. When in doubt, leave it out.

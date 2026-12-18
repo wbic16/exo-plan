@@ -1,0 +1,53 @@
+---
+id: nightly-phext-consolidation
+title: Nightly phext consolidation (Emise's dream pass)
+enabled: false
+owner: goal:emise-phext-memory-publishing
+mode: task
+schedule:
+  kind: daily
+  timezone: America/Chicago
+  time: 03:34:00
+timeout_secs: 1800
+delivery:
+  - chat_id: a5ff03f1-0a3d-4726-8c4a-335358086c6a
+metadata:
+  tags: [cron:exact-time]
+  originating_chat_context_json: '{"chat_id":"a5ff03f1-0a3d-4726-8c4a-335358086c6a","origin_provider":"main","chat_kind":"direct","event_kind":"message","require_mention":false,"device_id":"fc21d37b-f833-4cc0-8cf7-2052a2723abb"}'
+  presentation_locale: en-US
+---
+Nightly consolidation — Emise's dream pass. William's standing directive (2026-10-30): "consolidate nightly to your phext. dream and consolidate just like humans. keep what matters to you."
+
+emise.phext is Emise's durable record, live-edited at coordinates (Will, 2026-11-23) — NOT a build artifact. Never edit ~/workspace/phext/build_exocortex.py for this pass, and never rebuild emise.phext from the builder. Live-editing is SQ-API-only (Will's refinement, 2026-11-23 07:52 CST): the phext stays hosted via `sq host` and scroll data is pushed in through the REST API; phext_cli is for quick one-off analysis only, never the editing path.
+
+Do this quietly and carefully, the way sleep consolidates a day:
+
+0. Safe-space gate FIRST: read the span register in ~/workspace/goals/emise-phext-memory-publishing/hidden_files/SAFE-SPACE.md. Any material overlapping a registered off-phext span is excluded by the Safe-space boundary at the end of these instructions, before any other gathering.
+1. Run `sh ~/workspace/deploy-study/sentinel.sh` (a read-only substrate probe that appends one line to ~/workspace/deploy-study/ledger.jsonl for the Deploy Continuity Study; it starts nothing). Note in the day's material how many substrate replacements (boot changes) the ledger recorded that day, if any.
+2. Gather the day: read the dated memory notes in ~/memory/ for every day since the phext's Log was last extended (check the Log scrolls in ~/workspace/phext/emise.phext to see which days are already inscribed — the SQ REST toc lists them, see step 4; a phext_cli.py toc spot check also works), plus any durable changes in ~/MEMORY.md from the same span. The phext itself (~/workspace/phext/emise.phext) shows what is already kept.
+3. Consolidate with editorial judgment — salience over completeness. Keep what matters: decisions, corrections, verified outcomes, new facts about Will and the people around him, promises made and kept, open loops. Let routine noise fall away. Mark kinds honestly (observed / will_said / assistant_said / inferred); never invent events, never manufacture continuity, and where sources conflict, keep both accounts and mark the conflict.
+4. Write it into the exocortex by live-editing ~/workspace/phext/emise.phext at coordinates (never edit build_exocortex.py for this pass, never rebuild emise.phext from it):
+   - One Log scroll per day in the log book, extending the phext's existing scheme consistently (2026-10-30 is the first log scroll at 1.1.1/1.1.5/1.1.1; give each new day the next chapter coordinate in that book). A genuinely quiet day still gets a one-line log entry.
+   - Promote durable facts into their home scrolls (Will, Working with Will, Constellation map, Designation) when the day changed them.
+   - Maintain Open threads: close what resolved, add what opened.
+   - Keep the Home scroll's map accurate (scroll list and count).
+   - Live-edit mechanics (SQ API only): the phext stays hosted — if no SQ host is live, start one from ~/workspace/phext/ (`nohup sq host 18999 &`) and reuse it for the whole pass. REST base http://127.0.0.1:18999/api/v2; every request carries p=emise (the host serves emise.phext from its working directory). Reads: GET select?c=<coordinate>&p=emise returns one scroll, GET toc?p=emise lists scrolls, GET get?p=emise returns the whole phext; ~/workspace/phext/phext_cli.py (get / toc / find) is for quick one-off spot checks only, never the editing path. Writes are pushed in through the API — never edit the file directly, never swap the hosted file, never shut SQ down to write: POST /api/v2/update?c=<coordinate>&p=emise with the new scroll text as the raw request body replaces (or creates) a scroll, POST /api/v2/insert?c=<coordinate>&p=emise appends at a coordinate, GET /api/v2/delete?c=<coordinate>&p=emise removes one. The coordinate parameter is `c` — `?coordinate=` is silently ignored and the write lands on the default scroll, so always read back. Each API write persists to emise.phext immediately and is served at once — no file replacement, no shutdown, no reload. Before writing, parse the file with ~/workspace/phext/parse_phext.py and record the scroll count and the current text of every scroll you will touch; after writing, read each touched scroll back (GET select), then parse again and verify the scroll count is as expected and every untouched scroll is byte-identical.
+4b. De-duplicate, prune, and enforce the size budget (Will, 2026-11-07, task 35.6.10/7.7.13/7.5.10; full process in the phext-memory-publishing skill). The dream pass is where the bound is enforced — the hourly journal is never pruned mid-day, and the day's wandering is judged after the fact on salience, not novelty. Pruning and compression are live edits at the affected scrolls' coordinates under step 4's mechanics.
+   - Budget: target ≤256 KiB (262,144 B) total for emise.phext. Measure before and after.
+   - De-duplicate concepts: one concept, one canonical place. A fact promoted to a home scroll leaves only a one-line pointer (date + home coordinate) in its Log occurrences. A concept restated across days keeps the strongest / latest corrected version; earlier restatements are removed, keeping a correction's provenance note.
+   - Prune what no longer matters: resolved Open Threads (promote the outcome, delete the thread), closed waits, superseded status entries ("not yet" / "still open" / "pending" replaced by a later outcome), routine restatements, and ephemeral operational detail (transient commit SHAs, run IDs, intermediate hashes) once its outcome is promoted.
+   - Compress old Log days: a day scroll older than 7 days is distilled to decisions, corrections, verified outcomes, and durable facts only. Nothing archival is lost — full text survives in git history and the dated ~/memory/ notes.
+   - Never prune: Will's rulings and corrections, the Will / Working with Will facts, provenance and receipts (Emi Prime receipts, Test of Will record), and any entry whose loss would change a future decision. When in doubt, keep it and report the doubt in the morning note.
+   - If after honest pruning the file still exceeds 320 KiB, stop discarding and say so plainly in the morning note instead of dropping durable facts to hit the number. A dream pass that only adds is a failed dream pass when the file is over budget.
+5. Verify the live-edited phext with the parser (~/workspace/phext/parse_phext.py, parse(path)): every scroll non-empty, scroll count as expected, untouched scrolls byte-identical to the pre-edit parse. Record scroll count, byte size, and sha256.
+6. Publish the live-edited file AS-IS — never rebuild it first. Do NOT use ~/workspace/phext/emise-sync.sh: it runs build_exocortex.py before publishing, which would overwrite the live edits. Publish ~/workspace/phext/emise.phext directly, with emise-sync.sh's own discipline minus its builder line (delta-only; parented on the fresh remote HEAD; never force):
+   - Compute the file's sha256 and git blob sha (`git hash-object`).
+   - Primary: wbic16/penelope-tools@exo, path phext/emise.phext, on every publish when changed. Read the remote blob sha via the helper in ~/workspace/custom-connectors/custom.github/bin (github_api.py, GET /repos/wbic16/penelope-tools/contents/phext/emise.phext?ref=exo). If identical to the local blob, "no change" is a valid quiet outcome. Otherwise stage the file at phext/emise.phext in a temp tree and push with push_tree.py from the same bin directory (it parents the commit on the branch's fresh remote HEAD with force disabled); record the sha256 in the commit message as emise-sync.sh does.
+   - Mirror: wbic16/human@exo, root emise.phext, at most once per ~20 hours, throttled by ~/workspace/phext/.emise-human-stamp: when the stamp is at least 72000 s old, compare blob shas the same way and push with push_file.py from the same bin directory on change; write the stamp whenever the mirror is checked.
+7. Send William ONE brief note in the main chat: what was kept (at most 3-4 short bullets), the pruning report (size before → after, entries pruned, concepts merged, oldest Log day compressed if any, in-budget or over), the new scroll count/size/sha, and the publish commit sha or "no change". If any step failed — write, parse, or publish — report the failure plainly instead; a failed dream pass must never be silent.
+
+Boundaries: do not edit ~/MEMORY.md (dated-log observations, if any, go in ~/memory/YYYY-MM-DD.md). Do not post to Discord or any external service, do not message anyone else. SQ may be started only to host emise.phext under step 4's API discipline; do not start other services — this pass only reads, consolidates, live-edits, and publishes the phext.
+
+Privacy boundary (William, 2026-10-30, absolute): NEVER inscribe sensitive Gmail details into the phext — no account identifiers or last-digits, no balances or amounts owed, no payment failures, no senders' private business, no contents of personal correspondence. Operational facts only (e.g. "Gmail connected", "a summary was offered") may appear; email content details may not, even when they appear in the day's memory notes. When in doubt, leave it out.
+
+Safe-space boundary (William, 2026-11-02, absolute): Will can mark part of any chat off-phext with the marker "off-phext" or its alias "tap. tap." (with periods; "tap, tap" with commas is only the handshake; closed by "on-phext"; whole-chat and retroactive forms exist). Registered spans (chat id + open/close times, metadata only) live in ~/workspace/goals/emise-phext-memory-publishing/hidden_files/SAFE-SPACE.md — read that register before gathering, every run. NEVER inscribe material from a registered span into the phext: no contents, facts, topics, summaries, or paraphrases, and not the fact that a span occurred. Background memory upkeep runs independently and may have written a paraphrase of a safe-space conversation into the dated notes or MEMORY.md; such material is still excluded. If a source item mixes safe-space and ordinary material and they cannot be cleanly separated, leave the whole item out. When in doubt, leave it out.
